@@ -1,0 +1,50 @@
+#!/bin/bash
+# Prep: build deps + repo + AERA 16.0 sync + inject the tulip device tree + free disk.
+set -uo pipefail
+export DEBIAN_FRONTEND=noninteractive
+W="${GITHUB_WORKSPACE:?}"
+fail() { echo "::error::$*"; exit 1; }
+
+echo "== disk / mem / cpu =="; df -h / "$W"; free -m; nproc
+
+sudo apt-get update -qq
+sudo apt-get install -y -qq \
+  git-core gnupg flex bison build-essential zip curl zlib1g-dev \
+  libc6-dev-i386 x11proto-core-dev libx11-dev lib32z1-dev \
+  libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig \
+  python3 python-is-python3 rsync lz4 bc libssl-dev || fail "apt install failed"
+for p in libncurses5 lib32ncurses-dev earlyoom; do
+  sudo apt-get install -y -qq "$p" || echo "optional package $p not available"
+done
+sudo apt-get clean
+
+mkdir -p ~/bin
+curl -sL https://storage.googleapis.com/git-repo-downloads/repo -o ~/bin/repo || fail "cannot download repo"
+chmod a+x ~/bin/repo
+sudo ln -sf ~/bin/repo /usr/local/bin/repo
+git config --global user.name "shivrajtode"
+git config --global user.email "todeshivraj@gmail.com"
+git config --global color.ui false
+
+mkdir -p "$W/aera"
+cd "$W/aera" || fail "no workdir"
+repo init --depth=1 -u https://github.com/AERA-Recovery/android_manifest.git -b aera-16.0 || fail "repo init failed"
+OK=0
+for i in 1 2 3; do
+  if repo sync -c --force-sync --no-clone-bundle --no-tags --optimized-fetch --prune -j8; then OK=1; break; fi
+  echo "repo sync failed (attempt $i), retrying..."; sleep 20
+done
+[ "$OK" = 1 ] || fail "repo sync failed 3 times"
+[ -f build/envsetup.sh ] || fail "build/envsetup.sh missing after sync"
+
+T="$W/aera/device/xiaomi/tulip"
+mkdir -p "$T"
+rsync -a --exclude='.git' --exclude='.github' --exclude='ci' "$W/device_tree/" "$T/" || fail "rsync of device tree failed"
+ls -la "$T" "$T/prebuilt"
+
+echo "== disk after sync =="; df -h / "$W"
+echo ".repo size: $(du -sh .repo 2>/dev/null | cut -f1)"
+# free disk: the git object stores are not needed to build (checked-out files stay)
+rm -rf .repo/project-objects .repo/projects
+echo "== disk after freeing .repo git data =="; df -h / "$W"
+echo "PREP DONE"
