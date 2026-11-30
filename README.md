@@ -18,3 +18,6 @@ Official AERA Recovery Project device tree for **Xiaomi Redmi Note 6 Pro (`tulip
 
 ## Build with GitHub Actions
 Trigger the workflow via **Actions > Build AERA Recovery > Run workflow**.
+
+## CI diagnostics
+While a build runs, the workflow pushes live memory/disk snapshots and, at the end, the build log tail to the `ci-logs` branch, so a failed run can be diagnosed without opening the Actions logs.
