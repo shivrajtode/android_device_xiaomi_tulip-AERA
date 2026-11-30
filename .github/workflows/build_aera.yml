@@ -41,195 +41,20 @@ jobs:
         with:
           path: device_tree
 
+      # All real logic lives in device_tree/ci/*.sh so it can be changed without touching this file.
       - name: 3. Prepare (deps, repo sync, inject device tree)
-        run: |
-          # Prep: build deps + repo + AERA 16.0 sync + inject the tulip device tree + free disk.
-          set -uo pipefail
-          export DEBIAN_FRONTEND=noninteractive
-          W="${GITHUB_WORKSPACE:?}"
-          fail() { echo "::error::$*"; exit 1; }
-
-          echo "== disk / mem / cpu =="; df -h / "$W"; free -m; nproc
-
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq \
-            git-core gnupg flex bison build-essential zip curl zlib1g-dev \
-            libc6-dev-i386 x11proto-core-dev libx11-dev lib32z1-dev \
-            libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig \
-            python3 python-is-python3 rsync lz4 bc libssl-dev || fail "apt install failed"
-          for p in libncurses5 lib32ncurses-dev earlyoom; do
-            sudo apt-get install -y -qq "$p" || echo "optional package $p not available"
-          done
-          sudo apt-get clean
-
-          mkdir -p ~/bin
-          curl -sL https://storage.googleapis.com/git-repo-downloads/repo -o ~/bin/repo || fail "cannot download repo"
-          chmod a+x ~/bin/repo
-          sudo ln -sf ~/bin/repo /usr/local/bin/repo
-          git config --global user.name "shivrajtode"
-          git config --global user.email "todeshivraj@gmail.com"
-          git config --global color.ui false
-
-          mkdir -p "$W/aera"
-          cd "$W/aera" || fail "no workdir"
-          repo init --depth=1 -u https://github.com/AERA-Recovery/android_manifest.git -b aera-16.0 || fail "repo init failed"
-          OK=0
-          for i in 1 2 3; do
-            if repo sync -c --force-sync --no-clone-bundle --no-tags --optimized-fetch --prune -j8; then OK=1; break; fi
-            echo "repo sync failed (attempt $i), retrying..."; sleep 20
-          done
-          [ "$OK" = 1 ] || fail "repo sync failed 3 times"
-          [ -f build/envsetup.sh ] || fail "build/envsetup.sh missing after sync"
-
-          T="$W/aera/device/xiaomi/tulip"
-          mkdir -p "$T"
-          rsync -a --exclude='.git' --exclude='.github' "$W/device_tree/" "$T/" || fail "rsync of device tree failed"
-          ls -la "$T" "$T/prebuilt"
-
-          echo "== disk after sync =="; df -h / "$W"
-          echo ".repo size: $(du -sh .repo 2>/dev/null | cut -f1)"
-          # free disk: the git object stores are not needed to build (checked-out files stay)
-          rm -rf .repo/project-objects .repo/projects
-          echo "== disk after freeing .repo git data =="; df -h / "$W"
-          echo "PREP DONE"
+        if: ${{ hashFiles('device_tree/ci/build.sh') != '' }}
+        run: bash device_tree/ci/prep.sh
 
       - name: 4. Build AERA recovery
+        if: ${{ hashFiles('device_tree/ci/build.sh') != '' }}
         env:
           GH_TOKEN: ${{ github.token }}
           REPO_SLUG: ${{ github.repository }}
-        run: |
-          set +e
-          cat > "$RUNNER_TEMP/pusher.sh" <<'PUSHER_EOF'
-          # Live diagnostics: ring buffer of 12 snapshots (every 10 s) pushed to the ci-logs branch.
-          D="${RUNNER_TEMP:-/tmp}/livelog"; rm -rf "$D"; mkdir -p "$D"; cd "$D" || exit 1
-          git init -q -b ci-logs
-          git config user.name ci; git config user.email ci@users.noreply.github.com
-          URL="https://x-access-token:${GH_TOKEN}@github.com/${REPO_SLUG}.git"
-          n=0
-          while true; do
-            i=$(printf '%02d' $((n % 12)))
-            {
-              echo "### $(date -u +%T) snap=$n"; uptime
-              for f in memory io cpu; do echo "PSI $f: $(head -1 /proc/pressure/$f 2>/dev/null)"; done
-              free -m | sed -n '1,3p'
-              df -h / "$W" 2>/dev/null | tail -n 2
-              echo "procs=$(find /proc -maxdepth 1 -name '[0-9]*' | wc -l)"
-              swapon --show 2>/dev/null | head -4
-              zramctl 2>/dev/null | head -3
-              for p in $(pgrep -f 'bin/soong_build' | head -2); do
-                echo "soong_build[$p]: $(grep -E 'VmHWM|VmRSS|VmSwap' /proc/$p/status | tr '\n' ' ' | tr -s ' \t' ' ')"
-              done
-              ps -eo pid,rss,pcpu,stat,etime,args --sort=-rss | head -7 | cut -c1-150
-              echo "-- dmesg --"; dmesg 2>/dev/null | tail -n 6 | cut -c1-200
-            } > "snap-$i.txt" 2>&1
-            cp "snap-$i.txt" latest.txt
-            tail -n 40 "$LOG" > build-live.log 2>/dev/null
-            sed -i 's#x-access-token:[^@]*@#x-access-token:***@#g' snap-*.txt latest.txt build-live.log 2>/dev/null
-            git add -A; git commit -q --allow-empty -m "snap $n"
-            git push -q -f "$URL" HEAD:ci-logs >/dev/null 2>&1
-            n=$((n+1)); sleep 10
-          done
-          PUSHER_EOF
-          chmod +x "$RUNNER_TEMP/pusher.sh"
-
-          # Build driver: compressed swap, OOM guard, live diagnostics, auto-escalating prune + analysis, then the recovery build.
-          set -o pipefail
-          W="${GITHUB_WORKSPACE:?}"
-          LOG="$W/build.log"; : > "$LOG"
-          export W LOG
-          say() { echo "[ci $(date +%T)] $*" | tee -a "$LOG"; }
-          cd "$W/aera" || exit 1
-
-          # 1) protect the runner agent from the OOM killer
-          for p in $(pgrep -f 'Runner.Listener|Runner.Worker'); do
-            echo -900 | sudo tee "/proc/$p/oom_score_adj" >/dev/null 2>&1 || true
-          done
-
-          # 2) live diagnostics every 10 s (ci-logs branch)
-          if [ -n "${GH_TOKEN:-}" ]; then
-            export GH_TOKEN REPO_SLUG
-            sudo -E nice -n -15 bash "$RUNNER_TEMP/pusher.sh" >/dev/null 2>&1 &
-          fi
-
-          # 3) compressed-RAM swap: lets Soong's Go heap exceed physical RAM without disk thrashing
-          setup_zram() {
-            sudo modprobe zram 2>/dev/null || {
-              sudo apt-get install -y -qq "linux-modules-extra-$(uname -r)" >/dev/null 2>&1
-              sudo modprobe zram 2>/dev/null
-            } || return 1
-            local dev="" alg
-            for alg in zstd lz4 lzo-rle; do
-              dev=$(sudo zramctl --find --size 22G --algorithm "$alg" 2>/dev/null) && break
-              dev=""
-            done
-            [ -n "$dev" ] || return 1
-            echo 8G | sudo tee "/sys/block/$(basename "$dev")/mem_limit" >/dev/null 2>&1 || true
-            sudo mkswap "$dev" >/dev/null && sudo swapon -p 100 "$dev" || return 1
-            sudo sysctl -w vm.swappiness=100 vm.page-cluster=0 >/dev/null 2>&1 || true
-            say "zram swap active on $dev ($alg): 22G logical, 8G RAM limit"
-          }
-          setup_zram || say "WARNING: zram not available, running without compressed swap"
-          swapon --show | tee -a "$LOG"
-
-          # 4) OOM guard: if RAM runs out, kill only the build (soong/kati), never the runner
-          if command -v earlyoom >/dev/null 2>&1; then
-            sudo systemctl stop earlyoom 2>/dev/null || true
-            # shellcheck disable=SC2024  # the log lives on the runner-owned build volume, user redirect is fine
-            sudo nohup earlyoom -m 3 -s 100 -r 30 -p \
-              --prefer '^(soong_build|ckati|ninja)$' \
-              --avoid '^(Runner.Listener|Runner.Worker|provjobd.*|systemd|sshd|dockerd|containerd)$' \
-              > "$W/earlyoom.log" 2>&1 &
-          fi
-
-          say "disk before build:"; df -h / "$W" | tee -a "$LOG"
-
-          # keep temp/cache files OFF the nearly-full root disk
-          export TMPDIR="$W/tmp" GOCACHE="$W/gocache" XDG_CACHE_HOME="$W/xdg-cache" CCACHE_DIR="$W/ccache"
-          mkdir -p "$TMPDIR" "$GOCACHE" "$XDG_CACHE_HOME" "$CCACHE_DIR"
-          export ALLOW_MISSING_DEPENDENCIES=true LC_ALL=C GOGC=40
-
-          source build/envsetup.sh >>"$LOG" 2>&1
-          lunch twrp_tulip-bp2a-eng >>"$LOG" 2>&1 || lunch twrp_tulip-eng >>"$LOG" 2>&1
-          if [ -z "${TARGET_PRODUCT:-}" ]; then say "lunch failed"; tail -n 40 "$LOG"; exit 1; fi
-          say "lunch ok: TARGET_PRODUCT=$TARGET_PRODUCT"
-
-          cleanup_build() { pkill -f 'bin/soong_build' ; pkill -x ckati ; pkill -x ninja ; pkill -f soong_ui ; sleep 5; return 0; }
-
-          # Soong analysis memory grows with the number of Android.bp modules. A recovery needs none of the
-          # test suites / mainline apps. Neutralising their Android.bp (files stay, nothing is parsed) is the
-          # lowest-risk way to shrink the module graph. Escalates only if the previous level failed.
-          prune_level() {
-            local dirs=""
-            case "$1" in
-              1) dirs="cts test tools/tradefederation tools/loganalysis tools/netsim tools/platform-compat tools/test tools/content_addressed_storage tools/deviceinfra development sdk dalvik" ;;
-              2) dirs="libcore packages/providers packages/screensavers packages/services/Telecomm frameworks/opt/net frameworks/libs/gsma_services frameworks/libs/binary_translation packages/modules/AdServices packages/modules/AppSearch packages/modules/HealthFitness packages/modules/OnDevicePersonalization packages/modules/Profiling packages/modules/RemoteKeyProvisioning packages/modules/Scheduling packages/modules/Uwb packages/modules/UprobeStats packages/modules/IPsec packages/modules/ImsMedia packages/modules/IntentResolver packages/modules/DeviceLock packages/modules/ConfigInfrastructure packages/modules/CrashRecovery packages/modules/Telephony packages/modules/Media packages/modules/Permission packages/modules/Bluetooth packages/modules/SdkExtensions" ;;
-            esac
-            local d n=0
-            for d in $dirs; do
-              [ -d "$d" ] || continue
-              n=$((n + $(find "$d" -name 'Android.bp' | wc -l)))
-              find "$d" -name 'Android.bp' -delete
-            done
-            say "prune level $1: neutralised $n Android.bp files"
-          }
-
-          OKA=0
-          for LVL in 0 1 2; do
-            [ "$LVL" -gt 0 ] && prune_level "$LVL"
-            say "=== PHASE 1 (prune level $LVL): analysis only ==="
-            timeout --kill-after=60 40m build/soong/soong_ui.bash --make-mode nothing 2>&1 | tee -a "$LOG"; RC=${PIPESTATUS[0]}
-            say "phase1 level=$LVL rc=$RC"
-            if [ "$RC" -eq 0 ]; then OKA=1; break; fi
-            cleanup_build
-          done
-          [ "$OKA" = 1 ] || { say "analysis failed at every prune level"; exit 1; }
-
-          say "=== PHASE 2: adbd + recoveryimage ==="
-          build/soong/soong_ui.bash --make-mode -j3 adbd recoveryimage 2>&1 | tee -a "$LOG"; RC=${PIPESTATUS[0]}
-          say "phase2 rc=$RC"
-          exit "$RC"
+        run: bash device_tree/ci/build.sh
 
       - name: 5. Validate recovery output
+        if: ${{ hashFiles('device_tree/ci/build.sh') != '' }}
         run: |
           OUT="$GITHUB_WORKSPACE/aera/out/target/product/tulip"
           ls -lh "$OUT" || true
@@ -252,6 +77,7 @@ jobs:
           ls -lh "$GITHUB_WORKSPACE/artifacts"
 
       - name: 6. Upload recovery artifact
+        if: ${{ hashFiles('device_tree/ci/build.sh') != '' }}
         uses: actions/upload-artifact@v4
         with:
           name: AERA-Recovery-tulip-${{ github.run_number }}
@@ -260,7 +86,7 @@ jobs:
           retention-days: 14
 
       - name: 7. Create GitHub release
-        if: ${{ github.event_name == 'push' || inputs.publish_release }}
+        if: ${{ hashFiles('device_tree/ci/build.sh') != '' && (github.event_name == 'push' || inputs.publish_release) }}
         uses: softprops/action-gh-release@v2
         with:
           tag_name: aera-tulip-v${{ github.run_number }}
@@ -281,7 +107,7 @@ jobs:
             ```
           files: ${{ github.workspace }}/artifacts/*
 
-      # Final diagnostics bundle on the ci-logs branch (live snapshots are pushed every 10 s while building).
+      # Final diagnostics bundle on the ci-logs branch (live snapshots are pushed by ci/pusher.sh).
       - name: 8. Publish final diagnostics to ci-logs branch
         if: always()
         continue-on-error: true
@@ -306,6 +132,8 @@ jobs:
             grep -n -E "error:|FAILED:|Error [0-9]+|fatal|undefined reference|No rule to make|too large|ERROR|ninja: |Killed" "$GITHUB_WORKSPACE/build.log" | head -120 > final-errors.txt || true
           fi
           [ -f "$GITHUB_WORKSPACE/aera/out/error.log" ] && head -c 60000 "$GITHUB_WORKSPACE/aera/out/error.log" > final-soong-error.log
+          [ -f "$GITHUB_WORKSPACE/bpcounts.txt" ] && cp "$GITHUB_WORKSPACE/bpcounts.txt" final-bpcounts.txt
+          [ -f "$GITHUB_WORKSPACE/earlyoom.log" ] && tail -n 40 "$GITHUB_WORKSPACE/earlyoom.log" > final-earlyoom.log
           git config user.name ci; git config user.email ci@users.noreply.github.com
           git add -A
           git commit -q --allow-empty -m "final diagnostics run ${{ github.run_number }}"
