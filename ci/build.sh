@@ -81,5 +81,14 @@ if [ "$RC" -ne 0 ] && grep -q "could not make way for new symlink" "$W/build.out
   : > "$W/build.out"
   run_build; RC=$?
 fi
+# size diagnostics (published by the final step as final-bpcounts.txt)
+if [ -d out/target/product/tulip/recovery/root ]; then
+  (
+    cd out/target/product/tulip/recovery/root || exit 0
+    echo "== top-level dirs (du) =="; du -sh ./* 2>/dev/null | sort -rh | head -15
+    echo "== biggest files =="; find . -type f -printf '%s %p\n' | sort -rn | head -40 | awk '{printf "%8.2f MB  %s\n", $1/1048576, $2}'
+  ) > "$W/bpcounts.txt" 2>&1
+fi
+ls -l out/target/product/tulip/*.img 2>/dev/null | tee -a "$LOG"
 say "build rc=$RC"
 exit "$RC"

@@ -40,6 +40,8 @@ done
 T="$W/aera/device/xiaomi/tulip"
 mkdir -p "$T"
 rsync -a --exclude='.git' --exclude='.github' --exclude='ci' "$W/device_tree/" "$T/" || fail "rsync of device tree failed"
+echo "== trimming kernel DTBs (SDM636 only, msm-id 345) =="
+python3 "$W/device_tree/ci/trim_dtb.py" "$T/prebuilt/Image.gz-dtb" 345 || echo "WARNING: DTB trim skipped"
 ls -la "$T" "$T/prebuilt"
 
 echo "== disk after sync =="; df -h / "$W"
