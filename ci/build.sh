@@ -1,6 +1,5 @@
 #!/bin/bash
-# Build driver v7: big compressed swap, OOM guard, live diagnostics,
-# analysis with auto-repair + prune ladder, then the recovery build.
+# Build driver v8: compressed swap, OOM guard, live diagnostics, then ONE build (adbd + recoveryimage).
 set -o pipefail
 W="${GITHUB_WORKSPACE:?}"
 LOG="$W/build.log"; : > "$LOG"
@@ -52,10 +51,6 @@ fi
 
 say "disk before build:"; df -h / "$W" | tee -a "$LOG"
 
-# where are the Android.bp files? (guides pruning decisions)
-find . -path ./out -prune -o -name Android.bp -print 2>/dev/null | awk -F/ '{print $2"/"$3}' | sort | uniq -c | sort -rn | head -60 > "$W/bpcounts.txt"
-say "Android.bp files total: $(find . -path ./out -prune -o -name Android.bp -print 2>/dev/null | wc -l)"
-
 # keep temp/cache files OFF the nearly-full root disk
 export TMPDIR="$W/tmp" GOCACHE="$W/gocache" XDG_CACHE_HOME="$W/xdg-cache" CCACHE_DIR="$W/ccache"
 mkdir -p "$TMPDIR" "$GOCACHE" "$XDG_CACHE_HOME" "$CCACHE_DIR"
@@ -66,51 +61,25 @@ lunch twrp_tulip-bp2a-eng >>"$LOG" 2>&1 || lunch twrp_tulip-eng >>"$LOG" 2>&1
 if [ -z "${TARGET_PRODUCT:-}" ]; then say "lunch failed"; tail -n 40 "$LOG"; exit 1; fi
 say "lunch ok: TARGET_PRODUCT=$TARGET_PRODUCT"
 
-cleanup_build() { pkill -f 'bin/soong_build'; pkill -x ckati; pkill -x ninja; pkill -f soong_ui; sleep 5; return 0; }
-
-# Neutralise Android.bp files of projects a recovery never needs (files stay, nothing is parsed).
-prune_level() {
-  local dirs=""
-  case "$1" in
-    1) dirs="cts test tools/tradefederation tools/loganalysis tools/netsim tools/platform-compat tools/test tools/content_addressed_storage tools/deviceinfra development sdk dalvik" ;;
-    2) dirs="libcore packages/providers packages/screensavers packages/services/Telecomm frameworks/opt/net frameworks/libs/gsma_services frameworks/libs/binary_translation packages/modules/AdServices packages/modules/AppSearch packages/modules/HealthFitness packages/modules/OnDevicePersonalization packages/modules/Profiling packages/modules/RemoteKeyProvisioning packages/modules/Scheduling packages/modules/Uwb packages/modules/UprobeStats packages/modules/IPsec packages/modules/ImsMedia packages/modules/IntentResolver packages/modules/DeviceLock packages/modules/ConfigInfrastructure packages/modules/CrashRecovery packages/modules/Telephony packages/modules/Media packages/modules/Permission packages/modules/Bluetooth packages/modules/SdkExtensions" ;;
-  esac
-  local d n=0
-  for d in $dirs; do
-    [ -d "$d" ] || continue
-    n=$((n + $(find "$d" -name 'Android.bp' | wc -l)))
-    find "$d" -name 'Android.bp' -delete
-  done
-  say "prune level $1: neutralised $n Android.bp files"
+GOALS=(adbd recoveryimage)
+run_build() {
+  build/soong/soong_ui.bash --make-mode -j4 "${GOALS[@]}" 2>&1 | tee -a "$LOG" "$W/build.out"
+  return "${PIPESTATUS[0]}"
 }
 
-# After a prune, some remaining Android.bp may use a module type defined by a pruned dir.
-# Soong lists all of them at once ("unrecognized module type"), so remove those files and retry.
-repair_unrecognized() {
-  local n=0 f
-  for f in $(sed 's/\x1b\[[0-9;]*m//g' "$W/analysis.out" | sed -n 's/^error: \(.*Android\.bp\):[0-9]*:[0-9]*: unrecognized module type.*/\1/p' | sort -u); do
-    if [ -f "$f" ]; then rm -f "$f"; n=$((n + 1)); say "removed $f (uses a pruned module type)"; fi
-  done
-  echo "$n"
-}
+say "=== BUILD: ${GOALS[*]} ==="
+: > "$W/build.out"
+run_build; RC=$?
 
-OKA=0
-for LVL in 0 1 2; do
-  [ "$LVL" -gt 0 ] && prune_level "$LVL"
-  for TRY in 1 2 3 4; do
-    say "=== PHASE 1 (prune level $LVL, try $TRY): analysis only ==="
-    : > "$W/analysis.out"
-    timeout --kill-after=60 45m build/soong/soong_ui.bash --make-mode nothing 2>&1 | tee -a "$LOG" "$W/analysis.out"; RC=${PIPESTATUS[0]}
-    say "phase1 level=$LVL try=$TRY rc=$RC"
-    if [ "$RC" -eq 0 ]; then OKA=1; break 2; fi
-    cleanup_build
-    N=$(repair_unrecognized)
-    [ "$N" -gt 0 ] || break
+# Fallback: if a partition symlink in out/.../root still clashes with a real dir in recovery/root,
+# drop the symlink and continue the (incremental) build once.
+if [ "$RC" -ne 0 ] && grep -q "could not make way for new symlink" "$W/build.out"; then
+  say "remediation: removing partition symlinks that clash with real dirs"
+  for d in vendor odm product system_ext; do
+    if [ -L "out/target/product/tulip/root/$d" ]; then rm -f "out/target/product/tulip/root/$d"; say "removed symlink root/$d"; fi
   done
-done
-[ "$OKA" = 1 ] || { say "analysis failed at every level"; exit 1; }
-
-say "=== PHASE 2: adbd + recoveryimage ==="
-build/soong/soong_ui.bash --make-mode -j3 adbd recoveryimage 2>&1 | tee -a "$LOG"; RC=${PIPESTATUS[0]}
-say "phase2 rc=$RC"
+  : > "$W/build.out"
+  run_build; RC=$?
+fi
+say "build rc=$RC"
 exit "$RC"

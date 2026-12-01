@@ -59,6 +59,13 @@ BOARD_RECOVERYIMAGE_PARTITION_SIZE := 67108864
 BOARD_FLASH_BLOCK_SIZE := 131072
 BOARD_HAS_NO_REAL_SDCARD := false
 
+# Logical partitions (retrofit dynamic partitions: system+vendor+cust form "super").
+# Without this AOSP makes /vendor, /odm, /product, /system_ext symlinks into /system, which clashes
+# with the real directories in recovery/root ("could not make way for new symlink: root/vendor").
+BOARD_PARTITION_LIST := SYSTEM_EXT PRODUCT VENDOR ODM
+$(foreach p, $(BOARD_PARTITION_LIST), $(eval BOARD_$(p)IMAGE_FILE_SYSTEM_TYPE := ext4))
+$(foreach p, $(BOARD_PARTITION_LIST), $(eval TARGET_COPY_OUT_$(p) := $(call to-lower, $(p))))
+
 # Recovery & AERA UI
 AERA_THEME := portrait_hdpi
 AERA_UI_ADAPTIVE_RESOLUTION := true
