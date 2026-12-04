@@ -38,7 +38,8 @@ if [ "$1" = "$FDEVICE" ] || [ "$AERA_BUILD_DEVICE" = "$FDEVICE" ]; then
     export AERA_USE_FSCK_EROFS_BINARY=1
     export AERA_SETTINGS_ROOT_DIRECTORY=/data/recovery
     export AERA_MISCELLANEOUS_ROOT_DIRECTORY=/sdcard
-    export AERA_EXCLUDE_OFFLINE_ROOT_PROVIDERS=1
+    # Same as the working OrangeFox tree: never try to decrypt FBE data from recovery (protects the keys)
+    export AERA_SKIP_FBE_DECRYPTION=1
 
     # Xiaomi Redmi Note 6 Pro
     export TARGET_DEVICE_ALT="tulip"

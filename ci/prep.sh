@@ -40,6 +40,19 @@ done
 T="$W/aera/device/xiaomi/tulip"
 mkdir -p "$T"
 rsync -a --exclude='.git' --exclude='.github' --exclude='ci' "$W/device_tree/" "$T/" || fail "rsync of device tree failed"
+# Port the working OrangeFox tulip tree: recovery/root (vendor keymaster/gatekeeper/qseecomd blobs, twrp.flags,
+# init/ueventd rc). Pinned to a commit so builds are reproducible.
+DEV_SHA=d54196941157e56675cbc3f13df6e82f04c067ed
+DEVSRC="$W/devsrc"
+rm -rf "$DEVSRC"; mkdir -p "$DEVSRC"
+git -C "$DEVSRC" init -q
+git -C "$DEVSRC" fetch -q --depth 1 https://github.com/tedomi2705/fox_device_xiaomi_tulip.git "$DEV_SHA" || fail "cannot fetch the dev tree"
+git -C "$DEVSRC" checkout -q FETCH_HEAD || fail "cannot checkout the dev tree"
+rm -rf "$T/recovery/root"
+mkdir -p "$T/recovery"
+cp -a "$DEVSRC/recovery/root" "$T/recovery/root" || fail "cannot copy the dev recovery/root"
+echo "== ported recovery/root from the dev tree: $(find "$T/recovery/root" -type f | wc -l) files =="
+
 echo "== trimming kernel DTBs (SDM636 only, msm-id 345) =="
 python3 "$W/device_tree/ci/trim_dtb.py" "$T/prebuilt/Image.gz-dtb" 345 || echo "WARNING: DTB trim skipped"
 ls -la "$T" "$T/prebuilt"
