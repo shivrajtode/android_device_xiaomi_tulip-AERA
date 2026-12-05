@@ -1,28 +1,35 @@
-### 09:30:11 snap=4
- 09:30:11 up 23 min,  0 users,  load average: 2.50, 2.75, 2.66
-PSI memory: some avg10=0.10 avg60=2.45 avg300=2.77 total=60316537
-PSI io: some avg10=27.08 avg60=45.53 avg300=38.85 total=547042041
-PSI cpu: some avg10=0.43 avg60=0.34 avg300=1.20 total=86609230
+### 09:30:22 snap=5
+ 09:30:22 up 23 min,  0 users,  load average: 2.81, 2.81, 2.68
+PSI memory: some avg10=0.15 avg60=2.10 avg300=2.69 total=60351357
+PSI io: some avg10=12.25 avg60=39.17 avg300=37.68 total=548085362
+PSI cpu: some avg10=23.76 avg60=5.84 avg300=2.37 total=91114660
                total        used        free      shared  buff/cache   available
-Mem:           15987         856        8618          35        6512       14749
-Swap:           1023         149         874
+Mem:           15987        1127        7925          35        6935       14478
+Swap:          50175         149       50026
 /dev/root                    146G  143G  2.7G  99% /
 /dev/mapper/buildvg-buildlv  100G   59G   42G  59% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
-procs=170
-NAME      TYPE       SIZE   USED PRIO
-/dev/dm-0 partition 1024M 149.3M   -2
+procs=173
+NAME       TYPE       SIZE   USED PRIO
+/dev/dm-0  partition 1024M 149.3M   -2
+/dev/zram0 partition   48G     0B  100
+NAME       ALGORITHM DISKSIZE DATA COMPR TOTAL STREAMS MOUNTPOINT
+/dev/zram0 zstd           48G   4K   59B   20K       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  22216 224240 75.0 SN        00:02 /usr/bin/python3 /usr/lib/update-notifier/apt-check --human-readable
-  12010 124408 7.0 S          00:46 apt-get install -y -qq linux-modules-extra-6.8.0-1073-azure
-  22160 117724 0.0 S          00:02 apt-get install -y -qq linux-modules-extra-6.8.0-1073-azure
-   1816 90164  1.1 Sl         23:09 /tmp/provjobd1492437883
-   1886 74512  0.5 Sl         21:51 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
-   1866 46420  0.1 Sl         21:53 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+   1816 91384  1.2 Sl         23:20 /tmp/provjobd1492437883
+  23468 89652  0.0 Rl         00:00 prebuilts/go/linux-x86/pkg/tool/linux_amd64/compile -N -l -o /home/runner/work/android_device_xiaomi_tulip-AERA/an
+   1886 74860  0.5 Sl         22:02 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+   1866 46560  0.1 Sl         22:04 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+    204 44280  0.0 SLsl       23:28 /sbin/multipathd -d -s
+  23474 32280  0.0 Rl         00:00 prebuilts/go/linux-x86/pkg/tool/linux_amd64/compile -N -l -o /home/runner/work/android_device_xiaomi_tulip-AERA/an
 -- earlyoom --
+mem total: 15987 MiB, swap total: 50175 MiB
+sending SIGTERM when mem <=  1.00% and swap <= 100.00%,
+        SIGKILL when mem <=  0.50% and swap <= 50.00%
+mem avail: 14541 of 15987 MiB (90.95%), swap free: 50026 of 50175 MiB (99.70%)
 -- dmesg --
-[  273.918463] systemd-fstab-generator[3714]: Checking was requested for "ephemeral0", but it is not a device.
-[  273.918475] systemd-fstab-generator[3714]: x-systemd.device-timeout ignored for ephemeral0
-[  274.185620] systemd-fstab-generator[3758]: Checking was requested for "ephemeral0", but it is not a device.
 [  274.185634] systemd-fstab-generator[3758]: x-systemd.device-timeout ignored for ephemeral0
 [  274.348056] systemd-fstab-generator[3794]: Checking was requested for "ephemeral0", but it is not a device.
 [  274.348068] systemd-fstab-generator[3794]: x-systemd.device-timeout ignored for ephemeral0
+[ 1399.562500] zram: Added device: zram0
+[ 1399.614704] zram0: detected capacity change from 0 to 100663296
+[ 1399.646194] Adding 50331644k swap on /dev/zram0.  Priority:100 extents:1 across:50331644k SS

@@ -1,0 +1,9 @@
+[ci 09:30:11] zram swap active on /dev/zram0 (zstd): 48G logical, 10G RAM limit
+NAME       TYPE       SIZE   USED PRIO
+/dev/dm-0  partition 1024M 149.3M   -2
+/dev/zram0 partition   48G     0B  100
+[ci 09:30:11] disk before build:
+Filesystem                   Size  Used Avail Use% Mounted on
+/dev/root                    146G  143G  2.7G  99% /
+/dev/mapper/buildvg-buildlv  100G   59G   42G  59% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
+including device/xiaomi/tulip/vendorsetup.sh
