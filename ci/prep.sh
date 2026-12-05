@@ -6,6 +6,10 @@ W="${GITHUB_WORKSPACE:?}"
 fail() { echo "::error::$*"; exit 1; }
 
 echo "== disk / mem / cpu =="; df -h / "$W"; free -m; nproc
+MEM_MB=$(free -m | awk '/^Mem:/{print $2}')
+if [ "$MEM_MB" -lt 12000 ]; then
+  fail "Runner has only ${MEM_MB} MB RAM: this repo is probably PRIVATE (private repos get 7 GB runners). Make it public, then re-run the workflow."
+fi
 
 sudo apt-get update -qq
 sudo apt-get install -y -qq \

@@ -11,6 +11,9 @@ one from the OrangeFox image that boots on this device.
 Work in progress - **not boot-tested yet**. Do not flash it blindly.
 
 ## Build (GitHub Actions)
+**The repo must be public.** GitHub only gives private repos small runners (7 GB RAM, ~29 GB disk); this build
+needs the 16 GB / ~150 GB runner that public repos get (`ci/prep.sh` stops early on a small runner).
+
 Push to `main` or run **Actions > Build AERA Recovery (tulip) > Run workflow**. The scripts live in `ci/`:
 - `prep.sh` syncs `AERA-Recovery/android_manifest` (`aera-16.0`), injects this tree, ports `recovery/root`
   from the dev tree (pinned commit) and trims the kernel's appended DTBs to the SDM636 ones.
