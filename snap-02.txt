@@ -1,0 +1,28 @@
+### 09:29:48 snap=2
+ 09:29:48 up 22 min,  0 users,  load average: 3.10, 2.87, 2.70
+PSI memory: some avg10=0.93 avg60=3.53 avg300=2.99 total=60308643
+PSI io: some avg10=65.89 avg60=54.99 avg300=39.98 total=541500474
+PSI cpu: some avg10=0.07 avg60=0.15 avg300=1.23 total=86331583
+               total        used        free      shared  buff/cache   available
+Mem:           15987         873        8745          35        6368       14732
+Swap:           1023         149         874
+/dev/root                    146G  143G  2.7G  99% /
+/dev/mapper/buildvg-buildlv  100G   59G   42G  59% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
+procs=170
+NAME      TYPE       SIZE   USED PRIO
+/dev/dm-0 partition 1024M 149.8M   -2
+    PID   RSS %CPU STAT     ELAPSED COMMAND
+  12010 112064 13.1 S         00:23 apt-get install -y -qq linux-modules-extra-6.8.0-1073-azure
+   1816 90216  1.1 Sl         22:46 /tmp/provjobd1492437883
+   1886 73808  0.5 Sl         21:28 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+  12109 47456  4.5 D+         00:12 depmod -a -F /boot/System.map-6.8.0-1073-azure 6.8.0-1073-azure
+   1866 46400  0.1 Sl         21:30 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+    204 44280  0.0 SLsl       22:54 /sbin/multipathd -d -s
+-- earlyoom --
+-- dmesg --
+[  273.918463] systemd-fstab-generator[3714]: Checking was requested for "ephemeral0", but it is not a device.
+[  273.918475] systemd-fstab-generator[3714]: x-systemd.device-timeout ignored for ephemeral0
+[  274.185620] systemd-fstab-generator[3758]: Checking was requested for "ephemeral0", but it is not a device.
+[  274.185634] systemd-fstab-generator[3758]: x-systemd.device-timeout ignored for ephemeral0
+[  274.348056] systemd-fstab-generator[3794]: Checking was requested for "ephemeral0", but it is not a device.
+[  274.348068] systemd-fstab-generator[3794]: x-systemd.device-timeout ignored for ephemeral0
