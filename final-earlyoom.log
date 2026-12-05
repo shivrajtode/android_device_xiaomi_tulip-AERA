@@ -1,0 +1,9 @@
+earlyoom v1.6.2
+Preferring to kill process names that match regex '^(soong_build|ckati|ninja)$'
+Will avoid killing process names that match regex '^(Runner.Listener|Runner.Worker|provjobd.*|systemd|sshd|dockerd|containerd)$'
+Priority was raised successfully
+mem total: 15987 MiB, swap total: 50175 MiB
+sending SIGTERM when mem <=  1.00% and swap <= 100.00%,
+        SIGKILL when mem <=  0.50% and swap <= 50.00%
+mem avail: 14541 of 15987 MiB (90.95%), swap free: 50026 of 50175 MiB (99.70%)
+mem avail: 14572 of 15987 MiB (91.15%), swap free: 50026 of 50175 MiB (99.70%)

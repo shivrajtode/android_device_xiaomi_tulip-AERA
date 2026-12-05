@@ -1,0 +1,12 @@
+run=14 commit=f44bde82359fab578fdc96c8571270d77746b841 status=failure
+Filesystem                   Size  Used Avail Use% Mounted on
+/dev/root                    146G  143G  2.7G  99% /
+tmpfs                        7.9G  172K  7.9G   1% /dev/shm
+tmpfs                        3.2G  1.1M  3.2G   1% /run
+tmpfs                        5.0M     0  5.0M   0% /run/lock
+/dev/sda15                   105M  6.1M   99M   6% /boot/efi
+tmpfs                        1.6G   12K  1.6G   1% /run/user/1001
+/dev/mapper/buildvg-buildlv  100G   59G   42G  59% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
+               total        used        free      shared  buff/cache   available
+Mem:           15987        1018        5857          35        9111       14586
+Swap:          50175         147       50028

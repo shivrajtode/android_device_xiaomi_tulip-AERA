@@ -1,0 +1,6 @@
+10:fatal: not a git repository (or any parent up to mount point /home/runner/work/android_device_xiaomi_tulip-AERA)
+12:build/make/core/config.mk:938: error: Devices with shipping API level 10000 must not set PRODUCT_RETROFIT_DYNAMIC_PARTITIONS.
+19:fatal: not a git repository (or any parent up to mount point /home/runner/work/android_device_xiaomi_tulip-AERA)
+21:build/make/core/config.mk:938: error: Devices with shipping API level 10000 must not set PRODUCT_RETROFIT_DYNAMIC_PARTITIONS.
+23:fatal: not a git repository (or any parent up to mount point /home/runner/work/android_device_xiaomi_tulip-AERA)
+25:build/make/core/config.mk:938: error: Devices with shipping API level 10000 must not set PRODUCT_RETROFIT_DYNAMIC_PARTITIONS.
