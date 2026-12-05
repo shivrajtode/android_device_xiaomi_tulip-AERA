@@ -1,23 +1,23 @@
-### 09:29:59 snap=3
- 09:29:59 up 23 min,  0 users,  load average: 2.77, 2.81, 2.68
-PSI memory: some avg10=0.34 avg60=2.99 avg300=2.89 total=60313643
-PSI io: some avg10=39.24 avg60=50.62 avg300=39.54 total=544413219
-PSI cpu: some avg10=0.96 avg60=0.34 avg300=1.23 total=86514921
+### 09:30:11 snap=4
+ 09:30:11 up 23 min,  0 users,  load average: 2.50, 2.75, 2.66
+PSI memory: some avg10=0.10 avg60=2.45 avg300=2.77 total=60316537
+PSI io: some avg10=27.08 avg60=45.53 avg300=38.85 total=547042041
+PSI cpu: some avg10=0.43 avg60=0.34 avg300=1.20 total=86609230
                total        used        free      shared  buff/cache   available
-Mem:           15987         715        8685          35        6586       14890
+Mem:           15987         856        8618          35        6512       14749
 Swap:           1023         149         874
-/dev/root                    146G  143G  2.6G  99% /
+/dev/root                    146G  143G  2.7G  99% /
 /dev/mapper/buildvg-buildlv  100G   59G   42G  59% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
-procs=176
+procs=170
 NAME      TYPE       SIZE   USED PRIO
 /dev/dm-0 partition 1024M 149.3M   -2
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  12010 112064 8.6 S          00:35 apt-get install -y -qq linux-modules-extra-6.8.0-1073-azure
-   1816 90740  1.1 Sl         22:58 /tmp/provjobd1492437883
-   1886 74396  0.5 Sl         21:40 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
-   1866 46420  0.1 Sl         21:42 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
-    204 44280  0.0 SLsl       23:06 /sbin/multipathd -d -s
-    767 26332  0.0 Ss         23:01 php-fpm: master process (/etc/php/8.1/fpm/php-fpm.conf)
+  22216 224240 75.0 SN        00:02 /usr/bin/python3 /usr/lib/update-notifier/apt-check --human-readable
+  12010 124408 7.0 S          00:46 apt-get install -y -qq linux-modules-extra-6.8.0-1073-azure
+  22160 117724 0.0 S          00:02 apt-get install -y -qq linux-modules-extra-6.8.0-1073-azure
+   1816 90164  1.1 Sl         23:09 /tmp/provjobd1492437883
+   1886 74512  0.5 Sl         21:51 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+   1866 46420  0.1 Sl         21:53 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
 -- earlyoom --
 -- dmesg --
 [  273.918463] systemd-fstab-generator[3714]: Checking was requested for "ephemeral0", but it is not a device.
