@@ -7,6 +7,10 @@ DEVICE_PATH := device/xiaomi/tulip
 
 PRODUCT_CHECK_PREBUILT_MAX_PAGE_SIZE := false
 
+# tulip launched with Android 8.1 (API 27). Without this AOSP 16 rejects retrofit dynamic partitions
+# ("Devices with shipping API level 10000 must not set PRODUCT_RETROFIT_DYNAMIC_PARTITIONS").
+PRODUCT_SHIPPING_API_LEVEL := 27
+
 # Dynamic partitions (retrofit)
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 PRODUCT_RETROFIT_DYNAMIC_PARTITIONS := true
