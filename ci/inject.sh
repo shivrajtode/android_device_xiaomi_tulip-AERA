@@ -16,5 +16,10 @@ if [ ! -d "$DEVSRC/recovery/root" ]; then
 fi
 rm -rf "$T/recovery/root"; mkdir -p "$T/recovery"
 cp -a "$DEVSRC/recovery/root" "$T/recovery/root" || fail "cannot copy the dev recovery/root"
+# fstab + twrp.flags: take the ones from the WORKING OrangeFox image (kept in this repo): f2fs-first /data with
+# fscrypt v2, ext4/erofs logical partitions, persist backup=0, no wipeingui on cust. The dev tree's old A12.1
+# versions are ext4-only with fscrypt v1.
+cp "$W/device_tree/recovery/root/system/etc/twrp.flags" "$T/recovery/root/system/etc/twrp.flags" || fail "cannot copy twrp.flags"
+cp "$W/device_tree/recovery/root/system/etc/recovery.fstab" "$T/recovery.fstab" || fail "cannot copy recovery.fstab"
 python3 "$W/device_tree/ci/trim_dtb.py" "$T/prebuilt/Image.gz-dtb" 345 || echo "WARNING: DTB trim skipped"
 echo "inject: done ($(git -C "$W/device_tree" rev-parse --short HEAD))"
