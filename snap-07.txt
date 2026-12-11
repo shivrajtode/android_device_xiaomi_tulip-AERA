@@ -1,31 +1,31 @@
-### 05:59:05 snap=295
- 05:59:05 up  1:15,  0 users,  load average: 4.24, 4.49, 4.84
-PSI memory: some avg10=0.00 avg60=0.01 avg300=0.04 total=313737330
-PSI io: some avg10=0.00 avg60=0.31 avg300=0.52 total=551498406
-PSI cpu: some avg10=4.52 avg60=6.76 avg300=10.02 total=584435951
+### 06:01:28 snap=307
+ 06:01:28 up  1:18,  0 users,  load average: 4.52, 4.44, 4.77
+PSI memory: some avg10=0.00 avg60=0.00 avg300=0.01 total=313805797
+PSI io: some avg10=0.26 avg60=0.33 avg300=0.47 total=552540135
+PSI cpu: some avg10=10.30 avg60=7.68 avg300=8.94 total=595531403
                total        used        free      shared  buff/cache   available
-Mem:           15988        5047         439          32       10502       10560
+Mem:           15988        5019         409          32       10559       10588
 Swap:          50175        2657       47518
 /dev/root                    146G  143G  2.6G  99% /
-/dev/mapper/buildvg-buildlv  100G   72G   29G  72% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
-procs=179
+/dev/mapper/buildvg-buildlv  100G   72G   28G  73% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
+procs=180
 NAME       TYPE       SIZE   USED PRIO
 /dev/dm-0  partition 1024M 115.1M   -2
 /dev/zram0 partition   48G   2.5G  100
-NAME       ALGORITHM DISKSIZE  DATA COMPR TOTAL STREAMS MOUNTPOINT
-/dev/zram0 zstd           48G  2.5G  316M  332M       4 [SWAP]
+NAME       ALGORITHM DISKSIZE  DATA  COMPR TOTAL STREAMS MOUNTPOINT
+/dev/zram0 zstd           48G  2.5G 315.9M  332M       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  31770 3555636 1.4 SNs       41:36 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
-  24551 141748 0.7 Sl         56:24 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong_ui --make-mode 
- 157468 115580 92.0 RN        00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -D__ANDROID_RECOVERY__ -D__ANDROID_R
- 157473 113600 92.0 RN        00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -D__ANDROID_RECOVERY__ -D__ANDROID_R
-   1670 98320 14.3 Sl      01:15:34 /tmp/provjobd3571980635
-   1736 96556  0.7 Sl      01:15:21 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+  31770 3559720 1.3 RNs       43:59 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
+  24551 145256 0.7 Sl         58:47 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong_ui --make-mode 
+ 164049 135928 106 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -mthumb -Os -fomit-frame-pointer -ml
+ 164062 130380 103 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -D__ANDROID_VNDK__ -D__ANDROID_VENDO
+   1670 99704 14.3 Sl      01:17:57 /tmp/provjobd3571980635
+   1736 96576  0.7 Sl      01:17:44 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
 -- earlyoom --
-mem avail: 10322 of 15988 MiB (64.56%), swap free: 47515 of 50175 MiB (94.70%)
-mem avail: 10456 of 15988 MiB (65.40%), swap free: 47517 of 50175 MiB (94.70%)
-mem avail: 10549 of 15988 MiB (65.98%), swap free: 47518 of 50175 MiB (94.70%)
-mem avail: 10467 of 15988 MiB (65.47%), swap free: 47518 of 50175 MiB (94.70%)
+mem avail: 10417 of 15988 MiB (65.16%), swap free: 47518 of 50175 MiB (94.70%)
+mem avail: 10345 of 15988 MiB (64.70%), swap free: 47518 of 50175 MiB (94.70%)
+mem avail: 10398 of 15988 MiB (65.04%), swap free: 47518 of 50175 MiB (94.70%)
+mem avail: 10516 of 15988 MiB (65.78%), swap free: 47518 of 50175 MiB (94.70%)
 -- dmesg --
 [  137.259968] systemd-fstab-generator[3792]: x-systemd.device-timeout ignored for ephemeral0
 [  137.458826] systemd-fstab-generator[3831]: Checking was requested for "ephemeral0", but it is not a device.
