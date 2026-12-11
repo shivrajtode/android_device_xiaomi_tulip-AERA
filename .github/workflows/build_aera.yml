@@ -93,7 +93,7 @@ jobs:
           prerelease: true
           tag_name: aera-tulip-v${{ github.run_number }}
           name: AERA Recovery for Redmi Note 6 Pro (tulip) - Build ${{ github.run_number }}
-            body: |
+          body: |
             **UNTESTED - may not boot. Try `fastboot boot recovery.img` first. Do not flash blindly.**
             ## AERA Recovery for Xiaomi Redmi Note 6 Pro (`tulip`)
 
