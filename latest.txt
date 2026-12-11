@@ -1,28 +1,28 @@
-### 05:06:22 snap=26
- 05:06:22 up 23 min,  0 users,  load average: 22.41, 11.09, 5.71
-PSI memory: some avg10=42.83 avg60=28.12 avg300=10.05 total=58636575
-PSI io: some avg10=16.45 avg60=17.57 avg300=23.13 total=439259466
-PSI cpu: some avg10=22.27 avg60=19.45 avg300=12.70 total=140483886
+### 05:06:34 snap=27
+ 05:06:34 up 23 min,  0 users,  load average: 20.49, 11.05, 5.76
+PSI memory: some avg10=43.17 avg60=31.00 avg300=11.43 total=63971171
+PSI io: some avg10=11.36 avg60=15.84 avg300=22.51 total=440267975
+PSI cpu: some avg10=24.50 avg60=20.19 avg300=13.13 total=143310571
                total        used        free      shared  buff/cache   available
-Mem:           15988       14410         277           8        1300         941
-Swap:          50175        9616       40559
+Mem:           15988       14080         277           7        1629        1272
+Swap:          50175       10602       39573
 /dev/root                    146G  143G  2.7G  99% /
 /dev/mapper/buildvg-buildlv  100G   60G   41G  60% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
 procs=173
 NAME       TYPE       SIZE   USED PRIO
 /dev/dm-0  partition 1024M 121.3M   -2
-/dev/zram0 partition   48G   9.3G  100
+/dev/zram0 partition   48G  10.2G  100
 NAME       ALGORITHM DISKSIZE  DATA  COMPR  TOTAL STREAMS MOUNTPOINT
-/dev/zram0 zstd           48G  9.2G 715.2M 770.3M       4 [SWAP]
+/dev/zram0 zstd           48G 10.2G 878.7M 944.8M       4 [SWAP]
 soong_build[26392]: VmHWM: 1664 kB VmRSS: 1628 kB VmSwap: 108 kB 
-soong_build[26395]: VmHWM: 14303092 kB VmRSS: 13100384 kB VmSwap: 9524200 kB 
+soong_build[26395]: VmHWM: 14303092 kB VmRSS: 12597868 kB VmSwap: 10530476 kB 
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  26395 13099516 267 SNl      02:44 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/so
-   1670 84012  4.1 Sl         22:52 /tmp/provjobd3571980635
-    204 44244  0.0 SLsl       23:05 /sbin/multipathd -d -s
-   1716 25472  0.1 Sl         22:40 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
-    878 16524  0.0 Sl         22:55 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -run-exthandlers
-   2423 15772  0.0 Ssl        21:20 /usr/libexec/packagekitd
+  26395 12592152 265 SNl      02:55 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/so
+   1670 87860  4.4 Sl         23:03 /tmp/provjobd3571980635
+    204 44244  0.0 SLsl       23:16 /sbin/multipathd -d -s
+   1716 18800  0.1 Sl         22:51 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+    878 16340  0.0 Sl         23:06 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -run-exthandlers
+   2423 15260  0.0 Ssl        21:31 /usr/libexec/packagekitd
 -- earlyoom --
 mem avail:  2278 of 15988 MiB (14.25%), swap free: 50031 of 50175 MiB (99.71%)
 mem avail:   686 of 15988 MiB ( 4.29%), swap free: 48341 of 50175 MiB (96.34%)
