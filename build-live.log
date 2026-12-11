@@ -1,5 +1,40 @@
-[ci 05:02:06] zram swap active on /dev/zram0 (zstd): 48G logical, 10G RAM limit
-[ci 05:02:06] ##### ROUND 1 (tree 6dfec5c) #####
-Image.gz-dtb: kept 21 of 51 DTBs (msm-id [345]); 34359048 -> 25316999 bytes (saved 9042049)
-inject: done (6dfec5c)
-including device/xiaomi/tulip/vendorsetup.sh
+HOST_OS_EXTRA=Linux-6.8.0-1073-azure-x86_64-Ubuntu-22.04.5-LTS
+HOST_CROSS_OS=windows
+BUILD_ID=BP2A.250605.031.A2
+OUT_DIR=/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out
+SOONG_ONLY=false
+============================================
+[ci 05:02:41] lunch ok: TARGET_PRODUCT=twrp_tulip
+[ci 05:02:41] === BUILD: adbd recoveryimage ===
+fatal: not a git repository (or any parent up to mount point /home/runner/work/android_device_xiaomi_tulip-AERA)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+05:02:42 ************************************************************
+05:02:42 You are building on a machine with 15.6GB of RAM
+05:02:42 
+05:02:42 The minimum required amount of free memory is around 16GB,
+05:02:42 and even with that, some configurations may not work.
+05:02:42 
+05:02:42 If you run into segfaults or other errors, try reducing your
+05:02:42 -j value.
+05:02:42 ************************************************************
+Running product configuration...
+fatal: not a git repository (or any parent up to mount point /home/runner/work/android_device_xiaomi_tulip-AERA)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+============================================
+PLATFORM_VERSION_CODENAME=REL
+PLATFORM_VERSION=16.0.0
+TARGET_PRODUCT=twrp_tulip
+TARGET_BUILD_VARIANT=eng
+TARGET_ARCH=arm64
+TARGET_ARCH_VARIANT=armv8-a
+TARGET_CPU_VARIANT=generic
+TARGET_2ND_ARCH=arm
+TARGET_2ND_ARCH_VARIANT=armv8-a
+TARGET_2ND_CPU_VARIANT=generic
+HOST_OS=linux
+HOST_OS_EXTRA=Linux-6.8.0-1073-azure-x86_64-Ubuntu-22.04.5-LTS
+HOST_CROSS_OS=windows
+BUILD_ID=BP2A.250605.031.A2
+OUT_DIR=/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out
+SOONG_ONLY=false
+============================================
