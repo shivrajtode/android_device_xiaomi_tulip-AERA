@@ -1,40 +1,40 @@
-[ 58% 18244/31086] //system/vold:fscryptpolicyget clang++ fscryptpolicyget.cpp (priority: 14)
-[ 58% 18245/31086] //external/fmtlib:fmtlib clang++ src/format.cc (priority: 14)
-[ 58% 18246/31086] //external/f2fs-tools:fsck.f2fs link fsck.f2fs (priority: 14)
-[ 58% 18247/31086] //build/soong/scripts:gen_build_prop Precompile the python sources of gen_build_prop [linux_glibc] (priority: 14)
-[ 58% 18248/31086] //system/core/fastboot:fastbootd clang++ device/variables.cpp (priority: 14)
-[ 58% 18249/31086] //external/gwp_asan:gwp_asan clang++ gwp_asan/common.cpp (priority: 14)
-[ 58% 18250/31086] //external/gwp_asan:gwp_asan clang++ gwp_asan/crash_handler.cpp (priority: 14)
-[ 58% 18251/31086] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/common_posix.cpp (priority: 14)
-[ 58% 18252/31086] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/mutex_posix.cpp (priority: 14)
-[ 58% 18253/31086] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/guarded_pool_allocator_posix.cpp (priority: 14)
-[ 58% 18254/31086] //external/gwp_asan:gwp_asan clang++ gwp_asan/guarded_pool_allocator.cpp (priority: 14)
-[ 58% 18255/31086] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/utilities_posix.cpp (priority: 14)
-[ 58% 18256/31086] //external/gwp_asan:gwp_asan clang++ gwp_asan/stack_trace_compressor.cpp (priority: 14)
-[ 58% 18257/31086] //external/gwp_asan:gwp_asan_crash_handler clang++ gwp_asan/common.cpp (priority: 14)
-[ 58% 18258/31086] //external/gwp_asan:gwp_asan_crash_handler clang++ gwp_asan/platform_specific/common_posix.cpp (priority: 14)
-[ 58% 18259/31086] //external/gwp_asan:gwp_asan_crash_handler clang++ gwp_asan/crash_handler.cpp (priority: 14)
-[ 58% 18260/31086] //system/core/init:init_first_stage raw librustlibs.rs (priority: 14)
-[ 58% 18261/31086] cp /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong/.intermediates/bootable/recovery/init_recovery.rc/android_recovery_arm64_armv8-a/init.rc (priority: 14)
-[ 58% 18262/31086] //external/gwp_asan:gwp_asan_crash_handler clang++ gwp_asan/stack_trace_compressor.cpp (priority: 14)
-[ 58% 18263/31086] //external/gwp_asan:gwp_asan_crash_handler clang++ gwp_asan/platform_specific/utilities_posix.cpp (priority: 14)
-[ 58% 18264/31086]  (priority: 14)
-[ 58% 18265/31086] //system/security/keystore2:keystore2 clippy src/keystore2_main.rs (priority: 14)
-[ 58% 18266/31086] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc generate toc libaconfig_storage_read_api_cc.so [arm] (priority: 14)
-[ 58% 18267/31086] //packages/modules/adb/crypto:libadb_crypto link libadb_crypto.so (priority: 14)
-[ 58% 18268/31086] //packages/modules/adb/crypto:libadb_crypto static link libadb_crypto.a (priority: 14)
-[ 58% 18269/31086] //packages/modules/adb/proto:libadb_protos static link libadb_protos.a (priority: 14)
-[ 58% 18270/31086] //packages/modules/adb:libadb_sysdeps static link libadb_sysdeps.a (priority: 14)
-[ 58% 18271/31086] //packages/modules/adb/tls:libadb_tls_connection link libadb_tls_connection.so (priority: 14)
-[ 58% 18272/31086] //packages/modules/adb/tls:libadb_tls_connection static link libadb_tls_connection.a (priority: 14)
-[ 58% 18273/31086] //system/security/keystore:keystore_cli_v2 link keystore_cli_v2 (priority: 14)
-[ 58% 18274/31086] //packages/modules/adb/libs/adbconnection:libadbconnection_server static link libadbconnection_server.a (priority: 14)
-[ 58% 18275/31086] //packages/modules/adb:libadbd static link libadbd.a (priority: 14)
-[ 58% 18276/31086] //frameworks/native/libs/adbd_auth:libadbd_auth generate toc libadbd_auth.so (priority: 14)
-[ 58% 18277/31086] //packages/modules/adb:libadbd_core static link libadbd_core.a (priority: 14)
-[ 58% 18278/31086] //packages/modules/adb/libs/libadbd_fs:libadbd_fs generate toc libadbd_fs.so (priority: 14)
-[ 58% 18279/31086] //system/hwservicemanager:hwservicemanager clang++ service.cpp (priority: 14)
-[ 58% 18280/31086] //frameworks/native/libs/android_runtime_lazy:libandroid_runtime_lazy clang++ android_runtime_lazy.cpp [arm] (priority: 14)
-[ 58% 18281/31086] //packages/modules/adb/libs/adbconnection:libadbconnection_server link libadbconnection_server.so (priority: 14)
-[ 58% 18282/31086] //frameworks/native/libs/android_runtime_lazy:libandroid_runtime_lazy clang++ android_runtime_lazy.cpp (priority: 14)
-[ 58% 18283/31086] //frameworks/base/libs/androidfw:libandroidfw clang++ ApkParsing.cpp [arm] (priority: 14)
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+In file included from frameworks/base/libs/androidfw/AssetManager2.cpp:19:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
+   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
+      |                                      ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
+      |                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+ 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
+      |                                         ^
+frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
+  285 |   std::variant<Static, Dynamic> vector_;
+      |                                 ^
+frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
+  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
+      |                                        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+2 warnings generated.
