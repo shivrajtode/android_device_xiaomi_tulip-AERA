@@ -1,27 +1,3 @@
-[ 69% 21523/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk link android.hardware.vibrator-V1-ndk.so [arm] (priority: 13)
-[ 69% 21524/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk link android.hardware.vibrator-V1-ndk.so (priority: 13)
-[ 69% 21525/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp link android.hardware.vibrator-V2-cpp.so [arm] (priority: 13)
-[ 69% 21526/31086] //hardware/interfaces/health/1.0/default:android.hardware.health@1.0-convert clang++ convert.cpp (priority: 13)
-[ 69% 21527/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk link android.hardware.vibrator-V2-ndk.so [arm] (priority: 13)
-[ 69% 21528/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp link android.hardware.vibrator-V2-cpp.so (priority: 13)
-[ 69% 21529/31086] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 link android.hardware.vibrator@1.2.so [arm] (priority: 13)
-[ 69% 21530/31086] //bootable/recovery/aeraui:aera-audio-null-bridge rustc generated_rust_staticlib/librustlibs.rs (priority: 13)
-[ 69% 21531/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk link android.hardware.vibrator-V2-ndk.so (priority: 13)
-[ 69% 21532/31086] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 link android.hidl.token@1.0.so [arm] (priority: 13)
-[ 69% 21533/31086] //system/security/keystore2:android.system.keystore2-service.xml Process vintf fragment /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong/.intermediates/system/security/keystore2/android.system.keystore2-service.xml/android_common/android.system.keystore2-service.xml [common] (priority: 13)
-[ 69% 21534/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk link android.system.keystore2-V3-ndk.so [arm] (priority: 13)
-[ 69% 21535/31086] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 link android.system.suspend@1.0.so [arm] (priority: 13)
-[ 69% 21536/31086] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 link android.hardware.vibrator@1.2.so (priority: 13)
-[ 69% 21537/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk link android.system.keystore2-V3-ndk.so (priority: 13)
-[ 69% 21538/31086] //build/make/backported_fixes:applied_backported_fix_binpbs raw genrule_0.sbox.textproto (priority: 13)
-[ 69% 21539/31086] //build/make/backported_fixes:applied_backported_fixes_property_writer raw manifest.txt [linux_glibc common] (priority: 13)
-[ 69% 21540/31086] //system/hardware/interfaces/wifi/keystore/1.0:android.system.wifi.keystore@1.0 link android.system.wifi.keystore@1.0.so [arm] (priority: 13)
-[ 69% 21541/31086] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 link android.system.suspend@1.0.so (priority: 13)
-[ 69% 21542/31086] //system/hardware/interfaces/wifi/keystore/1.0:android.system.wifi.keystore@1.0 link android.system.wifi.keystore@1.0.so (priority: 13)
-[ 69% 21543/31086] //external/one-true-awk:awk link awk (priority: 13)
-[ 69% 21544/31086] cp /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong/.intermediates/external/bash/bash-etc/android_arm64_armv8-a/bash_logout (priority: 13)
-[ 69% 21545/31086] //build/make/backported_fixes:backported_fixes_main_lib javac [linux_glibc common] (priority: 13)
-[ 69% 21546/31086] //external/boringssl:bcm_object link bcm_object.o [apex31] (priority: 13)
 [ 69% 21547/31086] //system/extras/bootctl:bootctl link bootctl (priority: 13)
 [ 69% 21548/31086] //external/bc:bc link bc (priority: 13)
 [ 69% 21549/31086] //build/make/tools:check_radio_versions embedded python archive [linux_glibc] (priority: 13)
@@ -38,3 +14,27 @@
 [ 69% 21560/31086] //system/vold:fscryptpolicyget link fscryptpolicyget (priority: 13)
 [ 69% 21561/31086] //external/e2fsprogs/e2fsck:e2fsck link e2fsck (priority: 13)
 [ 69% 21562/31086] //build/soong/scripts:gen_build_prop embedded python archive [linux_glibc] (priority: 13)
+[ 69% 21563/31086] //system/hwservicemanager:hwservicemanager link hwservicemanager (priority: 13)
+[ 69% 21564/31086] //system/core/init:init_first_stage clang++ block_dev_initializer.cpp (priority: 13)
+[ 69% 21565/31086] //system/core/init:init_first_stage clang++ devices.cpp (priority: 13)
+[ 69% 21566/31086] //system/core/init:init_first_stage clang++ first_stage_console.cpp (priority: 13)
+[ 69% 21567/31086] //system/core/init:init_first_stage clang++ first_stage_main.cpp (priority: 13)
+[ 69% 21568/31086] //external/bash:bash link bash (priority: 13)
+[ 69% 21569/31086] //system/core/init:init_first_stage clang++ reboot_utils.cpp (priority: 13)
+[ 69% 21570/31086] //system/core/init:init_first_stage clang++ first_stage_init.cpp (priority: 13)
+[ 69% 21571/31086] //system/core/init:init_first_stage clang++ first_stage_mount.cpp (priority: 13)
+[ 69% 21572/31086] //system/core/init:init_first_stage clang++ selabel.cpp (priority: 13)
+[ 69% 21573/31086] //system/core/init:init_first_stage clang++ switch_root.cpp (priority: 13)
+[ 69% 21574/31086] //system/core/init:init_first_stage clang++ service_utils.cpp (priority: 13)
+[ 69% 21575/31086] //system/core/init:init_first_stage clang++ uevent_listener.cpp (priority: 13)
+system/core/init/uevent_listener.cpp:196:19: warning: ISO C++ requires field designators to be specified in declaration order; field 'events' will be initialized after field 'fd' [-Wreorder-init-list]
+  196 |             .fd = device_fd_.get(),
+      |             ~~~~~~^~~~~~~~~~~~~~~~
+system/core/init/uevent_listener.cpp:195:23: note: previous initialization for field 'events' is here
+  195 |             .events = POLLIN,
+      |                       ^~~~~~
+bionic/libc/kernel/uapi/asm-generic/poll.h:9:16: note: expanded from macro 'POLLIN'
+    9 | #define POLLIN 0x0001
+      |                ^~~~~~
+1 warning generated.
+[ 69% 21576/31086] //system/core/init:init_first_stage clang++ snapuserd_transition.cpp (priority: 13)
