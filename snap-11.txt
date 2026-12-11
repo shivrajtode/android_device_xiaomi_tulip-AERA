@@ -1,33 +1,33 @@
-### 05:08:09 snap=35
- 05:08:09 up 24 min,  0 users,  load average: 9.39, 9.80, 5.83
-PSI memory: some avg10=31.80 avg60=37.68 avg300=19.18 total=101937425
-PSI io: some avg10=5.19 avg60=8.01 avg300=17.89 total=446169269
-PSI cpu: some avg10=20.94 avg60=23.83 avg300=16.42 total=167609559
+### 05:10:30 snap=47
+ 05:10:30 up 27 min,  0 users,  load average: 14.16, 11.08, 6.81
+PSI memory: some avg10=44.45 avg60=41.15 avg300=27.76 total=161607013
+PSI io: some avg10=8.97 avg60=8.32 avg300=13.53 total=455332607
+PSI cpu: some avg10=17.58 avg60=21.84 avg300=18.61 total=199556244
                total        used        free      shared  buff/cache   available
-Mem:           15988       14398         333           8        1256         953
-Swap:          50175       11334       38841
+Mem:           15988       14627         279           7        1081         721
+Swap:          50175       15963       34212
 /dev/root                    146G  143G  2.7G  99% /
-/dev/mapper/buildvg-buildlv  100G   60G   41G  60% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
-procs=172
+/dev/mapper/buildvg-buildlv  100G   60G   40G  61% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
+procs=174
 NAME       TYPE       SIZE   USED PRIO
-/dev/dm-0  partition 1024M 121.2M   -2
-/dev/zram0 partition   48G    11G  100
+/dev/dm-0  partition 1024M 121.1M   -2
+/dev/zram0 partition   48G  15.5G  100
 NAME       ALGORITHM DISKSIZE  DATA COMPR TOTAL STREAMS MOUNTPOINT
-/dev/zram0 zstd           48G 10.9G  1.2G  1.5G       4 [SWAP]
-soong_build[26392]: VmHWM: 1664 kB VmRSS: 1628 kB VmSwap: 108 kB 
-soong_build[26395]: VmHWM: 14303092 kB VmRSS: 12375680 kB VmSwap: 11290884 kB 
+/dev/zram0 zstd           48G 15.5G  2.2G  2.3G       4 [SWAP]
+soong_build[26392]: VmHWM: 1664 kB VmRSS: 1624 kB VmSwap: 108 kB 
+soong_build[26395]: VmHWM: 14303092 kB VmRSS: 11756616 kB VmSwap: 16040112 kB 
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  26395 12380692 256 SNl      04:31 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/so
-   1670 85704  6.4 Sl         24:39 /tmp/provjobd3571980635
-    204 44244  0.0 SLsl       24:52 /sbin/multipathd -d -s
-   1716 27772  0.1 Sl         24:27 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
-    720 15888  0.0 Ssl        24:43 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
-    878 15676  0.0 Sl         24:42 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -run-exthandlers
+  26395 11755288 245 SNl      06:51 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/so
+   1670 82264  9.1 Sl         26:59 /tmp/provjobd3571980635
+    204 44244  0.0 SLsl       27:12 /sbin/multipathd -d -s
+   1716 21144  0.1 Sl         26:47 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+   1736 16284  0.5 Sl         26:46 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+    878 14600  0.0 Sl         27:02 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -run-exthandlers
 -- earlyoom --
-mem avail:  1525 of 15988 MiB ( 9.54%), swap free: 39262 of 50175 MiB (78.25%)
-mem avail:   960 of 15988 MiB ( 6.01%), swap free: 39753 of 50175 MiB (79.23%)
-mem avail:  1018 of 15988 MiB ( 6.37%), swap free: 39209 of 50175 MiB (78.14%)
-mem avail:   902 of 15988 MiB ( 5.64%), swap free: 38891 of 50175 MiB (77.51%)
+mem avail:   563 of 15988 MiB ( 3.53%), swap free: 38606 of 50175 MiB (76.94%)
+mem avail:  1048 of 15988 MiB ( 6.56%), swap free: 36945 of 50175 MiB (73.63%)
+mem avail:  1115 of 15988 MiB ( 6.98%), swap free: 36147 of 50175 MiB (72.04%)
+mem avail:  1059 of 15988 MiB ( 6.63%), swap free: 34936 of 50175 MiB (69.63%)
 -- dmesg --
 [  137.259968] systemd-fstab-generator[3792]: x-systemd.device-timeout ignored for ephemeral0
 [  137.458826] systemd-fstab-generator[3831]: Checking was requested for "ephemeral0", but it is not a device.
