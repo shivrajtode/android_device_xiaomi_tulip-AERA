@@ -1,31 +1,31 @@
-### 05:27:30 snap=134
- 05:27:30 up 44 min,  0 users,  load average: 4.28, 4.63, 5.20
-PSI memory: some avg10=0.00 avg60=0.00 avg300=3.63 total=308971268
-PSI io: some avg10=0.08 avg60=0.42 avg300=3.69 total=529684468
-PSI cpu: some avg10=6.58 avg60=8.94 avg300=10.59 total=323544727
+### 05:27:42 snap=135
+ 05:27:42 up 44 min,  0 users,  load average: 4.22, 4.60, 5.18
+PSI memory: some avg10=0.00 avg60=0.00 avg300=3.48 total=308972065
+PSI io: some avg10=0.34 avg60=0.43 avg300=3.56 total=529761539
+PSI cpu: some avg10=7.68 avg60=8.87 avg300=10.51 total=324618989
                total        used        free      shared  buff/cache   available
-Mem:           15988        5730        1346          15        8911        9895
+Mem:           15988        5931        1100          15        8956        9694
 Swap:          50175        1575       48600
 /dev/root                    146G  143G  2.7G  99% /
 /dev/mapper/buildvg-buildlv  100G   69G   32G  69% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
-procs=177
+procs=178
 NAME       TYPE       SIZE   USED PRIO
 /dev/dm-0  partition 1024M 119.1M   -2
 /dev/zram0 partition   48G   1.4G  100
 NAME       ALGORITHM DISKSIZE  DATA  COMPR TOTAL STREAMS MOUNTPOINT
 /dev/zram0 zstd           48G  1.4G 170.9M  180M       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  31770 4659912 4.3 SNs       10:01 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
-   1670 97600 14.4 Sl         43:59 /tmp/provjobd3571980635
-  49868 87904  0.0 RN         00:00 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -mthumb -Os -fomit-frame-pointer -ml
-  49874 83696  0.0 RN         00:00 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -mthumb -Os -fomit-frame-pointer -ml
-  49879 66060  0.0 RN         00:00 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -mthumb -Os -fomit-frame-pointer -ml
-    204 44244  0.0 SLsl       44:12 /sbin/multipathd -d -s
+  31770 4660236 4.2 SNs       10:13 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
+  51282 161044 93.5 RN        00:02 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
+  51298 150212 132 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
+  51304 131640 105 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
+  51310 102272 77.0 RN        00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
+   1670 98020 14.4 Sl         44:11 /tmp/provjobd3571980635
 -- earlyoom --
-mem avail:  9667 of 15988 MiB (60.46%), swap free: 48599 of 50175 MiB (96.86%)
 mem avail:  9179 of 15988 MiB (57.41%), swap free: 48600 of 50175 MiB (96.86%)
 mem avail:  9122 of 15988 MiB (57.06%), swap free: 48600 of 50175 MiB (96.86%)
 mem avail:  8826 of 15988 MiB (55.20%), swap free: 48600 of 50175 MiB (96.86%)
+mem avail:  9725 of 15988 MiB (60.83%), swap free: 48600 of 50175 MiB (96.86%)
 -- dmesg --
 [  137.259968] systemd-fstab-generator[3792]: x-systemd.device-timeout ignored for ephemeral0
 [  137.458826] systemd-fstab-generator[3831]: Checking was requested for "ephemeral0", but it is not a device.
