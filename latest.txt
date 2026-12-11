@@ -1,13 +1,15 @@
-### 05:24:12 snap=117
- 05:24:12 up 40 min,  0 users,  load average: 4.87, 5.00, 5.43
-PSI memory: some avg10=0.00 avg60=0.06 avg300=7.20 total=308856621
-PSI io: some avg10=1.62 avg60=1.20 avg300=6.81 total=528181530
-PSI cpu: some avg10=7.95 avg60=14.82 avg300=11.84 total=303859558
+### 05:24:23 snap=118
+ 05:24:23 up 41 min,  0 users,  load average: 4.73, 4.97, 5.42
+PSI memory: some avg10=0.00 avg60=0.04 avg300=6.90 total=308856714
+PSI io: some avg10=1.36 avg60=1.29 avg300=6.61 total=528260564
+PSI cpu: some avg10=6.62 avg60=13.32 avg300=11.62 total=304641246
                total        used        free      shared  buff/cache   available
-Mem:           15988        6906         458          15        8623        8718
+Mem:           15988        5775        1412          15        8800        9849
 Swap:          50175        1576       48599
 /dev/root                    146G  143G  2.7G  99% /
-/dev/mapper/buildvg-buildlv  100G   68G   33G  68% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
+/dev/mapper/buildvg-buildlv  100G   68G   32G  68% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
+find: ‘/proc/41133’: No such file or directory
+find: ‘/proc/41134’: No such file or directory
 procs=178
 NAME       TYPE       SIZE   USED PRIO
 /dev/dm-0  partition 1024M 119.1M   -2
@@ -15,12 +17,12 @@ NAME       TYPE       SIZE   USED PRIO
 NAME       ALGORITHM DISKSIZE  DATA  COMPR TOTAL STREAMS MOUNTPOINT
 /dev/zram0 zstd           48G  1.4G 171.1M  180M       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  31770 4654916 6.1 SNs       06:43 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
-  39309 1238492 92.7 SNl      00:40 prebuilts/rust/linux-x86/1.83.0/bin/rustc -C linker=/home/runner/work/android_device_xiaomi_tulip-AERA/android_dev
-   1670 96852 14.3 Sl         40:41 /tmp/provjobd3571980635
-  40577 94624 38.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
-  40582 81660  0.0 RN         00:00 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
-  40587 52652  0.0 RN         00:00 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
+  31770 4655396 6.0 RNs       06:54 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
+   1670 97028 14.3 Sl         40:52 /tmp/provjobd3571980635
+  41140 92796  0.0 RN         00:00 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
+  41146 81140  0.0 RN         00:00 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
+  41152 53308  0.0 RN         00:00 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
+    204 44244  0.0 SLsl       41:05 /sbin/multipathd -d -s
 -- earlyoom --
 mem avail:  9657 of 15988 MiB (60.40%), swap free: 48598 of 50175 MiB (96.86%)
 mem avail:  8834 of 15988 MiB (55.26%), swap free: 48598 of 50175 MiB (96.86%)
