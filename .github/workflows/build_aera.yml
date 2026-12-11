@@ -89,9 +89,12 @@ jobs:
         if: ${{ hashFiles('device_tree/ci/build.sh') != '' && (github.event_name == 'push' || inputs.publish_release) }}
         uses: softprops/action-gh-release@v2
         with:
+          draft: true
+          prerelease: true
           tag_name: aera-tulip-v${{ github.run_number }}
           name: AERA Recovery for Redmi Note 6 Pro (tulip) - Build ${{ github.run_number }}
-          body: |
+            body: |
+            **UNTESTED - may not boot. Try `fastboot boot recovery.img` first. Do not flash blindly.**
             ## AERA Recovery for Xiaomi Redmi Note 6 Pro (`tulip`)
 
             - **Size:** ${{ env.IMG_SIZE }} bytes (partition limit 67108864)
