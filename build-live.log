@@ -1,40 +1,40 @@
-[ 57% 17881/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibrator.cpp (priority: 14)
-[ 57% 17882/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp (priority: 14)
-[ 57% 17883/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Braking.cpp [arm] (priority: 14)
-[ 57% 17884/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/PrimitivePwle.cpp (priority: 14)
-[ 57% 17885/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorManager.cpp (priority: 14)
-[ 57% 17886/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm] (priority: 14)
-[ 57% 17887/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Effect.cpp [arm] (priority: 14)
-[ 57% 17888/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/EffectStrength.cpp [arm] (priority: 14)
-[ 57% 17889/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/ActivePwle.cpp [arm] (priority: 14)
-[ 57% 17890/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/BrakingPwle.cpp [arm] (priority: 14)
-[ 57% 17891/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp [arm] (priority: 14)
-[ 57% 17892/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibrator.cpp [arm] (priority: 14)
-[ 57% 17893/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm] (priority: 14)
-[ 57% 17894/31086] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 generate toc android.hardware.vibrator@1.1.so (priority: 14)
-[ 57% 17895/31086] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 generate toc android.hardware.vibrator@1.1.so [arm] (priority: 14)
-[ 57% 17896/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorManager.cpp [arm] (priority: 14)
-[ 57% 17897/31086] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/PrimitivePwle.cpp [arm] (priority: 14)
-[ 57% 17898/31086] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp (priority: 14)
-[ 57% 17899/31086] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 generate toc android.hidl.token@1.0.so (priority: 14)
-[ 57% 17900/31086] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp [arm] (priority: 14)
-[ 57% 17901/31086] //system/security/keystore2/aidl:android.security.maintenance-ndk static link android.security.maintenance-ndk.a (priority: 14)
-[ 57% 17902/31086] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp (priority: 14)
-[ 57% 17903/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp (priority: 14)
-[ 57% 17904/31086] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp [arm] (priority: 14)
-[ 57% 17905/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/Domain.cpp (priority: 14)
-[ 57% 17906/31086] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp [arm] (priority: 14)
-[ 57% 17907/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/Authorization.cpp (priority: 14)
-[ 57% 17908/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp (priority: 14)
-[ 57% 17909/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp (priority: 14)
-[ 57% 17910/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp (priority: 14)
-[ 57% 17911/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp (priority: 14)
-[ 57% 17912/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyDescriptor.cpp (priority: 14)
-[ 57% 17913/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreService.cpp (priority: 14)
-[ 57% 17914/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyPermission.cpp (priority: 14)
-[ 57% 17915/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp (priority: 14)
-[ 57% 17916/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/ResponseCode.cpp (priority: 14)
-[ 57% 17917/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyMetadata.cpp (priority: 14)
-[ 57% 17918/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/OperationChallenge.cpp (priority: 14)
-[ 57% 17919/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyParameters.cpp (priority: 14)
-[ 57% 17920/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/Domain.cpp [arm] (priority: 14)
+  100 | extern void sh_erange PARAMS((char *, char *));
+      |                                             ^
+./history.def:228:27: warning: passing 'const char *' to parameter of type 'char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  228 |           sh_erange (delete_arg, _("history position"));
+      |                                  ^~~~~~~~~~~~~~~~~~~~~
+external/bash/builtins/../bashintl.h:36:18: note: expanded from macro '_'
+   36 | #define _(msgid)        gettext(msgid)
+      |                         ^~~~~~~~~~~~~~
+external/bash/include/gettext.h:46:25: note: expanded from macro 'gettext'
+   46 | # define gettext(Msgid) ((const char *) (Msgid))
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/builtins/common.h:100:45: note: passing argument to parameter here
+  100 | extern void sh_erange PARAMS((char *, char *));
+      |                                             ^
+./history.def:240:31: warning: passing 'const char *' to parameter of type 'char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  240 |               sh_erange (delete_arg, _("history position"));
+      |                                      ^~~~~~~~~~~~~~~~~~~~~
+external/bash/builtins/../bashintl.h:36:18: note: expanded from macro '_'
+   36 | #define _(msgid)        gettext(msgid)
+      |                         ^~~~~~~~~~~~~~
+external/bash/include/gettext.h:46:25: note: expanded from macro 'gettext'
+   46 | # define gettext(Msgid) ((const char *) (Msgid))
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/builtins/common.h:100:45: note: passing argument to parameter here
+  100 | extern void sh_erange PARAMS((char *, char *));
+      |                                             ^
+./history.def:247:27: warning: passing 'const char *' to parameter of type 'char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  247 |           sh_erange (delete_arg, _("history position"));
+      |                                  ^~~~~~~~~~~~~~~~~~~~~
+external/bash/builtins/../bashintl.h:36:18: note: expanded from macro '_'
+   36 | #define _(msgid)        gettext(msgid)
+      |                         ^~~~~~~~~~~~~~
+external/bash/include/gettext.h:46:25: note: expanded from macro 'gettext'
+   46 | # define gettext(Msgid) ((const char *) (Msgid))
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/builtins/common.h:100:45: note: passing argument to parameter here
+  100 | extern void sh_erange PARAMS((char *, char *));
+      |                                             ^
+6 warnings generated.
+[ 57% 17982/31086] //external/bash:bash clang builtins/inlib.c (priority: 14)
