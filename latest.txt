@@ -1,26 +1,26 @@
-### 05:02:08 snap=4
- 05:02:08 up 18 min,  0 users,  load average: 2.56, 2.85, 2.56
-PSI memory: some avg10=0.00 avg60=1.17 avg300=1.74 total=26297975
-PSI io: some avg10=23.94 avg60=44.53 avg300=36.10 total=403541449
-PSI cpu: some avg10=0.53 avg60=0.54 avg300=1.91 total=84947270
+### 05:02:20 snap=5
+ 05:02:20 up 19 min,  0 users,  load average: 2.70, 2.87, 2.57
+PSI memory: some avg10=0.00 avg60=0.96 avg300=1.67 total=26297977
+PSI io: some avg10=19.47 avg60=40.08 avg300=35.47 total=405773813
+PSI cpu: some avg10=23.61 avg60=6.09 avg300=3.07 total=89161649
                total        used        free      shared  buff/cache   available
-Mem:           15988         965        5862          35        9160       14638
+Mem:           15988        1017        4474          35       10496       14586
 Swap:          50175         127       50048
 /dev/root                    146G  143G  2.7G  99% /
 /dev/mapper/buildvg-buildlv  100G   59G   42G  59% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
-procs=181
+procs=179
 NAME       TYPE       SIZE   USED PRIO
 /dev/dm-0  partition 1024M 127.8M   -2
 /dev/zram0 partition   48G     0B  100
 NAME       ALGORITHM DISKSIZE DATA COMPR TOTAL STREAMS MOUNTPOINT
 /dev/zram0 zstd           48G   4K   59B   20K       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-   1736 88856  0.5 Sl         18:24 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
-   1670 86488  1.4 Sl         18:37 /tmp/provjobd3571980635
-   1716 60120  0.1 Sl         18:25 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
-    204 44244  0.0 SLsl       18:50 /sbin/multipathd -d -s
-    878 20064  0.1 Sl         18:40 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -run-exthandlers
-   2423 19164  0.0 Ssl        17:05 /usr/libexec/packagekitd
+   1670 88804  1.5 Sl         18:49 /tmp/provjobd3571980635
+   1736 88920  0.5 Sl         18:36 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+   1716 60120  0.1 Sl         18:37 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+    204 44244  0.0 SLsl       19:02 /sbin/multipathd -d -s
+  23764 21992  6.0 Sl         00:01 prebuilts/go/linux-x86/pkg/tool/linux_amd64/link -o /home/runner/work/android_device_xiaomi_tulip-AERA/android_dev
+    878 20064  0.1 Sl         18:52 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -run-exthandlers
 -- earlyoom --
 mem total: 15988 MiB, swap total: 50175 MiB
 sending SIGTERM when mem <=  1.00% and swap <= 100.00%,
