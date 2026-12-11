@@ -1,10 +1,10 @@
-### 05:20:54 snap=100
- 05:20:54 up 37 min,  0 users,  load average: 4.66, 5.18, 5.59
-PSI memory: some avg10=0.17 avg60=1.56 avg300=14.22 total=308662329
-PSI io: some avg10=1.27 avg60=8.81 avg300=12.63 total=525604715
-PSI cpu: some avg10=6.38 avg60=7.87 avg300=10.45 total=278456340
+### 05:21:06 snap=101
+ 05:21:06 up 37 min,  0 users,  load average: 4.79, 5.19, 5.59
+PSI memory: some avg10=0.05 avg60=1.28 avg300=13.65 total=308663069
+PSI io: some avg10=2.02 avg60=7.69 avg300=12.22 total=525939906
+PSI cpu: some avg10=5.96 avg60=7.62 avg300=10.30 total=279207994
                total        used        free      shared  buff/cache   available
-Mem:           15988        6475         697          14        8815        9126
+Mem:           15988        6621         509          14        8857        8980
 Swap:          50175        1579       48596
 /dev/root                    146G  143G  2.7G  99% /
 /dev/mapper/buildvg-buildlv  100G   68G   33G  68% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
@@ -15,12 +15,12 @@ NAME       TYPE       SIZE   USED PRIO
 NAME       ALGORITHM DISKSIZE  DATA  COMPR  TOTAL STREAMS MOUNTPOINT
 /dev/zram0 zstd           48G  1.4G 171.8M 180.1M       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  31770 4652480 11.9 SNs      03:26 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
-  36569 745668 92.7 SNl       00:27 prebuilts/rust/linux-x86/1.83.0/bin/rustc -C linker=/home/runner/work/android_device_xiaomi_tulip-AERA/android_dev
-  36879 244836 87.6 SNl       00:05 prebuilts/rust/linux-x86/1.83.0/bin/rustc -C linker=/home/runner/work/android_device_xiaomi_tulip-AERA/android_dev
-  36911 148440 71.0 RN        00:02 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
-   1670 88656 14.2 Sl         37:24 /tmp/provjobd3571980635
-  36920 53156 12.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+  31770 4652572 11.3 SNs      03:37 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
+  36569 845420 94.5 SNl       00:38 prebuilts/rust/linux-x86/1.83.0/bin/rustc -C linker=/home/runner/work/android_device_xiaomi_tulip-AERA/android_dev
+  37048 208928 99.0 RN        00:03 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+  37065 149860 137 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+  37071 97696 69.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+   1670 88984 14.2 Sl         37:35 /tmp/provjobd3571980635
 -- earlyoom --
 mem avail:  8636 of 15988 MiB (54.02%), swap free: 49936 of 50175 MiB (99.52%)
 mem avail:  8715 of 15988 MiB (54.51%), swap free: 49937 of 50175 MiB (99.52%)
