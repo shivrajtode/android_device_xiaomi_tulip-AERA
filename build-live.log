@@ -1,40 +1,40 @@
-system/update_engine/payload_consumer/install_operation_executor.cc:257:28: warning: 'BSDIFF' is deprecated [-Wdeprecated-declarations]
-  257 |     case InstallOperation::BSDIFF:
-      |                            ^
-/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_recovery_arm64_armv8-a_static/gen/proto/update_engine/update_metadata.pb.h:936:3: note: 'BSDIFF' has been explicitly marked deprecated here
-  936 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type BSDIFF =
-      |   ^
-external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
-  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
-      |                                                  ^
-1 warning generated.
-[ 54% 16906/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/mount_history.cc (priority: 15)
-[ 54% 16907/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/payload_constants.cc (priority: 15)
-system/update_engine/payload_consumer/payload_constants.cc:77:28: warning: 'BSDIFF' is deprecated [-Wdeprecated-declarations]
-   77 |     case InstallOperation::BSDIFF:
-      |                            ^
-/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_recovery_arm64_armv8-a_static/gen/proto/update_engine/update_metadata.pb.h:936:3: note: 'BSDIFF' has been explicitly marked deprecated here
-  936 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type BSDIFF =
-      |   ^
-external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
-  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
-      |                                                  ^
-system/update_engine/payload_consumer/payload_constants.cc:78:28: warning: 'MOVE' is deprecated [-Wdeprecated-declarations]
-   78 |     case InstallOperation::MOVE:
-      |                            ^
-/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_recovery_arm64_armv8-a_static/gen/proto/update_engine/update_metadata.pb.h:934:3: note: 'MOVE' has been explicitly marked deprecated here
-  934 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type MOVE =
-      |   ^
-external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
-  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
-      |                                                  ^
-2 warnings generated.
-[ 54% 16908/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/payload_metadata.cc (priority: 15)
-[ 54% 16909/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/install_plan.cc (priority: 15)
-[ 54% 16910/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/payload_verifier.cc (priority: 15)
-[ 54% 16911/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/partition_writer.cc (priority: 15)
-[ 54% 16912/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/partition_writer_factory_android.cc (priority: 15)
-[ 54% 16913/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/vabc_partition_writer.cc (priority: 15)
-[ 54% 16914/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/xor_extent_writer.cc (priority: 15)
-[ 54% 16915/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/block_extent_writer.cc (priority: 15)
-[ 54% 16916/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/snapshot_extent_writer.cc (priority: 15)
+[ 54% 16939/31086] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang col32cb16blend.S [arm] (priority: 15)
+[ 54% 16940/31086] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang t32cb16blend.S [arm] (priority: 15)
+[ 54% 16941/31086] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang col32cb16blend_neon.S [arm] (priority: 15)
+[ 54% 16942/31086] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/CodeCache.cpp [arm] (priority: 15)
+[ 54% 16943/31086] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ picker.cpp [arm] (priority: 15)
+[ 54% 16944/31086] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ fixed.cpp [arm] (priority: 15)
+[ 54% 16945/31086] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ trap.cpp [arm] (priority: 15)
+[ 54% 16946/31086] //external/libpng:libpng static link libpng.a (priority: 15)
+[ 54% 16947/31086] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/ARMAssembler.cpp [arm] (priority: 15)
+[ 54% 16948/31086] //system/core/libprocessgroup/setup:libprocessgroup_setup generate toc libprocessgroup_setup.so (priority: 15)
+[ 54% 16949/31086] //system/core/libprocessgroup:libprocessgroup strip libprocessgroup.so (priority: 15)
+[ 54% 16950/31086] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ pixelflinger.cpp [arm] (priority: 15)
+[ 54% 16951/31086] //system/core/libprocessgroup/util:libprocessgroup_util clang++ cgroup_controller.cpp [arm] (priority: 15)
+[ 54% 16952/31086] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser static link libpropertyinfoparser.a (priority: 15)
+[ 54% 16953/31086] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser static link libpropertyinfoparser.a (priority: 15)
+[ 54% 16954/31086] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer static link libpropertyinfoserializer.a (priority: 15)
+[ 54% 16955/31086] //external/protobuf:libprotobuf-cpp-lite static link libprotobuf-cpp-lite.a (priority: 15)
+[ 54% 16956/31086] //system/core/libprocessgroup/util:libprocessgroup_util clang++ cgroup_descriptor.cpp [arm] (priority: 15)
+[ 54% 16957/31086] //external/protobuf:libprotobuf-cpp-lite generate toc libprotobuf-cpp-lite.so [arm] (priority: 15)
+[ 54% 16958/31086] //external/protobuf:libprotobuf-cpp-lite static link libprotobuf-cpp-lite.a (priority: 15)
+[ 54% 16959/31086] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ scanline.cpp [arm] (priority: 15)
+[ 54% 16960/31086] //external/puffin:libpuffpatch clang++ src/bit_writer.cc (priority: 15)
+[ 54% 16961/31086] //external/puffin:libpuffpatch clang++ src/bit_reader.cc (priority: 15)
+[ 54% 16962/31086] //external/puffin:libpuffpatch clang++ proto/external/puffin/puffin/src/puffin.pb.cc (priority: 15)
+[ 54% 16963/31086] //system/core/libprocessgroup/util:libprocessgroup_util clang++ util.cpp [arm] (priority: 15)
+[ 54% 16964/31086] //external/puffin:libpuffpatch clang++ src/brotli_util.cc (priority: 15)
+[ 54% 16965/31086] //external/puffin:libpuffpatch clang++ src/huffer.cc (priority: 15)
+[ 54% 16966/31086] //external/puffin:libpuffpatch clang++ src/memory_stream.cc (priority: 15)
+[ 54% 16967/31086] //external/puffin:libpuffpatch clang++ src/huffman_table.cc (priority: 15)
+[ 54% 16968/31086] //external/puffin:libpuffpatch clang++ src/puff_reader.cc (priority: 15)
+[ 54% 16969/31086] //external/puffin:libpuffpatch clang++ src/puff_writer.cc (priority: 15)
+[ 54% 16970/31086] //bootable/recovery:librecovery_fastboot static link librecovery_fastboot.a (priority: 15)
+[ 54% 16971/31086] //external/puffin:libpuffpatch clang++ src/puffer.cc (priority: 15)
+[ 54% 16972/31086] //bootable/recovery/recovery_utils:librecovery_utils static link librecovery_utils.a (priority: 15)
+[ 54% 16973/31086] //external/puffin:libpuffpatch clang++ src/puffin_stream.cc (priority: 15)
+[ 54% 16974/31086] //bootable/recovery:librecovery_fastboot clang++ fastboot/fastboot.cpp [arm] (priority: 15)
+[ 54% 16975/31086] //external/puffin:libpuffpatch clang++ src/puffpatch.cc (priority: 15)
+[ 54% 16976/31086] //bootable/recovery/recovery_utils:librecovery_utils clang++ battery_utils.cpp [arm] (priority: 15)
+[ 54% 16977/31086] //bootable/recovery/recovery_utils:librecovery_utils clang++ logging.cpp [arm] (priority: 15)
+[ 54% 16978/31086] //bootable/recovery/recovery_utils:librecovery_utils clang++ parse_install_logs.cpp [arm] (priority: 15)
