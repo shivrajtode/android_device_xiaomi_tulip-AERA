@@ -1,40 +1,40 @@
-[ 56% 17434/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/vendor/lib64/android.hardware.health@2.0.so (priority: 14)
-[ 56% 17435/31086] target Prebuilt: android.hardware.health@1.0.vendor (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/SHARED_LIBRARIES/android.hardware.health@1.0.vendor_intermediates/android.hardware.health@1.0.vendor.so) (priority: 14)
-[ 56% 17436/31086] target Prebuilt: android.hardware.boot@1.2 (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/SHARED_LIBRARIES/android.hardware.boot@1.2_intermediates/android.hardware.boot@1.2.so) (priority: 14)
-[ 56% 17437/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/system/lib64/android.hardware.boot@1.1.so (priority: 14)
-[ 56% 17438/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/system/lib64/libpng.so (priority: 14)
-[ 56% 17439/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/system/lib64/android.hardware.health@2.0.so (priority: 14)
-[ 56% 17440/31086] target Prebuilt: android.hardware.health@1.0 (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/SHARED_LIBRARIES/android.hardware.health@1.0_intermediates/android.hardware.health@1.0.so) (priority: 14)
-[ 56% 17441/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/system/lib64/libprocinfo.so (priority: 14)
-[ 56% 17442/31086] target  C: dump_image <= bootable/recovery/flashutils/dump_image.c (priority: 14)
-[ 56% 17443/31086] build /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/SHARED_LIBRARIES/libflashutils_intermediates/libflashutils.so.toc (priority: 14)
-[ 56% 17444/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/system/lib64/libext2_e2p.so (priority: 14)
-[ 56% 17445/31086] target Prebuilt: e2fsdroid (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/EXECUTABLES/e2fsdroid_intermediates/e2fsdroid) (priority: 14)
-[ 56% 17446/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/system/lib64/libext2_misc.so (priority: 14)
-[ 56% 17447/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/system/lib64/libselinux.so (priority: 14)
-[ 56% 17448/31086] target  C: erase_image <= bootable/recovery/flashutils/erase_image.c (priority: 14)
-[ 56% 17449/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/recovery/root/system/lib64/android.hardware.boot-V1-ndk.so (priority: 14)
-[ 56% 17450/31086] target Prebuilt: libbinder_ndk.recovery (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/SHARED_LIBRARIES/libbinder_ndk.recovery_intermediates/libbinder_ndk.recovery.so) (priority: 14)
-[ 56% 17451/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root/system/lib64/libbinder.so (priority: 14)
-[ 56% 17452/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/recovery/root/system/lib64/android.hardware.boot@1.2.so (priority: 14)
-[ 56% 17453/31086] target Prebuilt: android.hardware.boot@1.1.recovery (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/SHARED_LIBRARIES/android.hardware.boot@1.1.recovery_intermediates/android.hardware.boot@1.1.recovery.so) (priority: 14)
-[ 56% 17454/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root/system/lib64/android.hardware.boot@1.0.so (priority: 14)
-[ 56% 17455/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/recovery/root/system/lib64/android.hardware.fastboot@1.0.so (priority: 14)
-[ 56% 17456/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/recovery/root/system/lib64/android.hardware.health@1.0.so (priority: 14)
-[ 56% 17457/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/recovery/root/system/lib64/libfs_mgr.so (priority: 14)
-[ 56% 17458/31086] target Prebuilt: libfec.recovery (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/SHARED_LIBRARIES/libfec.recovery_intermediates/libfec.recovery.so) (priority: 14)
-[ 56% 17459/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root/system/lib64/libcrypto_utils.so (priority: 14)
-[ 56% 17460/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root/system/lib64/libext4_utils.so (priority: 14)
-[ 56% 17461/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root/system/lib64/libsquashfs_utils.so (priority: 14)
-[ 56% 17462/31086] target Prebuilt: liblp.recovery (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/SHARED_LIBRARIES/liblp.recovery_intermediates/liblp.recovery.so) (priority: 14)
-[ 56% 17463/31086] target Prebuilt: e2fsdroid.recovery (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/EXECUTABLES/e2fsdroid.recovery_intermediates/e2fsdroid) (priority: 14)
-[ 56% 17464/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root/system/lib64/libext2_misc.so (priority: 14)
-[ 56% 17465/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root/system/lib64/libselinux.so (priority: 14)
-[ 56% 17466/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/recovery/root/system/lib64/libgsi.so (priority: 14)
-[ 56% 17467/31086] target  C: flash_image <= bootable/recovery/flashutils/flash_image.c (priority: 14)
-[ 56% 17468/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/system/lib64/libcrypto_utils.so (priority: 14)
-[ 56% 17469/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/system/lib64/libext4_utils.so (priority: 14)
-[ 56% 17470/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/system/lib64/libaconfig_storage_read_api_cc.so (priority: 14)
-[ 56% 17471/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/system/lib64/server_configurable_flags.so (priority: 14)
-[ 56% 17472/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/system/lib64/android.system.suspend-V1-ndk.so (priority: 14)
-[ 56% 17473/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/system/lib64/liblogwrap.so (priority: 14)
+[ 56% 17710/31086] Copy: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj_arm/SHARED_LIBRARIES/libbootloader_message_intermediates/libbootloader_message.so.toc (priority: 14)
+[ 56% 17711/31086] Copy: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj_arm/SHARED_LIBRARIES/libchrome_intermediates/libchrome.so.toc (priority: 14)
+[ 56% 17712/31086] Copy: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj_arm/SHARED_LIBRARIES/libsysutils_intermediates/libsysutils.so.toc (priority: 14)
+[ 56% 17713/31086] Copy: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj_arm/SHARED_LIBRARIES/libgatekeeper_aidl_intermediates/libgatekeeper_aidl.so.toc (priority: 14)
+[ 56% 17714/31086] target Prebuilt: libscrypt_static_32 (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj_arm/STATIC_LIBRARIES/libscrypt_static_intermediates/libscrypt_static.a) (priority: 14)
+[ 56% 17715/31086] target Prebuilt: libvold_32 (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj_arm/STATIC_LIBRARIES/libvold_intermediates/libvold.a) (priority: 14)
+[ 56% 17716/31086] target Prebuilt: libasync_safe_32 (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj_arm/STATIC_LIBRARIES/libasync_safe_intermediates/libasync_safe.a) (priority: 14)
+[ 56% 17717/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/system/lib64/libtwadbbu.so (priority: 14)
+[ 56% 17718/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/system/lib/libsqlite.so (priority: 14)
+[ 56% 17719/31086] target thumb C++: libtwadbbu_32 <= bootable/recovery/adbbu/libtwadbbu.cpp (priority: 14)
+bootable/recovery/adbbu/libtwadbbu.cpp:43:6: warning: variable 'bytes' set but not used [-Wunused-but-set-variable]
+   43 |         int bytes;
+      |             ^
+1 warning generated.
+[ 57% 17720/31086] build /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj_arm/SHARED_LIBRARIES/libtwrpdigest_intermediates/libtwrpdigest.so.toc (priority: 14)
+[ 57% 17721/31086] target SharedLib: libtwrpmtp-ffs (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/SHARED_LIBRARIES/libtwrpmtp-ffs_intermediates/LINKED/libtwrpmtp-ffs.so) (priority: 14)
+[ 57% 17722/31086] target thumb C++: libtwadbbu_32 <= bootable/recovery/adbbu/twrpback.cpp (priority: 14)
+bootable/recovery/adbbu/twrpback.cpp:513:7: warning: variable 'compressed' set but not used [-Wunused-but-set-variable]
+  513 |         bool compressed, tweofrcvd, extraData;
+      |              ^
+bootable/recovery/adbbu/twrpback.cpp:513:30: warning: variable 'extraData' set but not used [-Wunused-but-set-variable]
+  513 |         bool compressed, tweofrcvd, extraData;
+      |                                     ^
+2 warnings generated.
+[ 57% 17723/31086] target SharedLib: libtar (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/SHARED_LIBRARIES/libtar_intermediates/LINKED/libtar.so) (priority: 14)
+[ 57% 17724/31086] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpDebug.cpp (priority: 14)
+[ 57% 17725/31086] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpDataPacket.cpp (priority: 14)
+[ 57% 17726/31086] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpDevice.cpp (priority: 14)
+bootable/recovery/mtp/ffs/MtpDevice.cpp:162:38: warning: variable 'ep_ss_ep_comp_desc' set but not used [-Wunused-but-set-variable]
+  162 |                         struct usb_ss_ep_comp_descriptor *ep_ss_ep_comp_desc = NULL;
+      |                                                           ^
+1 warning generated.
+[ 57% 17727/31086] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpDevHandle.cpp (priority: 14)
+[ 57% 17728/31086] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpDeviceInfo.cpp (priority: 14)
+[ 57% 17729/31086] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpEventPacket.cpp (priority: 14)
+[ 57% 17730/31086] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpObjectInfo.cpp (priority: 14)
+[ 57% 17731/31086] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpPacket.cpp (priority: 14)
+[ 57% 17732/31086] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpRequestPacket.cpp (priority: 14)
+[ 57% 17733/31086] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpResponsePacket.cpp (priority: 14)
+[ 57% 17734/31086] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpProperty.cpp (priority: 14)
