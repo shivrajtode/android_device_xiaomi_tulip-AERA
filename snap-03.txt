@@ -1,31 +1,31 @@
-### 05:18:24 snap=87
- 05:18:24 up 35 min,  0 users,  load average: 3.92, 5.43, 5.73
-PSI memory: some avg10=0.41 avg60=4.81 avg300=23.04 total=306683097
-PSI io: some avg10=8.77 avg60=27.52 avg300=15.90 total=513531443
-PSI cpu: some avg10=5.29 avg60=3.92 avg300=12.04 total=265556868
+### 05:20:43 snap=99
+ 05:20:43 up 37 min,  0 users,  load average: 4.78, 5.22, 5.61
+PSI memory: some avg10=0.46 avg60=1.84 avg300=14.72 total=308662065
+PSI io: some avg10=2.98 avg60=10.37 avg300=13.06 total=525522572
+PSI cpu: some avg10=8.48 avg60=8.33 avg300=10.63 total=277686944
                total        used        free      shared  buff/cache   available
-Mem:           15988        6952         174          14        8861        8671
-Swap:          50175         253       49922
+Mem:           15988        6957         499          14        8532        8645
+Swap:          50175        1579       48596
 /dev/root                    146G  143G  2.7G  99% /
-/dev/mapper/buildvg-buildlv  100G   67G   34G  67% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
+/dev/mapper/buildvg-buildlv  100G   68G   33G  68% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
 procs=183
 NAME       TYPE       SIZE   USED PRIO
-/dev/dm-0  partition 1024M 119.2M   -2
-/dev/zram0 partition   48G 134.7M  100
-NAME       ALGORITHM DISKSIZE   DATA COMPR TOTAL STREAMS MOUNTPOINT
-/dev/zram0 zstd           48G 133.9M 30.5M 33.7M       4 [SWAP]
+/dev/dm-0  partition 1024M 119.1M   -2
+/dev/zram0 partition   48G   1.4G  100
+NAME       ALGORITHM DISKSIZE  DATA  COMPR  TOTAL STREAMS MOUNTPOINT
+/dev/zram0 zstd           48G  1.4G 171.8M 180.1M       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  31770 6020776 43.5 SNs      00:55 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
-  32702 101104 60.0 RN        00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
-   1670 94232 14.1 Sl         34:53 /tmp/provjobd3571980635
-  32696 93936 58.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
-  32708 82180 45.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
-  32714 71000 32.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+  31770 4652568 12.6 SNs      03:14 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
+  36473 821092 90.6 SNl       00:20 prebuilts/rust/linux-x86/1.83.0/bin/rustc -C linker=/home/runner/work/android_device_xiaomi_tulip-AERA/android_dev
+  36569 574676 92.0 SNl       00:15 prebuilts/rust/linux-x86/1.83.0/bin/rustc -C linker=/home/runner/work/android_device_xiaomi_tulip-AERA/android_dev
+  36758 144324 84.0 RN        00:02 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+   1670 88420 14.2 Sl         37:12 /tmp/provjobd3571980635
+  36768 71000  0.0 RN         00:00 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
 -- earlyoom --
-mem avail:  6275 of 15988 MiB (39.25%), swap free: 49913 of 50175 MiB (99.48%)
-mem avail:  2141 of 15988 MiB (13.40%), swap free: 49914 of 50175 MiB (99.48%)
-mem avail: 12860 of 15988 MiB (80.44%), swap free: 49915 of 50175 MiB (99.48%)
-mem avail:  8751 of 15988 MiB (54.73%), swap free: 49919 of 50175 MiB (99.49%)
+mem avail:  8636 of 15988 MiB (54.02%), swap free: 49936 of 50175 MiB (99.52%)
+mem avail:  8715 of 15988 MiB (54.51%), swap free: 49937 of 50175 MiB (99.52%)
+mem avail:  9166 of 15988 MiB (57.33%), swap free: 48805 of 50175 MiB (97.27%)
+mem avail:  8475 of 15988 MiB (53.01%), swap free: 48596 of 50175 MiB (96.85%)
 -- dmesg --
 [  137.259968] systemd-fstab-generator[3792]: x-systemd.device-timeout ignored for ephemeral0
 [  137.458826] systemd-fstab-generator[3831]: Checking was requested for "ephemeral0", but it is not a device.
