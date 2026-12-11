@@ -1,0 +1,35 @@
+### 05:02:32 snap=6
+ 05:02:32 up 19 min,  0 users,  load average: 3.75, 3.09, 2.64
+PSI memory: some avg10=0.00 avg60=0.78 avg300=1.60 total=26307125
+PSI io: some avg10=47.72 avg60=42.54 avg300=36.16 total=412915681
+PSI cpu: some avg10=14.92 avg60=7.03 avg300=3.40 total=90467324
+               total        used        free      shared  buff/cache   available
+Mem:           15988        1015        1226          35       13745       14588
+Swap:          50175         127       50048
+/dev/root                    146G  143G  2.7G  99% /
+/dev/mapper/buildvg-buildlv  100G   59G   42G  59% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
+procs=175
+NAME       TYPE       SIZE   USED PRIO
+/dev/dm-0  partition 1024M 127.8M   -2
+/dev/zram0 partition   48G     0B  100
+NAME       ALGORITHM DISKSIZE DATA COMPR TOTAL STREAMS MOUNTPOINT
+/dev/zram0 zstd           48G   4K   59B   20K       4 [SWAP]
+    PID   RSS %CPU STAT     ELAPSED COMMAND
+  22509 157112 34.6 Rl        00:25 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong_ui --dumpvar-mo
+   1670 89732  1.5 Sl         19:01 /tmp/provjobd3571980635
+   1736 88988  0.5 Sl         18:48 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+   1716 60224  0.1 Sl         18:49 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+    204 44244  0.0 SLsl       19:14 /sbin/multipathd -d -s
+    878 20064  0.1 Sl         19:04 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -run-exthandlers
+-- earlyoom --
+mem total: 15988 MiB, swap total: 50175 MiB
+sending SIGTERM when mem <=  1.00% and swap <= 100.00%,
+        SIGKILL when mem <=  0.50% and swap <= 50.00%
+mem avail: 14519 of 15988 MiB (90.81%), swap free: 50047 of 50175 MiB (99.74%)
+-- dmesg --
+[  137.259968] systemd-fstab-generator[3792]: x-systemd.device-timeout ignored for ephemeral0
+[  137.458826] systemd-fstab-generator[3831]: Checking was requested for "ephemeral0", but it is not a device.
+[  137.458836] systemd-fstab-generator[3831]: x-systemd.device-timeout ignored for ephemeral0
+[ 1130.474343] zram: Added device: zram0
+[ 1130.501291] zram0: detected capacity change from 0 to 100663296
+[ 1130.538914] Adding 50331644k swap on /dev/zram0.  Priority:100 extents:1 across:50331644k SS
