@@ -1,15 +1,3 @@
-external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
-  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
-      |                                                  ^
-bootable/recovery/aeraui/features/update/payload_inspector.cpp:125:28: warning: 'BSDIFF' is deprecated [-Wdeprecated-declarations]
-  125 |     case InstallOperation::BSDIFF: return "bsdiff";
-      |                            ^
-/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_arm64_armv8-a_static/gen/proto/update_engine/update_metadata.pb.h:936:3: note: 'BSDIFF' has been explicitly marked deprecated here
-  936 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type BSDIFF =
-      |   ^
-external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
-  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
-      |                                                  ^
 2 warnings generated.
 [ 69% 21685/31086] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_arb.cpp (priority: 13)
 [ 69% 21686/31086] //bootable/recovery/aeraui:libaeraui clang++ features/update/image_zip.cpp (priority: 13)
@@ -38,3 +26,15 @@ external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from m
 [ 69% 21709/31086] //bootable/recovery/aeraui:libaeraui clang++ scenes/android_adb_rescue_scene.cpp (priority: 13)
 [ 69% 21710/31086] //bootable/recovery/aeraui:libaeraui clang++ scenes/developer_scene.cpp (priority: 13)
 [ 69% 21711/31086] //bootable/recovery/aeraui:libaeraui clang++ scenes/appvault_scene.cpp (priority: 13)
+[ 69% 21712/31086] //bootable/recovery/aeraui:libaeraui clang++ scenes/fastboot_scene.cpp (priority: 13)
+[ 69% 21713/31086] //bootable/recovery/aeraui:libaeraui clang++ scenes/gallery_scene.cpp (priority: 13)
+[ 69% 21714/31086] //bootable/recovery/aeraui:libaeraui clang++ scenes/generic_plugin_scene.cpp (priority: 13)
+[ 69% 21715/31086] //bootable/recovery/aeraui:libaeraui clang++ scenes/font_browser.cpp (priority: 13)
+[ 69% 21716/31086] //bootable/recovery/aeraui:libaeraui clang++ scenes/launcher_scene.cpp (priority: 13)
+[ 69% 21717/31086] //bootable/recovery/aeraui:libaeraui clang++ scenes/lock_scene.cpp (priority: 13)
+[ 69% 21718/31086] //bootable/recovery/aeraui:libaeraui clang++ scenes/media_scene.cpp (priority: 13)
+[ 69% 21719/31086] //bootable/recovery/aeraui:libaeraui clang++ scenes/operation_scene.cpp (priority: 13)
+[ 69% 21720/31086] //bootable/recovery/aeraui:libaeraui clang++ scenes/nas_scene.cpp (priority: 13)
+[ 69% 21721/31086] //bootable/recovery/aeraui:libaeraui clang++ scenes/package_review.cpp (priority: 13)
+[ 69% 21722/31086] //bootable/recovery/aeraui:libaeraui clang++ scenes/reboot_scene.cpp (priority: 13)
+[ 69% 21723/31086] //bootable/recovery/aeraui:libaeraui clang++ scenes/plugin_scene.cpp (priority: 13)
