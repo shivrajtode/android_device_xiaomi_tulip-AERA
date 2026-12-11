@@ -1,40 +1,40 @@
-[ 99% 30792/31086] //packages/modules/adb/libs/libadbd_fs:libadbd_fs generate toc libadbd_fs.so (priority: 8)
-[ 99% 30793/31086] //packages/modules/adb/libs/libadbd_fs:libadbd_fs generate toc libadbd_fs.so [linux_glibc] (priority: 8)
-[ 99% 30794/31086] //packages/modules/adb:libadbd_services static link libadbd_services.a [apex31] (priority: 8)
-[ 99% 30795/31086] //packages/modules/adb:libadbd_services static link libadbd_services.a [linux_glibc] (priority: 8)
-[ 99% 30796/31086] //packages/modules/adb/proto:libapp_processes_protos_lite static link libapp_processes_protos_lite.a [apex31] (priority: 8)
-[ 99% 30797/31086] //packages/modules/adb/proto:libapp_processes_protos_lite static link libapp_processes_protos_lite.a [linux_glibc] (priority: 8)
-[ 99% 30798/31086] //system/core/libasyncio:libasyncio static link libasyncio.a [apex31] (priority: 8)
-[ 99% 30799/31086] //system/core/libasyncio:libasyncio static link libasyncio.a [linux_glibc] (priority: 8)
-[ 99% 30800/31086] //build/soong/cc/libbuildversion:libbuildversion static link libbuildversion.a [apex31] (priority: 8)
-[ 99% 30801/31086] //external/brotli:libbrotli static link libbrotli.a [linux_glibc] (priority: 8)
-[ 99% 30802/31086] //build/soong/cc/libbuildversion:libbuildversion static link libbuildversion.a [linux_glibc] (priority: 8)
-[ 99% 30803/31086] //external/libcap:libcap static link libcap.a [apex31] (priority: 8)
-[ 99% 30804/31086] //external/boringssl:libcrypto_static static link libcrypto_static.a [linux_glibc] (priority: 8)
-[ 99% 30805/31086] //external/brotli:libbrotli static link libbrotli.a [apex31] (priority: 8)
-[ 99% 30806/31086] //external/boringssl:libcrypto generate toc libcrypto.so [apex31] (priority: 8)
-[ 99% 30807/31086] //system/core/libcrypto_utils:libcrypto_utils static link libcrypto_utils.a [apex31] (priority: 8)
-[ 99% 30808/31086] //system/core/libcutils:libcutils_sockets static link libcutils_sockets.a [apex31] (priority: 8)
-[ 99% 30809/31086] //system/core/diagnose_usb:libdiagnose_usb static link libdiagnose_usb.a [linux_glibc] (priority: 8)
-[ 99% 30810/31086] //system/core/diagnose_usb:libdiagnose_usb static link libdiagnose_usb.a [apex31] (priority: 8)
-[ 99% 30811/31086] //external/lz4/lib:liblz4 static link liblz4.a [apex31] (priority: 8)
-[ 99% 30812/31086] //external/lz4/lib:liblz4 static link liblz4.a [linux_glibc] (priority: 8)
-[ 99% 30813/31086] //external/mdnsresponder:libmdnssd static link libmdnssd.a [apex31] (priority: 8)
-[ 99% 30814/31086] //external/mdnsresponder:libmdnssd static link libmdnssd.a [linux_glibc] (priority: 8)
-[ 99% 30815/31086] //external/minijail:libminijail static link libminijail.a [apex31] (priority: 8)
-[ 99% 30816/31086] //external/minijail:libminijail static link libminijail.a [linux_glibc] (priority: 8)
-[ 99% 30817/31086] //system/core/libprocessgroup:libprocessgroup generate toc libprocessgroup.so [apex31] (priority: 8)
-[ 99% 30818/31086] //external/protobuf:libprotobuf-cpp-lite static link libprotobuf-cpp-lite.a [apex31] (priority: 8)
-[ 99% 30819/31086] //external/selinux/libselinux:libselinux generate toc libselinux.so (priority: 8)
-[ 99% 30820/31086] //external/boringssl:libssl static link libssl.a [linux_glibc] (priority: 8)
-[ 99% 30821/31086] //external/boringssl:libssl static link libssl.a [apex31] (priority: 8)
-[ 99% 30822/31086] //external/zstd:libzstd static link libzstd.a [linux_glibc] (priority: 8)
-[ 99% 30823/31086] Symlink: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root/system/bin/[ (priority: 7)
-[ 99% 30824/31086] //external/zstd:libzstd static link libzstd.a [apex31] (priority: 8)
-[ 99% 30825/31086] //system/tools/mkbootimg:mkbootimg python library archive [linux_glibc] (priority: 8)
-[ 99% 30826/31086] Symlink: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root/system/bin/acpi (priority: 7)
-[ 99% 30827/31086] Symlink: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root/system/bin/basename (priority: 7)
-[ 99% 30828/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root/system/bin/adbd (priority: 7)
-[ 99% 30829/31086] Symlink: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root/system/bin/base64 (priority: 7)
-[ 99% 30830/31086] Symlink: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root/system/bin/blockdev (priority: 7)
-[ 99% 30831/31086] Symlink: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root/system/bin/blkdiscard (priority: 7)
+android.hardware.keymaster@4.0-service
+android.hardware.keymaster@4.0-service-qti
+android.hardware.keymaster@4.1-service
+android.hardware.keymaster@4.1-service-qti
+android.hardware.keymaster@4.1-service.citadel
+ 
+Removing unneeded service: gatekeeper-1-0-qti
+Removing unneeded service: keymaster-3-0-qti
+Removing unneeded service: keymaster-4-0
+Removing unneeded service: keymaster-4-0-qti
+Removing unneeded service: keymaster-4-1
+Removing unneeded service: keymaster-4-1-qti
+Removing unneeded service: keymaster-4-1-citadel
+ 
+Service_Cleanup script complete.
+
+[ 99% 31054/31086] //external/avb:avbtool embedded python archive [linux_glibc] (priority: 7)
+[ 99% 31055/31086] //packages/modules/adb:adbd link adbd [linux_glibc] (priority: 7)
+[ 99% 31056/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/fec (priority: 6)
+[ 99% 31057/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/fec32 (priority: 6)
+[ 99% 31058/31086] //system/tools/mkbootimg:mkbootimg Precompile the python sources of mkbootimg [linux_glibc] (priority: 7)
+[ 99% 31059/31086] host Prebuilt: avbtool (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/obj/EXECUTABLES/avbtool_intermediates/avbtool) (priority: 6)
+[ 99% 31060/31086] //packages/modules/adb:adbd inject version symbol [linux_glibc] (priority: 6)
+[ 99% 31061/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/avbtool (priority: 5)
+[ 99% 31062/31086] //system/tools/mkbootimg:mkbootimg embedded python archive [linux_glibc] (priority: 6)
+[ 99% 31063/31086] host Prebuilt: libadbd_auth (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/obj/SHARED_LIBRARIES/libadbd_auth_intermediates/libadbd_auth.so) (priority: 5)
+[ 99% 31064/31086] host Prebuilt: libadbd_fs (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/obj/SHARED_LIBRARIES/libadbd_fs_intermediates/libadbd_fs.so) (priority: 5)
+[ 99% 31065/31086] host Prebuilt: mkbootimg (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/obj/EXECUTABLES/mkbootimg_intermediates/mkbootimg) (priority: 5)
+[ 99% 31066/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/mkbootimg (priority: 4)
+[ 99% 31067/31086] //packages/modules/adb:adbd strip adbd [linux_glibc] (priority: 5)
+[ 99% 31068/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/lib64/libadbd_auth.so (priority: 4)
+[ 99% 31069/31086] host Prebuilt: adbd (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/obj/EXECUTABLES/adbd_intermediates/adbd) (priority: 4)
+[ 99% 31070/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/lib64/libadbd_fs.so (priority: 4)
+[ 99% 31071/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/adbd (priority: 3)
+[ 99% 31072/31086] Prebuilt:  (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/kernel) (priority: 4)
+[ 99% 31073/31086] //packages/modules/adb:adbd link adbd [apex31] (priority: 7)
+[ 99% 31074/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/apex/com.android.adbd/bin/adbd (priority: 6)
+[ 99% 31075/31086] //packages/modules/adb:adbd strip adbd [apex31] (priority: 6)
+[ 99% 31076/31086] target Prebuilt: adbd.com.android.adbd (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/EXECUTABLES/adbd.com.android.adbd_intermediates/adbd) (priority: 5)
+[ 99% 31077/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/apex/com.android.adbd/bin/adbd (priority: 4)
