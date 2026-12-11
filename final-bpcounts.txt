@@ -1,0 +1,59 @@
+== top-level dirs (du) ==
+88M	./system
+6.7M	./sbin
+5.9M	./twres
+2.3M	./vendor
+1.3M	./file_contexts.bin
+708K	./sepolicy
+396K	./res
+336K	./ramdisk-files.sha256sum
+200K	./AERA
+120K	./plat_property_contexts
+112K	./ramdisk-files.txt
+72K	./file_contexts
+48K	./plat_file_contexts
+44K	./plat_service_contexts
+24K	./vendor_file_contexts
+== biggest files ==
+sort: write failed: 'standard output': Broken pipe
+sort: write error
+   10.50 MB  ./system/bin/recovery
+    4.41 MB  ./twres/fonts/wqy-microhei.ttf
+    2.93 MB  ./system/bin/update_engine_sideload
+    2.67 MB  ./system/lib64/libicui18n.so
+    2.57 MB  ./system/bin/init
+    2.27 MB  ./system/bin/keystore2
+    2.13 MB  ./system/bin/7za
+    2.06 MB  ./system/bin/linker64
+    2.03 MB  ./system/bin/fastbootd
+    2.01 MB  ./system/bin/adbd
+    1.99 MB  ./system/lib64/libadbd_services.so
+    1.86 MB  ./system/lib64/libicuuc.so
+    1.83 MB  ./system/bin/aera-otaripper
+    1.43 MB  ./sbin/busybox
+    1.42 MB  ./system/lib64/libcrypto.so
+    1.35 MB  ./sbin/bash
+    1.26 MB  ./file_contexts.bin
+    1.24 MB  ./system/lib64/libsqlite.so
+    1.17 MB  ./system/lib64/libadbconnection_server.so
+    1.17 MB  ./system/lib64/libchrome.so
+    1.13 MB  ./system/lib64/libc.so
+    1.12 MB  ./system/lib64/libandroidfw.so
+    1.11 MB  ./system/lib64/libxml2.so
+    1.00 MB  ./system/lib64/libc++.so
+    0.94 MB  ./sbin/gnutar
+    0.84 MB  ./sbin/magiskboot
+    0.82 MB  ./system/lib64/libperfetto_c.so
+    0.72 MB  ./system/lib64/libaosprecovery.so
+    0.71 MB  ./system/lib64/libbinder.so
+    0.69 MB  ./sepolicy
+    0.68 MB  ./twres/fonts/NotoSansCJKjp-Regular.ttf
+    0.67 MB  ./system/lib64/libapp_processes_protos_lite.so
+    0.67 MB  ./system/lib64/libadb_protos.so
+    0.67 MB  ./system/lib64/libunwindstack.so
+    0.67 MB  ./sbin/zstd
+    0.65 MB  ./sbin/zip
+    0.65 MB  ./system/lib64/libhidlbase.so
+    0.64 MB  ./system/bin/grep
+    0.63 MB  ./system/lib64/libvintf.so
+    0.62 MB  ./system/bin/logd

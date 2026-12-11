@@ -1,0 +1,24 @@
+6:fatal: not a git repository (or any parent up to mount point /home/runner/work/android_device_xiaomi_tulip-AERA)
+8:fatal: not a git repository (or any parent up to mount point /home/runner/work/android_device_xiaomi_tulip-AERA)
+11:fatal: not a git repository (or any parent up to mount point /home/runner/work/android_device_xiaomi_tulip-AERA)
+13:fatal: not a git repository (or any parent up to mount point /home/runner/work/android_device_xiaomi_tulip-AERA)
+36:fatal: not a git repository (or any parent up to mount point /home/runner/work/android_device_xiaomi_tulip-AERA)
+48:fatal: not a git repository (or any parent up to mount point /home/runner/work/android_device_xiaomi_tulip-AERA)
+208:fatal: not a git repository (or any parent up to mount point /home/runner/work/android_device_xiaomi_tulip-AERA)
+212:fatal: not a git repository (or any parent up to mount point /home/runner/work/android_device_xiaomi_tulip-AERA)
+1097:[  2% 871/31086] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs [linux_glibc] (priority: 60)
+1251:[  3% 1025/31086] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs (priority: 54)
+2362:[  6% 2136/31086] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs [arm] (priority: 44)
+3498:WARNING: frameworks/base/keystore/aaid/aidl/android/security/keystore/IKeyAttestationApplicationIdProvider.aidl:23.14-58: The constant 'ERROR_GET_ATTESTATION_APPLICATION_ID_FAILED' has a redundant substring 'ATTESTATION' being defined in 'IKeyAttestationApplicationIdProvider' [-Wredundant-name]
+3499:WARNING: frameworks/base/keystore/aaid/aidl/android/security/keystore/IKeyAttestationApplicationIdProvider.aidl:23.14-58: The constant 'ERROR_GET_ATTESTATION_APPLICATION_ID_FAILED' has a redundant substring 'APPLICATION' being defined in 'IKeyAttestationApplicationIdProvider' [-Wredundant-name]
+3500:WARNING: frameworks/base/keystore/aaid/aidl/android/security/keystore/IKeyAttestationApplicationIdProvider.aidl:23.14-58: The constant 'ERROR_GET_ATTESTATION_APPLICATION_ID_FAILED' has a redundant substring 'ID' being defined in 'IKeyAttestationApplicationIdProvider' [-Wredundant-name]
+7252:WARNING: system/gsid/aidl/android/gsi/IImageService.aidl:33.14-26: The constant 'IMAGE_ERROR' has a redundant substring 'IMAGE' being defined in 'IImageService' [-Wredundant-name]
+8345:WARNING: frameworks/base/core/java/android/security/rkp/IGetKeyCallback.aidl:28.9-19: The enumerator 'ERROR_UNKNOWN' has a redundant substring 'ERROR' being defined in 'ErrorCode' [-Wredundant-name]
+8346:WARNING: frameworks/base/core/java/android/security/rkp/IGetKeyCallback.aidl:28.9-19: The enumerator 'ERROR_REQUIRES_SECURITY_PATCH' has a redundant substring 'ERROR' being defined in 'ErrorCode' [-Wredundant-name]
+8347:WARNING: frameworks/base/core/java/android/security/rkp/IGetKeyCallback.aidl:28.9-19: The enumerator 'ERROR_PENDING_INTERNET_CONNECTIVITY' has a redundant substring 'ERROR' being defined in 'ErrorCode' [-Wredundant-name]
+8348:WARNING: frameworks/base/core/java/android/security/rkp/IGetKeyCallback.aidl:28.9-19: The enumerator 'ERROR_PERMANENT' has a redundant substring 'ERROR' being defined in 'ErrorCode' [-Wredundant-name]
+10388:WARNING: system/security/keystore2/aidl/android/security/metrics/RkpError.aidl:24.5-14: The enumerator 'RKP_ERROR_UNSPECIFIED' has a redundant substring 'RKP' being defined in 'RkpError' [-Wredundant-name]
+10389:WARNING: system/security/keystore2/aidl/android/security/metrics/RkpError.aidl:24.5-14: The enumerator 'RKP_ERROR_UNSPECIFIED' has a redundant substring 'ERROR' being defined in 'RkpError' [-Wredundant-name]
+20450:  915 |         test_syntax_error (_("syntax error: `%s' unexpected"), argv[pos]);
+20729: 6261 |           msg = EOF_Reached ? _("syntax error: unexpected end of file") : _("syntax error");
+34378:fatal: not a git repository (or any parent up to mount point /home/runner/work/android_device_xiaomi_tulip-AERA)

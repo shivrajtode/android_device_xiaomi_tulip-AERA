@@ -1,0 +1,47 @@
+run=18 commit=6dfec5c0288e85a62374ba10fa072951ce912e97 status=success
+Filesystem                   Size  Used Avail Use% Mounted on
+/dev/root                    146G  143G  2.6G  99% /
+tmpfs                        7.9G  172K  7.9G   1% /dev/shm
+tmpfs                        3.2G  1.1M  3.2G   1% /run
+tmpfs                        5.0M     0  5.0M   0% /run/lock
+efivarfs                     128M   34K  128M   1% /sys/firmware/efi/efivars
+/dev/nvme0n1p15              105M  6.1M   99M   6% /boot/efi
+tmpfs                        1.6G   12K  1.6G   1% /run/user/1001
+/dev/mapper/buildvg-buildlv  100G   76G   25G  76% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
+               total        used        free      shared  buff/cache   available
+Mem:           15988         856        3692          35       11439       14748
+Swap:          50175         184       49991
+total 349M
+-rw-r--r--  1 runner runner  64M Dec 11 06:17 AERA-R1.0-Alpha-Official-tulip.img
+-rw-r--r--  1 runner runner  183 Dec 11 06:17 AERA-R1.0-Alpha-Official-tulip.img.md5
+-rw-r--r--  1 runner runner  58M Dec 11 06:17 AERA-R1.0-Alpha-Official-tulip.zip
+-rw-r--r--  1 runner runner  183 Dec 11 06:17 AERA-R1.0-Alpha-Official-tulip.zip.md5
+drwxr-xr-x  2 runner runner 4.0K Dec 11 06:17 AERA_AIK
+-rw-r--r--  1 runner runner 2.2M Dec 11 05:16 all_modules.txt
+-rw-r--r--  1 runner runner   13 Dec 11 06:13 android-info.txt
+drwxr-xr-x  3 runner runner 4.0K Dec 11 06:17 apex
+-rw-r--r--  1 runner runner   73 Dec 11 05:02 build_fingerprint.txt
+-rw-r--r--  1 runner runner   51 Dec 11 05:15 build_thumbprint.txt
+-rw-r--r--  1 runner runner 154K Dec 11 05:15 clean_steps.mk
+drwxr-xr-x  2 runner runner 4.0K Dec 11 06:13 debug_ramdisk
+drwxr-xr-x  2 runner runner 4.0K Dec 11 06:16 fake_packages
+-rw-r--r--  1 runner runner  143 Dec 11 06:16 installed-files-ramdisk.json
+-rw-r--r--  1 runner runner   28 Dec 11 06:16 installed-files-ramdisk.txt
+-rw-r--r--  1 runner runner  25M Dec 11 06:16 kernel
+drwxr-xr-x  9 runner runner 4.0K Dec 11 06:11 obj
+drwxr-xr-x  4 runner runner 4.0K Dec 11 05:38 obj_arm
+drwxr-xr-x  3 runner runner 4.0K Dec 11 06:16 odm
+-rw-r--r--  1 runner runner   40 Dec 11 05:17 previous_build_config.mk
+-rw-r--r--  1 runner runner    0 Dec 11 05:17 previous_use_partial_compile.txt
+drwxr-xr-x  3 runner runner 4.0K Dec 11 06:16 product
+drwxr-xr-x  9 runner runner 4.0K Dec 11 06:16 ramdisk
+-rw-r--r--  1 runner runner  97M Dec 11 06:17 ramdisk-recovery.cpio
+-rw-r--r--  1 runner runner  40M Dec 11 06:17 ramdisk-recovery.img
+-rw-r--r--  1 runner runner 1.7M Dec 11 06:16 ramdisk.img
+drwxr-xr-x  3 runner runner 4.0K Dec 11 05:03 recovery
+-rw-r--r--  1 runner runner  64M Dec 11 06:17 recovery.img
+drwxr-xr-x 27 runner runner 4.0K Dec 11 06:16 root
+drwxr-xr-x  9 runner runner 4.0K Dec 11 06:17 symbols
+drwxr-xr-x  7 runner runner 4.0K Dec 11 06:16 system
+drwxr-xr-x  6 runner runner 4.0K Dec 11 06:13 system_ext
+drwxr-xr-x  6 runner runner 4.0K Dec 11 06:16 vendor
