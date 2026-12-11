@@ -1,31 +1,31 @@
-### 05:39:59 snap=198
- 05:39:59 up 56 min,  0 users,  load average: 4.91, 5.76, 5.59
-PSI memory: some avg10=0.00 avg60=0.05 avg300=0.39 total=310940147
-PSI io: some avg10=0.90 avg60=1.10 avg300=1.69 total=542231100
-PSI cpu: some avg10=5.75 avg60=9.10 avg300=16.40 total=457481795
+### 05:42:20 snap=210
+ 05:42:20 up 59 min,  0 users,  load average: 4.38, 5.23, 5.41
+PSI memory: some avg10=0.00 avg60=0.00 avg300=0.22 total=310963786
+PSI io: some avg10=0.00 avg60=0.21 avg300=1.10 total=542911356
+PSI cpu: some avg10=7.07 avg60=9.47 avg300=13.56 total=470666097
                total        used        free      shared  buff/cache   available
-Mem:           15988        5931         946          23        9110        9684
-Swap:          50175        1558       48617
+Mem:           15988        5855         403          24        9729        9760
+Swap:          50175        1556       48619
 /dev/root                    146G  143G  2.7G  99% /
 /dev/mapper/buildvg-buildlv  100G   70G   30G  71% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
-procs=178
+procs=177
 NAME       TYPE       SIZE   USED PRIO
-/dev/dm-0  partition 1024M 117.1M   -2
+/dev/dm-0  partition 1024M 116.6M   -2
 /dev/zram0 partition   48G   1.4G  100
-NAME       ALGORITHM DISKSIZE  DATA  COMPR  TOTAL STREAMS MOUNTPOINT
-/dev/zram0 zstd           48G  1.4G 167.3M 179.8M       4 [SWAP]
+NAME       ALGORITHM DISKSIZE  DATA COMPR  TOTAL STREAMS MOUNTPOINT
+/dev/zram0 zstd           48G  1.4G  167M 179.7M       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  31770 4675524 2.2 SNs       22:30 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
- 102273 132568 110 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
-   1670 99180 14.5 Sl         56:28 /tmp/provjobd3571980635
- 102278 83280 48.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
-  24551 76352  0.7 Sl         37:18 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong_ui --make-mode 
-   1736 75168  0.6 Sl         56:15 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+  31770 4679028 2.0 SNs       24:52 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
+   1670 99068 14.5 Sl         58:50 /tmp/provjobd3571980635
+ 110657 93668 55.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -D__ANDROID_RECOVERY__ -D__ANDROID_R
+ 110668 88440 51.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -D__ANDROID_RECOVERY__ -D__ANDROID_R
+ 110663 87192 50.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -D__ANDROID_RECOVERY__ -D__ANDROID_R
+  24551 82600  0.7 Sl         39:40 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong_ui --make-mode 
 -- earlyoom --
-mem avail:  9872 of 15988 MiB (61.75%), swap free: 48616 of 50175 MiB (96.89%)
-mem avail: 10002 of 15988 MiB (62.56%), swap free: 48616 of 50175 MiB (96.89%)
-mem avail:  9658 of 15988 MiB (60.41%), swap free: 48617 of 50175 MiB (96.89%)
-mem avail:  9633 of 15988 MiB (60.25%), swap free: 48617 of 50175 MiB (96.89%)
+mem avail:  9784 of 15988 MiB (61.20%), swap free: 48617 of 50175 MiB (96.89%)
+mem avail:  9514 of 15988 MiB (59.51%), swap free: 48618 of 50175 MiB (96.90%)
+mem avail:  9665 of 15988 MiB (60.45%), swap free: 48618 of 50175 MiB (96.90%)
+mem avail:  9759 of 15988 MiB (61.04%), swap free: 48618 of 50175 MiB (96.90%)
 -- dmesg --
 [  137.259968] systemd-fstab-generator[3792]: x-systemd.device-timeout ignored for ephemeral0
 [  137.458826] systemd-fstab-generator[3831]: Checking was requested for "ephemeral0", but it is not a device.
