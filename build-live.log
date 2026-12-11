@@ -1,40 +1,40 @@
-[ 54% 16854/31086] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_vline_set.c (priority: 15)
-[ 54% 16855/31086] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_wacs.c (priority: 15)
-[ 54% 16856/31086] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_vid_attr.c (priority: 15)
-[ 54% 16857/31086] //external/libncurses:libncurses_recovery clang ncurses/widechar/lib_wunctrl.c (priority: 15)
-[ 54% 16858/31086] //external/libncurses:libncurses_recovery clang ncurses/widechar/widechars.c (priority: 15)
-[ 54% 16859/31086] //external/libncurses:libncurses_recovery clang ncurses/codes.c (priority: 15)
-[ 54% 16860/31086] //external/libncurses:libncurses_recovery clang ncurses/comp_captab.c (priority: 15)
-[ 54% 16861/31086] //external/libncurses:libncurses_recovery clang ncurses/comp_userdefs.c (priority: 15)
-[ 54% 16862/31086] //external/libncurses:libncurses_recovery clang ncurses/expanded.c (priority: 15)
-[ 54% 16863/31086] //external/libncurses:libncurses_recovery clang ncurses/fallback.c (priority: 15)
-[ 54% 16864/31086] //external/libncurses:libncurses_recovery clang ncurses/lib_keyname.c (priority: 15)
-[ 54% 16865/31086] //external/libncurses:libncurses_recovery clang ncurses/names.c (priority: 15)
-[ 54% 16866/31086] //external/libncurses:libncurses_recovery clang ncurses/unctrl.c (priority: 15)
-[ 54% 16867/31086] //external/libncurses:libncurses_recovery clang ncurses/lib_gen.c (priority: 15)
-[ 54% 16868/31086] //bootable/recovery/otautil:libotautil clang++ asn1_decoder.cpp (priority: 15)
-[ 54% 16869/31086] //external/ntfs-3g:libntfs-3g strip libntfs-3g.so (priority: 15)
-[ 54% 16870/31086] //bootable/recovery/otautil:libotautil clang++ dirutil.cpp (priority: 15)
-[ 54% 16871/31086] //bootable/recovery/otautil:libotautil clang++ paths.cpp (priority: 15)
-[ 54% 16872/31086] //bootable/recovery/otautil:libotautil clang++ package.cpp (priority: 15)
-[ 54% 16873/31086] //system/update_engine:libpayload_consumer clang++ aosp/platform_constants_android.cc (priority: 15)
-[ 54% 16874/31086] //bootable/recovery/otautil:libotautil clang++ rangeset.cpp (priority: 15)
-[ 54% 16875/31086] //bootable/recovery/otautil:libotautil clang++ sysutil.cpp (priority: 15)
-[ 54% 16876/31086] //bootable/recovery/otautil:libotautil clang++ verifier.cpp (priority: 15)
-[ 54% 16877/31086] //system/update_engine:libpayload_consumer clang++ common/constants.cc (priority: 15)
-[ 54% 16878/31086] //system/update_engine:libpayload_consumer clang++ common/action_processor.cc (priority: 15)
-[ 54% 16879/31086] //system/update_engine:libpayload_consumer clang++ common/boot_control_stub.cc (priority: 15)
-[ 54% 16880/31086] //system/update_engine:libpayload_consumer clang++ common/clock.cc (priority: 15)
-[ 54% 16881/31086] //system/update_engine:libpayload_consumer clang++ common/dynamic_partition_control_stub.cc (priority: 15)
-[ 54% 16882/31086] //system/update_engine:libpayload_consumer clang++ common/cpu_limiter.cc (priority: 15)
-[ 54% 16883/31086] //system/update_engine:libpayload_consumer clang++ common/error_code_utils.cc (priority: 15)
-[ 54% 16884/31086] //system/update_engine:libpayload_consumer clang++ common/file_fetcher.cc (priority: 15)
-[ 54% 16885/31086] //system/update_engine:libpayload_consumer clang++ common/hash_calculator.cc (priority: 15)
-[ 54% 16886/31086] //system/update_engine:libpayload_consumer clang++ common/http_common.cc (priority: 15)
-[ 54% 16887/31086] //system/update_engine:libpayload_consumer clang++ common/http_fetcher.cc (priority: 15)
-[ 54% 16888/31086] //system/update_engine:libpayload_consumer clang++ common/hwid_override.cc (priority: 15)
-[ 54% 16889/31086] //system/update_engine:libpayload_consumer clang++ common/terminator.cc (priority: 15)
-[ 54% 16890/31086] //system/update_engine:libpayload_consumer clang++ common/multi_range_http_fetcher.cc (priority: 15)
-[ 54% 16891/31086] //system/update_engine:libpayload_consumer clang++ common/subprocess.cc (priority: 15)
-[ 54% 16892/31086] //system/update_engine:libpayload_consumer clang++ common/prefs.cc (priority: 15)
-[ 54% 16893/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/bzip_extent_writer.cc (priority: 15)
+system/update_engine/payload_consumer/install_operation_executor.cc:257:28: warning: 'BSDIFF' is deprecated [-Wdeprecated-declarations]
+  257 |     case InstallOperation::BSDIFF:
+      |                            ^
+/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_recovery_arm64_armv8-a_static/gen/proto/update_engine/update_metadata.pb.h:936:3: note: 'BSDIFF' has been explicitly marked deprecated here
+  936 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type BSDIFF =
+      |   ^
+external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
+  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
+      |                                                  ^
+1 warning generated.
+[ 54% 16906/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/mount_history.cc (priority: 15)
+[ 54% 16907/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/payload_constants.cc (priority: 15)
+system/update_engine/payload_consumer/payload_constants.cc:77:28: warning: 'BSDIFF' is deprecated [-Wdeprecated-declarations]
+   77 |     case InstallOperation::BSDIFF:
+      |                            ^
+/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_recovery_arm64_armv8-a_static/gen/proto/update_engine/update_metadata.pb.h:936:3: note: 'BSDIFF' has been explicitly marked deprecated here
+  936 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type BSDIFF =
+      |   ^
+external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
+  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
+      |                                                  ^
+system/update_engine/payload_consumer/payload_constants.cc:78:28: warning: 'MOVE' is deprecated [-Wdeprecated-declarations]
+   78 |     case InstallOperation::MOVE:
+      |                            ^
+/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_recovery_arm64_armv8-a_static/gen/proto/update_engine/update_metadata.pb.h:934:3: note: 'MOVE' has been explicitly marked deprecated here
+  934 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type MOVE =
+      |   ^
+external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
+  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
+      |                                                  ^
+2 warnings generated.
+[ 54% 16908/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/payload_metadata.cc (priority: 15)
+[ 54% 16909/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/install_plan.cc (priority: 15)
+[ 54% 16910/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/payload_verifier.cc (priority: 15)
+[ 54% 16911/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/partition_writer.cc (priority: 15)
+[ 54% 16912/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/partition_writer_factory_android.cc (priority: 15)
+[ 54% 16913/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/vabc_partition_writer.cc (priority: 15)
+[ 54% 16914/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/xor_extent_writer.cc (priority: 15)
+[ 54% 16915/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/block_extent_writer.cc (priority: 15)
+[ 54% 16916/31086] //system/update_engine:libpayload_consumer clang++ payload_consumer/snapshot_extent_writer.cc (priority: 15)
