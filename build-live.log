@@ -1,40 +1,40 @@
-  100 | extern void sh_erange PARAMS((char *, char *));
-      |                                             ^
-./history.def:228:27: warning: passing 'const char *' to parameter of type 'char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
-  228 |           sh_erange (delete_arg, _("history position"));
-      |                                  ^~~~~~~~~~~~~~~~~~~~~
-external/bash/builtins/../bashintl.h:36:18: note: expanded from macro '_'
-   36 | #define _(msgid)        gettext(msgid)
-      |                         ^~~~~~~~~~~~~~
-external/bash/include/gettext.h:46:25: note: expanded from macro 'gettext'
-   46 | # define gettext(Msgid) ((const char *) (Msgid))
-      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
-external/bash/builtins/common.h:100:45: note: passing argument to parameter here
-  100 | extern void sh_erange PARAMS((char *, char *));
-      |                                             ^
-./history.def:240:31: warning: passing 'const char *' to parameter of type 'char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
-  240 |               sh_erange (delete_arg, _("history position"));
-      |                                      ^~~~~~~~~~~~~~~~~~~~~
-external/bash/builtins/../bashintl.h:36:18: note: expanded from macro '_'
-   36 | #define _(msgid)        gettext(msgid)
-      |                         ^~~~~~~~~~~~~~
-external/bash/include/gettext.h:46:25: note: expanded from macro 'gettext'
-   46 | # define gettext(Msgid) ((const char *) (Msgid))
-      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
-external/bash/builtins/common.h:100:45: note: passing argument to parameter here
-  100 | extern void sh_erange PARAMS((char *, char *));
-      |                                             ^
-./history.def:247:27: warning: passing 'const char *' to parameter of type 'char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
-  247 |           sh_erange (delete_arg, _("history position"));
-      |                                  ^~~~~~~~~~~~~~~~~~~~~
-external/bash/builtins/../bashintl.h:36:18: note: expanded from macro '_'
-   36 | #define _(msgid)        gettext(msgid)
-      |                         ^~~~~~~~~~~~~~
-external/bash/include/gettext.h:46:25: note: expanded from macro 'gettext'
-   46 | # define gettext(Msgid) ((const char *) (Msgid))
-      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
-external/bash/builtins/common.h:100:45: note: passing argument to parameter here
-  100 | extern void sh_erange PARAMS((char *, char *));
-      |                                             ^
-6 warnings generated.
-[ 57% 17982/31086] //external/bash:bash clang builtins/inlib.c (priority: 14)
+[ 58% 18189/31086] //bionic/libc:crtbegin_so remove addrsig crtbegin_so.o [apex31] (priority: 14)
+[ 58% 18190/31086] //bionic/libc:crtbegin_static link crtbegin_static.o (priority: 14)
+[ 58% 18191/31086] //bionic/libc:crtbegin_static link crtbegin_static.o (priority: 14)
+[ 58% 18192/31086] //bionic/libc:crtend_android clang arch-common/bionic/crtend.S (priority: 14)
+[ 58% 18193/31086] cp /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong/.intermediates/bionic/libc/crtend_so/android_arm64_armv8-a_apex31/crtend_so.o (priority: 14)
+[ 58% 18194/31086] //system/core/healthd:charger clang++ charger_utils.cpp (priority: 14)
+[ 58% 18195/31086] //external/e2fsprogs/e2fsck:e2fsck clang e2fsck.c (priority: 14)
+[ 58% 18196/31086] //external/e2fsprogs/e2fsck:e2fsck clang super.c (priority: 14)
+[ 58% 18197/31086] //system/core/healthd:charger clang++ charger.cpp (priority: 14)
+[ 58% 18198/31086] //external/e2fsprogs/e2fsck:e2fsck clang pass1b.c (priority: 14)
+[ 58% 18199/31086] //external/e2fsprogs/e2fsck:e2fsck clang pass1.c (priority: 14)
+[ 58% 18200/31086] //external/e2fsprogs/e2fsck:e2fsck clang pass3.c (priority: 14)
+[ 58% 18201/31086] //external/e2fsprogs/e2fsck:e2fsck clang pass2.c (priority: 14)
+[ 58% 18202/31086] //external/e2fsprogs/e2fsck:e2fsck clang pass4.c (priority: 14)
+[ 58% 18203/31086] //external/e2fsprogs/e2fsck:e2fsck clang pass5.c (priority: 14)
+[ 58% 18204/31086] //external/e2fsprogs/e2fsck:e2fsck clang logfile.c (priority: 14)
+[ 58% 18205/31086] //external/e2fsprogs/e2fsck:e2fsck clang recovery.c (priority: 14)
+[ 58% 18206/31086] //external/e2fsprogs/e2fsck:e2fsck clang journal.c (priority: 14)
+[ 58% 18207/31086] //external/e2fsprogs/e2fsck:e2fsck clang revoke.c (priority: 14)
+[ 58% 18208/31086] //system/core/debuggerd:debuggerd clang++ debuggerd.cpp (priority: 14)
+[ 58% 18209/31086] //external/e2fsprogs/e2fsck:e2fsck clang badblocks.c (priority: 14)
+[ 58% 18210/31086] //external/e2fsprogs/e2fsck:e2fsck clang util.c (priority: 14)
+[ 58% 18211/31086] //external/e2fsprogs/e2fsck:e2fsck clang dirinfo.c (priority: 14)
+[ 58% 18212/31086] //external/e2fsprogs/e2fsck:e2fsck clang dx_dirinfo.c (priority: 14)
+[ 58% 18213/31086] //external/e2fsprogs/e2fsck:e2fsck clang ehandler.c (priority: 14)
+[ 58% 18214/31086] //external/e2fsprogs/e2fsck:e2fsck clang unix.c (priority: 14)
+[ 58% 18215/31086] //external/e2fsprogs/e2fsck:e2fsck clang problem.c (priority: 14)
+[ 58% 18216/31086] //external/e2fsprogs/e2fsck:e2fsck clang ea_refcount.c (priority: 14)
+[ 58% 18217/31086] //external/e2fsprogs/e2fsck:e2fsck clang message.c (priority: 14)
+[ 58% 18218/31086] //external/e2fsprogs/e2fsck:e2fsck clang quota.c (priority: 14)
+[ 58% 18219/31086] //external/e2fsprogs/e2fsck:e2fsck clang region.c (priority: 14)
+[ 58% 18220/31086] //external/e2fsprogs/e2fsck:e2fsck clang sigcatcher.c (priority: 14)
+[ 58% 18221/31086] //external/e2fsprogs/e2fsck:e2fsck clang readahead.c (priority: 14)
+[ 58% 18222/31086] //external/e2fsprogs/e2fsck:e2fsck clang rehash.c (priority: 14)
+[ 58% 18223/31086] //external/e2fsprogs/e2fsck:e2fsck clang extents.c (priority: 14)
+[ 58% 18224/31086] //external/e2fsprogs/e2fsck:e2fsck clang encrypted_files.c (priority: 14)
+[ 58% 18225/31086] //system/core/fastboot:fastbootd clang++ device/aera_telemetry.cpp (priority: 14)
+[ 58% 18226/31086] //system/core/fastboot:fastbootd clang++ device/dual_client.cpp (priority: 14)
+[ 58% 18227/31086] //system/core/fastboot:fastbootd clang++ device/fastboot_device.cpp (priority: 14)
+[ 58% 18228/31086] //system/core/fastboot:fastbootd clang++ device/commands.cpp (priority: 14)
