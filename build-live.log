@@ -1,40 +1,40 @@
-android.hardware.keymaster@4.0-service
-android.hardware.keymaster@4.0-service-qti
-android.hardware.keymaster@4.1-service
-android.hardware.keymaster@4.1-service-qti
-android.hardware.keymaster@4.1-service.citadel
- 
-Removing unneeded service: gatekeeper-1-0-qti
-Removing unneeded service: keymaster-3-0-qti
-Removing unneeded service: keymaster-4-0
-Removing unneeded service: keymaster-4-0-qti
-Removing unneeded service: keymaster-4-1
-Removing unneeded service: keymaster-4-1-qti
-Removing unneeded service: keymaster-4-1-citadel
- 
-Service_Cleanup script complete.
-
-[ 99% 31054/31086] //external/avb:avbtool embedded python archive [linux_glibc] (priority: 7)
-[ 99% 31055/31086] //packages/modules/adb:adbd link adbd [linux_glibc] (priority: 7)
-[ 99% 31056/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/fec (priority: 6)
-[ 99% 31057/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/fec32 (priority: 6)
-[ 99% 31058/31086] //system/tools/mkbootimg:mkbootimg Precompile the python sources of mkbootimg [linux_glibc] (priority: 7)
-[ 99% 31059/31086] host Prebuilt: avbtool (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/obj/EXECUTABLES/avbtool_intermediates/avbtool) (priority: 6)
-[ 99% 31060/31086] //packages/modules/adb:adbd inject version symbol [linux_glibc] (priority: 6)
-[ 99% 31061/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/avbtool (priority: 5)
-[ 99% 31062/31086] //system/tools/mkbootimg:mkbootimg embedded python archive [linux_glibc] (priority: 6)
-[ 99% 31063/31086] host Prebuilt: libadbd_auth (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/obj/SHARED_LIBRARIES/libadbd_auth_intermediates/libadbd_auth.so) (priority: 5)
-[ 99% 31064/31086] host Prebuilt: libadbd_fs (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/obj/SHARED_LIBRARIES/libadbd_fs_intermediates/libadbd_fs.so) (priority: 5)
-[ 99% 31065/31086] host Prebuilt: mkbootimg (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/obj/EXECUTABLES/mkbootimg_intermediates/mkbootimg) (priority: 5)
-[ 99% 31066/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/mkbootimg (priority: 4)
-[ 99% 31067/31086] //packages/modules/adb:adbd strip adbd [linux_glibc] (priority: 5)
-[ 99% 31068/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/lib64/libadbd_auth.so (priority: 4)
-[ 99% 31069/31086] host Prebuilt: adbd (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/obj/EXECUTABLES/adbd_intermediates/adbd) (priority: 4)
-[ 99% 31070/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/lib64/libadbd_fs.so (priority: 4)
-[ 99% 31071/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/adbd (priority: 3)
-[ 99% 31072/31086] Prebuilt:  (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/kernel) (priority: 4)
-[ 99% 31073/31086] //packages/modules/adb:adbd link adbd [apex31] (priority: 7)
-[ 99% 31074/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/apex/com.android.adbd/bin/adbd (priority: 6)
 [ 99% 31075/31086] //packages/modules/adb:adbd strip adbd [apex31] (priority: 6)
 [ 99% 31076/31086] target Prebuilt: adbd.com.android.adbd (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/EXECUTABLES/adbd.com.android.adbd_intermediates/adbd) (priority: 5)
 [ 99% 31077/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/apex/com.android.adbd/bin/adbd (priority: 4)
+[ 99% 31078/31086] //system/sepolicy:sepolicy.recovery Compiling cil files for sepolicy.recovery [common] (priority: 9)
+[ 99% 31079/31086] target Prebuilt: sepolicy.recovery (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/ETC/sepolicy.recovery_intermediates/sepolicy.recovery) (priority: 8)
+[ 99% 31080/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root/sepolicy (priority: 7)
+[ 99% 31081/31086] build /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/PACKAGING/recovery_intermediates/ramdisk_files-timestamp (priority: 6)
+#########################################################################
+Variables exported from build/core/Makefile:
+AERA_ENABLE_MOBILE_DATA=0 AERA_SUPPORT_FINGERPRINT=0 AERA_FINGERPRINT_BACKEND=aidl AERA_ENABLE_ROOT_MANAGER=0 AERA_VENDOR_CMD=Fox_Before_Recovery_Image AERA_MANIFEST_VER=16.0 BOARD_BOOT_HEADER_VERSION=0 TARGET_ARCH=arm64 TARGET_RECOVERY_ROOT_OUT=/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root TARGET_VENDOR_RAMDISK_OUT=/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/vendor_ramdisk MKBOOTIMG=/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/mkbootimg MKBOOTFS=/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/mkbootfs INTERNAL_RECOVERYIMAGE_ARGS="--ramdisk /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/ramdisk-recovery.img  --cmdline "console=ttyMSM0,115200n8 androidboot.console=ttyMSM0 earlycon=msm_serial_dm,0xc170000 androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x37 ehci-hcd.park=3 lpm_levels.sleep_disabled=1 service_locator.enable=1 swiotlb=2048 androidboot.configfs=true androidboot.usbcontroller=a800000.dwc3 firmware_class.path=/vendor/firmware_mnt/image loop.max_part=7 androidboot.selinux=permissive androidboot.boot_devices=soc/c0c4000.sdhci androidboot.super_partition=system buildvariant=eng androidboot.super_partition=system" --base 0x00000000 --pagesize 4096" INTERNAL_MKBOOTIMG_VERSION_ARGS=--os_version 16 --os_patch_level 2026-11-01 BOARD_MKBOOTIMG_ARGS="--header_version 0 --pagesize 4096 --base 0x00000000 --kernel_offset 0x00008000 --ramdisk_offset 0x01000000 --tags_offset 0x00000100" TARGET_OUT=/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/system COMPRESSION_COMMAND=prebuilts/build-tools/path/linux-x86/gzip INSTALLED_RECOVERYIMAGE_TARGET=/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery.img BOARD_BOOTIMAGE_PARTITION_SIZE=67108864 BOARD_RECOVERYIMAGE_PARTITION_SIZE=67108864 BOARD_USES_RECOVERY_AS_BOOT= INTERNAL_KERNEL_CMDLINE=console=ttyMSM0,115200n8 androidboot.console=ttyMSM0 earlycon=msm_serial_dm,0xc170000 androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x37 ehci-hcd.park=3 lpm_levels.sleep_disabled=1 service_locator.enable=1 swiotlb=2048 androidboot.configfs=true androidboot.usbcontroller=a800000.dwc3 firmware_class.path=/vendor/firmware_mnt/image loop.max_part=7 androidboot.selinux=permissive androidboot.boot_devices=soc/c0c4000.sdhci androidboot.super_partition=system buildvariant=eng androidboot.super_partition=system BOARD_INCLUDE_RECOVERY_RAMDISK_IN_VENDOR_BOOT= BOARD_MOVE_RECOVERY_RESOURCES_TO_VENDOR_BOOT= ORANGEFOX_CALLING_CARD=2.0 recovery_ramdisk=/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/ramdisk-recovery.img
+#########################################################################
+Building AERA Recovery Project...
+-- Setting up environment variables
+-- ARM64 arch detected. Copying ARM64 binaries
+-- Symlinking "resetprop" ...
+-- This build will use magiskboot for patching boot images ...
+-- Backing up /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root//sbin/magiskboot to: /tmp/fox_build_tmp/ ...
+-- Replacing any built-in "lzma" command with our own full version ...
+-- Copying bash ...
+-- Cleaning up any bash stragglers...
+-- Cleaning up any ash stragglers...
+-- Copying the GNU "tar" binary (gnutar) ...
+-- Copying the GNU "sed" binary (gnused) ...
+-- Copying the GNU "grep" binary ...
+-- Copying the "zstd" binary ...
+-- Copying the GNU "date" binary (gnudate) ...
+-- Copying the AERA InfoZip "zip" binary ...
+-- Copying the "fsck.erofs" binary ...
+-- This build will use /data/recovery for its internal settings ... 
+-- This build will use /sdcard for its stuff ... 
+-- Omitting the aapt binary (it is useless if the app manager is not enabled) ...
+fatal: not a git repository (or any parent up to mount point /home/runner/work/android_device_xiaomi_tulip-AERA)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+-- Generating the build ID 
+-- Saving some original file sizes 
+-- Building the recovery image, using the official AOSP recovery image builder ...
+[ 99% 31082/31086] ----- Making uncompressed recovery ramdisk ------ (priority: 5)
+[ 99% 31083/31086] ----- Making compressed recovery ramdisk ------ (priority: 4)
+[ 99% 31084/31086] build /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery.img (priority: 3)
+[ 99% 31085/31086] build /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/vendor/etc/recovery-resource.dat (priority: 2)

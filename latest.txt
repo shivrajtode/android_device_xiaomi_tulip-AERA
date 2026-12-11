@@ -1,31 +1,31 @@
-### 06:17:02 snap=386
- 06:17:02 up  1:33,  0 users,  load average: 4.09, 5.00, 5.05
-PSI memory: some avg10=0.08 avg60=0.06 avg300=0.11 total=316067637
-PSI io: some avg10=1.27 avg60=0.86 avg300=1.19 total=565351739
-PSI cpu: some avg10=5.93 avg60=9.41 avg300=16.52 total=751389947
+### 06:17:13 snap=387
+ 06:17:13 up  1:33,  0 users,  load average: 4.01, 4.95, 5.03
+PSI memory: some avg10=0.20 avg60=0.08 avg300=0.11 total=316125322
+PSI io: some avg10=5.60 avg60=1.70 avg300=1.36 total=566127773
+PSI cpu: some avg10=2.03 avg60=7.76 avg300=15.87 total=751444219
                total        used        free      shared  buff/cache   available
-Mem:           15988        4915         302          32       10771       10692
+Mem:           15988        4931         244          32       10812       10675
 Swap:          50175        2638       47537
 /dev/root                    146G  143G  2.6G  99% /
-/dev/mapper/buildvg-buildlv  100G   75G   25G  76% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
-procs=173
+/dev/mapper/buildvg-buildlv  100G   76G   25G  76% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
+procs=178
 NAME       TYPE       SIZE   USED PRIO
 /dev/dm-0  partition 1024M 114.9M   -2
 /dev/zram0 partition   48G   2.5G  100
 NAME       ALGORITHM DISKSIZE  DATA  COMPR  TOTAL STREAMS MOUNTPOINT
 /dev/zram0 zstd           48G  2.5G 313.2M 331.9M       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  31770 3596660 1.2 SNs       59:33 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
-  24551 239344 0.8 Sl      01:14:21 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong_ui --make-mode 
-   1670 101988 14.2 Sl     01:33:31 /tmp/provjobd3571980635
-   1736 97808  0.7 Sl      01:33:18 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
-   1716 47164  0.0 Sl      01:33:19 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
-    204 44244  0.0 SLsl    01:33:44 /sbin/multipathd -d -s
+  31770 3596472 1.2 SNs       59:44 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
+  24551 239344 0.8 Sl      01:14:32 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong_ui --make-mode 
+   1670 112100 14.2 Sl     01:33:42 /tmp/provjobd3571980635
+   1736 97808  0.7 Sl      01:33:29 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+ 237479 68104  122 SNl        00:01 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/prebuilts/jdk/jdk21/linux
+   1716 47164  0.0 Sl      01:33:30 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
 -- earlyoom --
-mem avail: 10346 of 15988 MiB (64.71%), swap free: 47534 of 50175 MiB (94.73%)
 mem avail: 10516 of 15988 MiB (65.78%), swap free: 47535 of 50175 MiB (94.74%)
 mem avail: 10428 of 15988 MiB (65.23%), swap free: 47535 of 50175 MiB (94.74%)
 mem avail: 10569 of 15988 MiB (66.10%), swap free: 47535 of 50175 MiB (94.74%)
+mem avail: 10724 of 15988 MiB (67.08%), swap free: 47537 of 50175 MiB (94.74%)
 -- dmesg --
 [  137.259968] systemd-fstab-generator[3792]: x-systemd.device-timeout ignored for ephemeral0
 [  137.458826] systemd-fstab-generator[3831]: Checking was requested for "ephemeral0", but it is not a device.
