@@ -1,40 +1,40 @@
-2 warnings generated.
-[ 66% 20766/31086] //frameworks/base/libs/services:libservices clang++ src/content/ComponentName.cpp [arm] (priority: 14)
-[ 66% 20767/31086] //frameworks/base/libs/services:libservices clang++ com/android/internal/os/IDropBoxManagerService.cpp [arm] (priority: 14)
-[ 66% 20768/31086] //frameworks/base/libs/services:libservices clang++ android/os/logcat/ILogcatManagerService.cpp [arm] (priority: 14)
-[ 66% 20769/31086] //frameworks/base/libs/services:libservices clang++ src/os/DropBoxManager.cpp [arm] (priority: 14)
-frameworks/base/libs/services/src/os/DropBoxManager.cpp:191:34: warning: 'getService' is deprecated: this polls for 5s, prefer waitForService or checkService [-Wdeprecated-declarations]
-  191 |         defaultServiceManager()->getService(android::String16("dropbox")));
-      |                                  ^
-frameworks/native/libs/binder/include/binder/IServiceManager.h:73:7: note: 'getService' has been explicitly marked deprecated here
-   73 |     [[deprecated("this polls for 5s, prefer waitForService or checkService")]]
-      |       ^
-frameworks/base/libs/services/src/os/DropBoxManager.cpp:225:34: warning: 'getService' is deprecated: this polls for 5s, prefer waitForService or checkService [-Wdeprecated-declarations]
-  225 |         defaultServiceManager()->getService(android::String16("dropbox")));
-      |                                  ^
-frameworks/native/libs/binder/include/binder/IServiceManager.h:73:7: note: 'getService' has been explicitly marked deprecated here
-   73 |     [[deprecated("this polls for 5s, prefer waitForService or checkService")]]
-      |       ^
-2 warnings generated.
-[ 66% 20770/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_decompress.cpp (priority: 14)
-[ 66% 20771/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_format.cpp (priority: 14)
-[ 66% 20772/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_compress.cpp (priority: 14)
-[ 66% 20773/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_reader.cpp (priority: 14)
-[ 66% 20774/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/snapshot_reader.cpp (priority: 14)
-[ 66% 20775/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/parser_v2.cpp (priority: 14)
-[ 66% 20776/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/parser_v3.cpp (priority: 14)
-[ 66% 20777/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_base.cpp (priority: 14)
-[ 66% 20778/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_v2.cpp (priority: 14)
-[ 66% 20779/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ proto/android/snapshot/snapshot.pb.cc (priority: 14)
-[ 66% 20780/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_v3.cpp (priority: 14)
-[ 66% 20781/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ device_info.cpp (priority: 14)
-[ 66% 20782/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot_stats.cpp (priority: 14)
-[ 66% 20783/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot_stub.cpp (priority: 14)
-[ 66% 20784/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ return.cpp (priority: 14)
-[ 66% 20785/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot_metadata_updater.cpp (priority: 14)
-[ 66% 20786/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ partition_cow_creator.cpp (priority: 14)
-[ 66% 20787/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder static link libsnapshot_nobinder.a (priority: 14)
 [ 66% 20788/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ snapshot.cpp (priority: 14)
 [ 66% 20789/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ utility.cpp (priority: 14)
 [ 66% 20790/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ scratch_super.cpp (priority: 14)
 [ 66% 20791/31086] //system/core/fs_mgr/libsnapshot/snapuserd:libsnapuserd_client clang++ snapuserd_client.cpp (priority: 14)
+[ 66% 20792/31086] //system/keymaster:libsoftkeymasterdevice clang++ android_keymaster/keymaster_configuration.cpp (priority: 14)
+[ 66% 20793/31086] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_attestation_context.cpp (priority: 14)
+[ 66% 20794/31086] //system/keymaster:libsoftkeymasterdevice clang++ contexts/pure_soft_keymaster_context.cpp (priority: 14)
+[ 66% 20795/31086] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_keymaster_logger.cpp (priority: 14)
+[ 66% 20796/31086] //system/keymaster:libsoftkeymasterdevice clang++ contexts/pure_soft_remote_provisioning_context.cpp (priority: 14)
+[ 66% 20797/31086] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_keymaster_context.cpp (priority: 14)
+[ 66% 20798/31086] //system/keymaster:libsoftkeymasterdevice clang++ km_openssl/soft_keymaster_enforcement.cpp (priority: 14)
+[ 66% 20799/31086] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/ec_keymaster1_key.cpp (priority: 14)
+[ 66% 20800/31086] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_keymaster_device.cpp (priority: 14)
+[ 66% 20801/31086] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/keymaster1_engine.cpp (priority: 14)
+[ 66% 20802/31086] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/ecdsa_keymaster1_operation.cpp (priority: 14)
+[ 66% 20803/31086] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/rsa_keymaster1_operation.cpp (priority: 14)
+[ 66% 20804/31086] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/rsa_keymaster1_key.cpp (priority: 14)
+[ 66% 20805/31086] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/keymaster1_legacy_support.cpp (priority: 14)
+[ 66% 20806/31086] //system/keymaster:libsoftkeymasterdevice clang++ android_keymaster/keymaster_configuration.cpp [arm] (priority: 14)
+[ 66% 20807/31086] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_attestation_context.cpp [arm] (priority: 14)
+[ 66% 20808/31086] //system/keymaster:libsoftkeymasterdevice clang++ contexts/pure_soft_keymaster_context.cpp [arm] (priority: 14)
+[ 66% 20809/31086] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_keymaster_logger.cpp [arm] (priority: 14)
+[ 66% 20810/31086] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_keymaster_context.cpp [arm] (priority: 14)
+[ 66% 20811/31086] //system/keymaster:libsoftkeymasterdevice clang++ contexts/pure_soft_remote_provisioning_context.cpp [arm] (priority: 14)
+[ 66% 20812/31086] //system/keymaster:libsoftkeymasterdevice clang++ km_openssl/soft_keymaster_enforcement.cpp [arm] (priority: 14)
+[ 66% 20813/31086] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/ec_keymaster1_key.cpp [arm] (priority: 14)
+[ 66% 20814/31086] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_keymaster_device.cpp [arm] (priority: 14)
+[ 66% 20815/31086] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/ecdsa_keymaster1_operation.cpp [arm] (priority: 14)
+[ 66% 20816/31086] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/keymaster1_engine.cpp [arm] (priority: 14)
+[ 66% 20817/31086] //system/extras/squashfs_utils:libsquashfs_utils static link libsquashfs_utils.a (priority: 14)
+[ 66% 20818/31086] //system/extras/squashfs_utils:libsquashfs_utils clang squashfs_utils.c (priority: 14)
+[ 66% 20819/31086] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/rsa_keymaster1_operation.cpp [arm] (priority: 14)
+[ 66% 20820/31086] //external/boringssl:libssl clang++ src/ssl/bio_ssl.cc [arm] (priority: 14)
+[ 66% 20821/31086] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/rsa_keymaster1_key.cpp [arm] (priority: 14)
+[ 66% 20822/31086] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/keymaster1_legacy_support.cpp [arm] (priority: 14)
+[ 66% 20823/31086] //external/boringssl:libssl clang++ src/ssl/d1_lib.cc [arm] (priority: 14)
+[ 66% 20824/31086] //external/boringssl:libssl clang++ src/ssl/d1_pkt.cc [arm] (priority: 14)
+[ 66% 20825/31086] //external/boringssl:libssl clang++ src/ssl/d1_both.cc [arm] (priority: 14)
+[ 66% 20826/31086] //external/boringssl:libssl clang++ src/ssl/d1_srtp.cc [arm] (priority: 14)
+[ 66% 20827/31086] //external/boringssl:libssl clang++ src/ssl/dtls_method.cc [arm] (priority: 14)
