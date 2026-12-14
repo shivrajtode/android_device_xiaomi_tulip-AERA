@@ -1,40 +1,40 @@
-[ 19% 6066/31086] //bionic/libc:libc_syscalls clang++ bionic/__set_errno.cpp (priority: 27)
-[ 19% 6067/31086] //bionic/libc:libc_openbsd_large_stack clang upstream-openbsd/lib/libc/string/strstr.c (priority: 27)
-[ 19% 6068/31086] //bionic/libc:libc_syscalls clang syscalls-arm64.S (priority: 27)
-[ 19% 6069/31086] //bionic/libc:libc_tzcode clang tzcode/asctime.c (priority: 27)
-[ 19% 6070/31086] //bionic/libc:libc_tzcode clang tzcode/difftime.c (priority: 27)
-[ 19% 6071/31086] //bionic/libc:libc_tzcode clang tzcode/strftime.c (priority: 27)
-[ 19% 6072/31086] //bionic/libc:libc_openbsd clang++ stdio/vfprintf.cpp (priority: 27)
-[ 19% 6073/31086] //bionic/libc:libc_openbsd clang++ stdio/vfwprintf.cpp (priority: 27)
-[ 19% 6074/31086] //bionic/libc:libc_tzcode clang upstream-openbsd/lib/libc/locale/_def_time.c (priority: 27)
-[ 19% 6075/31086] //bionic/libc:libc_tzcode clang++ tzcode/bionic.cpp (priority: 27)
-[ 19% 6076/31086] //bionic/libc:libc_tzcode clang upstream-freebsd/lib/libc/locale/wcsftime.c (priority: 27)
-[ 19% 6077/31086] //external/libchrome:libchrome-include raw genrule_0.sbox.textproto (priority: 27)
-[ 19% 6078/31086] //external/libchrome:libchrome-include raw genrule_1.sbox.textproto (priority: 27)
-[ 19% 6079/31086] //external/libchrome:libchrome-include raw genrule_2.sbox.textproto (priority: 27)
-[ 19% 6080/31086] //external/libchrome:libchrome-include raw genrule_3.sbox.textproto (priority: 27)
-[ 19% 6081/31086] //external/libchrome:libchrome-include raw genrule_4.sbox.textproto (priority: 27)
-[ 19% 6082/31086] //external/libchrome:libchrome-include raw genrule_5.sbox.textproto (priority: 27)
-[ 19% 6083/31086] //external/libchrome:libchrome-include raw genrule_6.sbox.textproto (priority: 27)
-[ 19% 6084/31086] //external/libchrome:libchrome-include raw genrule_7.sbox.textproto (priority: 27)
-[ 19% 6085/31086] //external/libchrome:libchrome-include raw genrule_8.sbox.textproto (priority: 27)
-[ 19% 6086/31086] //bionic/libc:libc_tzcode clang tzcode/localtime.c (priority: 27)
-[ 19% 6087/31086] //bionic/libc:libc_tzcode clang tzcode/strptime.c (priority: 27)
-[ 19% 6088/31086] //system/core/libcrypto_utils:libcrypto_utils link libcrypto_utils.so (priority: 27)
-[ 19% 6089/31086] //bionic/libdl:libdl strip libdl.so [arm] (priority: 27)
-[ 19% 6090/31086] //bionic/libdl:libdl_android clang++ libdl_android.cpp (priority: 27)
-[ 19% 6091/31086] //bionic/libdl:libdl_static static link libdl_static.a (priority: 27)
-[ 19% 6092/31086] //external/rust/android-crates-io/crates/clap_lex:libclap_lex rustc src/lib.rs (priority: 27)
-[ 19% 6093/31086] //external/rust/android-crates-io/crates/errno:liberrno rustc src/lib.rs (priority: 27)
-[ 19% 6094/31086] //external/e2fsprogs/lib/et:libext2_com_err strip libext2_com_err.so (priority: 27)
-[ 19% 6095/31086] //external/e2fsprogs/lib/et:libext2_com_err strip libext2_com_err.so (priority: 27)
-[ 19% 6096/31086] //external/e2fsprogs/lib/uuid:libext2_uuid clang clear.c [arm] (priority: 27)
-[ 19% 6097/31086] //external/e2fsprogs/lib/uuid:libext2_uuid clang compare.c [arm] (priority: 27)
-[ 19% 6098/31086] //external/e2fsprogs/lib/uuid:libext2_uuid clang copy.c [arm] (priority: 27)
-[ 19% 6099/31086] //external/e2fsprogs/lib/uuid:libext2_uuid clang gen_uuid.c [arm] (priority: 27)
-[ 19% 6100/31086] //external/e2fsprogs/lib/uuid:libext2_uuid clang isnull.c [arm] (priority: 27)
-[ 19% 6101/31086] //external/e2fsprogs/lib/uuid:libext2_uuid clang parse.c [arm] (priority: 27)
-[ 19% 6102/31086] //external/e2fsprogs/lib/uuid:libext2_uuid clang pack.c [arm] (priority: 27)
-[ 19% 6103/31086] //external/e2fsprogs/lib/uuid:libext2_uuid clang unpack.c [arm] (priority: 27)
-[ 19% 6104/31086] //external/e2fsprogs/lib/uuid:libext2_uuid clang unparse.c [arm] (priority: 27)
-[ 19% 6105/31086] //external/e2fsprogs/lib/uuid:libext2_uuid clang uuid_time.c [arm] (priority: 27)
+[ 19% 6202/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_conjf.c [arm] (priority: 27)
+[ 19% 6203/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_conjl.c [arm] (priority: 27)
+[ 19% 6204/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cospi.c [arm] (priority: 27)
+[ 19% 6205/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cos.c [arm] (priority: 27)
+[ 19% 6206/31086] //system/security/keystore:libkeystore-attestation-application-id clang++ keystore_attestation_id.cpp (priority: 27)
+system/security/keystore/keystore_attestation_id.cpp:229:14: warning: 'sk_push' is deprecated [-Wdeprecated-declarations]
+  229 |         if (!sk_push(attestation_pinfo_stack, attestation_package_info.get())) {
+      |              ^
+external/boringssl/src/include/openssl/stack.h:301:16: note: 'sk_push' has been explicitly marked deprecated here
+  301 | OPENSSL_EXPORT OPENSSL_DEPRECATED size_t sk_push(OPENSSL_STACK *sk, void *p);
+      |                ^
+external/boringssl/src/include/openssl/base.h:110:43: note: expanded from macro 'OPENSSL_DEPRECATED'
+  110 | #define OPENSSL_DEPRECATED __attribute__((__deprecated__))
+      |                                           ^
+system/security/keystore/keystore_attestation_id.cpp:258:14: warning: 'sk_push' is deprecated [-Wdeprecated-declarations]
+  258 |         if (!sk_push(signature_digest_stack, asn1_item.get())) {
+      |              ^
+external/boringssl/src/include/openssl/stack.h:301:16: note: 'sk_push' has been explicitly marked deprecated here
+  301 | OPENSSL_EXPORT OPENSSL_DEPRECATED size_t sk_push(OPENSSL_STACK *sk, void *p);
+      |                ^
+external/boringssl/src/include/openssl/base.h:110:43: note: expanded from macro 'OPENSSL_DEPRECATED'
+  110 | #define OPENSSL_DEPRECATED __attribute__((__deprecated__))
+      |                                           ^
+2 warnings generated.
+[ 19% 6207/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cpowf.c [arm] (priority: 27)
+[ 19% 6208/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cpow.c [arm] (priority: 27)
+[ 19% 6209/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cpowl.c [arm] (priority: 27)
+[ 19% 6210/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cprojf.c [arm] (priority: 27)
+[ 19% 6211/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cproj.c [arm] (priority: 27)
+[ 19% 6212/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cprojl.c [arm] (priority: 27)
+[ 19% 6213/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_creal.c [arm] (priority: 27)
+[ 19% 6214/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_crealf.c [arm] (priority: 27)
+[ 19% 6215/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_creall.c [arm] (priority: 27)
+[ 19% 6216/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csinhf.c [arm] (priority: 27)
+[ 19% 6217/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csinh.c [arm] (priority: 27)
+[ 20% 6218/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csqrt.c [arm] (priority: 27)
+[ 20% 6219/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csqrtf.c [arm] (priority: 27)
+[ 20% 6220/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ctanh.c [arm] (priority: 27)
+[ 20% 6221/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_erff.c [arm] (priority: 27)
+[ 20% 6222/31086] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_erf.c [arm] (priority: 27)
