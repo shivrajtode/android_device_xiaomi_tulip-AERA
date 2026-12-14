@@ -1,0 +1,28 @@
+### 18:03:45 snap=0
+ 18:03:45 up 18 min,  0 users,  load average: 2.94, 2.65, 2.15
+PSI memory: some avg10=2.07 avg60=5.24 avg300=4.37 total=45979266
+PSI io: some avg10=27.63 avg60=28.75 avg300=17.12 total=160245985
+PSI cpu: some avg10=1.04 avg60=1.78 avg300=4.57 total=132947486
+               total        used        free      shared  buff/cache   available
+Mem:           15988         530        6462          27        8996       15082
+Swap:           1023         135         888
+/dev/root                    146G  142G  3.3G  98% /
+/dev/mapper/buildvg-buildlv  100G   59G   42G  59% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
+procs=172
+NAME      TYPE       SIZE   USED PRIO
+/dev/dm-0 partition 1024M 135.2M   -2
+    PID   RSS %CPU STAT     ELAPSED COMMAND
+   1815 87408  1.9 Sl         18:44 /tmp/provjobd1159843081
+   1985 54208  0.6 Sl         16:35 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+   1966 44532  0.2 Sl         16:37 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+    201 44272  0.0 SLsl       18:54 /sbin/multipathd -d -s
+   1155 19096  0.1 Sl         18:46 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -run-exthandlers
+    943 19192  0.0 Sl         18:47 /usr/bin/mono /usr/lib/mono/4.5/xsp4.exe --port 8084 --address 0.0.0.0 --appconfigdir /etc/xsp4 --nonstop
+-- earlyoom --
+-- dmesg --
+[  253.409545] systemd-fstab-generator[4137]: Checking was requested for "ephemeral0", but it is not a device.
+[  253.409558] systemd-fstab-generator[4137]: x-systemd.device-timeout ignored for ephemeral0
+[  253.787582] systemd-fstab-generator[4182]: Checking was requested for "ephemeral0", but it is not a device.
+[  253.787596] systemd-fstab-generator[4182]: x-systemd.device-timeout ignored for ephemeral0
+[  254.028359] systemd-fstab-generator[4221]: Checking was requested for "ephemeral0", but it is not a device.
+[  254.028372] systemd-fstab-generator[4221]: x-systemd.device-timeout ignored for ephemeral0
