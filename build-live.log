@@ -1,12 +1,3 @@
-[ 99% 31066/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/mkbootimg (priority: 4)
-[ 99% 31067/31086] //packages/modules/adb:adbd strip adbd [linux_glibc] (priority: 5)
-[ 99% 31068/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/lib64/libadbd_auth.so (priority: 4)
-[ 99% 31069/31086] host Prebuilt: adbd (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/obj/EXECUTABLES/adbd_intermediates/adbd) (priority: 4)
-[ 99% 31070/31086] Prebuilt:  (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/kernel) (priority: 4)
-[ 99% 31071/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/lib64/libadbd_fs.so (priority: 4)
-[ 99% 31072/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/adbd (priority: 3)
-[ 99% 31073/31086] //system/sepolicy:sepolicy.recovery Compiling cil files for sepolicy.recovery [common] (priority: 9)
-[ 99% 31074/31086] target Prebuilt: sepolicy.recovery (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/ETC/sepolicy.recovery_intermediates/sepolicy.recovery) (priority: 8)
 [ 99% 31075/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery/root/sepolicy (priority: 7)
 [ 99% 31076/31086] build /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/PACKAGING/recovery_intermediates/ramdisk_files-timestamp (priority: 6)
 #########################################################################
@@ -38,3 +29,12 @@ Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 -- Generating the build ID 
 -- Saving some original file sizes 
 -- Building the recovery image, using the official AOSP recovery image builder ...
+[ 99% 31077/31086] ----- Making uncompressed recovery ramdisk ------ (priority: 5)
+[ 99% 31078/31086] ----- Making compressed recovery ramdisk ------ (priority: 4)
+[ 99% 31079/31086] build /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/recovery.img (priority: 3)
+[ 99% 31080/31086] build /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/vendor/etc/recovery-resource.dat (priority: 2)
+[ 99% 31081/31086] //packages/modules/adb:adbd link adbd [apex31] (priority: 7)
+[ 99% 31082/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/apex/com.android.adbd/bin/adbd (priority: 6)
+[ 99% 31083/31086] //packages/modules/adb:adbd strip adbd [apex31] (priority: 6)
+[ 99% 31084/31086] target Prebuilt: adbd.com.android.adbd (/home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj/EXECUTABLES/adbd.com.android.adbd_intermediates/adbd) (priority: 5)
+[ 99% 31085/31086] Install: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/apex/com.android.adbd/bin/adbd (priority: 4)
