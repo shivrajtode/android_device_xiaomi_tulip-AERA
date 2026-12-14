@@ -1,10 +1,10 @@
-### 18:43:46 snap=206
- 18:43:46 up 58 min,  0 users,  load average: 4.72, 5.23, 5.02
-PSI memory: some avg10=0.00 avg60=0.00 avg300=0.37 total=387844085
-PSI io: some avg10=0.00 avg60=0.05 avg300=0.14 total=235898777
-PSI cpu: some avg10=20.70 avg60=15.71 avg300=15.16 total=509301267
+### 18:43:57 snap=207
+ 18:43:57 up 59 min,  0 users,  load average: 4.76, 5.22, 5.02
+PSI memory: some avg10=0.00 avg60=0.00 avg300=0.35 total=387844085
+PSI io: some avg10=0.00 avg60=0.04 avg300=0.14 total=235913940
+PSI cpu: some avg10=15.77 avg60=15.59 avg300=15.16 total=511069162
                total        used        free      shared  buff/cache   available
-Mem:           15988        6954        1286          23        7747        8662
+Mem:           15988        7004        1208          23        7775        8612
 Swap:          50175         294       49881
 /dev/root                    146G  143G  2.7G  99% /
 /dev/mapper/buildvg-buildlv  100G   70G   31G  70% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
@@ -15,12 +15,12 @@ NAME       TYPE       SIZE   USED PRIO
 NAME       ALGORITHM DISKSIZE   DATA COMPR TOTAL STREAMS MOUNTPOINT
 /dev/zram0 zstd           48G 193.1M 36.4M 42.3M       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  32345 5959220 2.8 SNs       20:28 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
-  77956 194200 132 RN         00:02 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
-   1815 94600 16.5 Sl         58:45 /tmp/provjobd1159843081
-   1985 78120  0.7 Sl         56:36 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
-  24848 55392  0.6 Sl         38:40 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong_ui --make-mode 
-  78524 49844  0.0 RN         00:00 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang.real -c -nostdlibinc -fomit-frame-pointer -mllvm -enable-sh
+  32345 5959392 2.7 SNs       20:40 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
+  79110 95440 93.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+   1815 94124 16.4 Sl         58:57 /tmp/provjobd1159843081
+  79115 82884 69.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+   1985 78120  0.7 Sl         56:48 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+  79120 60388  0.0 RN         00:00 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
 -- earlyoom --
 mem avail:  8618 of 15988 MiB (53.90%), swap free: 49880 of 50175 MiB (99.41%)
 mem avail:  8554 of 15988 MiB (53.51%), swap free: 49881 of 50175 MiB (99.41%)
