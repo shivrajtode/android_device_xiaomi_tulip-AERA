@@ -1,13 +1,15 @@
-### 19:33:06 snap=461
- 19:33:06 up  1:48,  0 users,  load average: 4.89, 5.40, 4.94
-PSI memory: some avg10=0.00 avg60=0.07 avg300=0.07 total=390145315
-PSI io: some avg10=0.11 avg60=0.15 avg300=0.08 total=241610042
-PSI cpu: some avg10=6.30 avg60=10.15 avg300=12.83 total=878954632
+### 19:33:17 snap=462
+ 19:33:17 up  1:48,  0 users,  load average: 4.76, 5.35, 4.93
+PSI memory: some avg10=0.00 avg60=0.05 avg300=0.06 total=390149601
+PSI io: some avg10=0.49 avg60=0.22 avg300=0.09 total=241705360
+PSI cpu: some avg10=13.03 avg60=11.13 avg300=12.95 total=881130930
                total        used        free      shared  buff/cache   available
-Mem:           15988        7386        1157          37        7444        8216
+Mem:           15988        6992        1436          37        7559        8610
 Swap:          50175         363       49812
 /dev/root                    146G  143G  2.6G  99% /
 /dev/mapper/buildvg-buildlv  100G   74G   27G  74% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
+find: ‘/proc/201370’: No such file or directory
+find: ‘/proc/201375’: No such file or directory
 procs=178
 NAME       TYPE       SIZE   USED PRIO
 /dev/dm-0  partition 1024M  95.9M   -2
@@ -15,12 +17,12 @@ NAME       TYPE       SIZE   USED PRIO
 NAME       ALGORITHM DISKSIZE   DATA COMPR TOTAL STREAMS MOUNTPOINT
 /dev/zram0 zstd           48G 266.8M 43.2M 45.5M       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  32345 5912440 1.1 SNs    01:09:48 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
- 197393 205440 97.6 RN        00:03 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
-  24848 201348 0.7 Sl      01:28:00 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong_ui --make-mode 
- 197388 191616 106 RN         00:03 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
-   1985 110884 0.7 Sl      01:45:56 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
-   1815 94584 16.3 Sl      01:48:05 /tmp/provjobd1159843081
+  32345 5913472 1.1 SNs    01:10:00 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
+  24848 201380 0.7 Sl      01:28:12 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong_ui --make-mode 
+ 200357 156484 107 RN         00:02 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
+   1985 110892 0.8 Sl      01:46:08 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+   1815 95460 16.3 Sl      01:48:17 /tmp/provjobd1159843081
+   1966 80004  0.1 Sl      01:46:10 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
 -- earlyoom --
 mem avail:  8336 of 15988 MiB (52.14%), swap free: 49812 of 50175 MiB (99.28%)
 mem avail:  7615 of 15988 MiB (47.63%), swap free: 49812 of 50175 MiB (99.28%)
