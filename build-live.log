@@ -1,0 +1,5 @@
+[ci 18:04:27] zram swap active on /dev/zram0 (zstd): 48G logical, 10G RAM limit
+[ci 18:04:27] ##### ROUND 1 (tree 68dd27d) #####
+Image.gz-dtb: kept 21 of 51 DTBs (msm-id [345]); 34359048 -> 25316999 bytes (saved 9042049)
+inject: done (68dd27d)
+including device/xiaomi/tulip/vendorsetup.sh
