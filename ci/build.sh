@@ -98,6 +98,7 @@ build_once() {
       echo "== top-level dirs (du) =="; du -sh ./* 2>/dev/null | sort -rh | head -15
       echo "== biggest files =="; find . -type f -printf '%s %p\n' | sort -rn | head -40 | awk '{printf "%8.2f MB  %s\n", $1/1048576, $2}'
     ) > "$W/bpcounts.txt" 2>&1
+    python3 "$W/device_tree/ci/ramdisk_report.py" out/target/product/tulip/recovery/root out/target/product/tulip/recovery.img >> "$W/bpcounts.txt" 2>&1
   fi
   if [ "$rc" -ne 0 ]; then
     say "BUILD FAILED rc=$rc. Errors:"
