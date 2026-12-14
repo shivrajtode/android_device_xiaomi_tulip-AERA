@@ -1,4 +1,3 @@
-[ 80% 106/131] compile /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/go/soong-python/pkg/android/soong/python.a
 [ 81% 107/131] compile /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/go/soong-rust/pkg/android/soong/rust.a
 [ 82% 108/131] compile /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/go/soong-rust-prebuilts/pkg/android/soong/prebuilts/rust/rustprebuilts.a
 [ 83% 109/131] compile /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/go/soong-java/pkg/android/soong/java.a
@@ -38,3 +37,4 @@ Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 [100% 132/132] initializing legacy Make module parser ...
 fatal: not a git repository (or any parent up to mount point /home/runner/work/android_device_xiaomi_tulip-AERA)
 Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+[ 91% 133/145] including /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong/installs-twrp_tulip.mk ...
