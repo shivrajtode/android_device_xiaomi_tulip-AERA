@@ -1,16 +1,3 @@
-[ 70% 21786/31086] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp (priority: 13)
-[ 70% 21787/31086] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils clang++ HealthHalUtils.cpp (priority: 13)
-[ 70% 21788/31086] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp (priority: 13)
-[ 70% 21789/31086] //system/libhidl:libhidltransport link libhidltransport.so (priority: 13)
-[ 70% 21790/31086] //system/libhidl:libhidltransport link libhidltransport.so [arm] (priority: 13)
-[ 70% 21791/31086] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp (priority: 13)
-[ 70% 21792/31086] //bootable/recovery/aeraui:libaeraui clang++ scenes/tool_scene.cpp (priority: 13)
-[ 70% 21793/31086] //hardware/interfaces/health/utils/libhealthshim:libhealthshim clang++ shim.cpp (priority: 13)
-hardware/interfaces/health/utils/libhealthshim/shim.cpp:224:67: warning: parameter 'in_value' set but not used [-Wunused-but-set-parameter]
-  224 | ScopedAStatus HealthShim::setChargingPolicy(BatteryChargingPolicy in_value) {
-      |                                                                   ^
-1 warning generated.
-[ 70% 21794/31086] //system/core/init:libinit clang++ action.cpp (priority: 13)
 [ 70% 21795/31086] //system/core/init:libinit clang++ action_manager.cpp (priority: 13)
 [ 70% 21796/31086] //system/core/init:libinit clang++ capabilities.cpp (priority: 13)
 [ 70% 21797/31086] //system/core/init:libinit clang++ action_parser.cpp (priority: 13)
@@ -38,3 +25,16 @@ system/core/libprocessgroup/include/processgroup/processgroup.h:82:3: note: 'set
 [ 70% 21812/31086] //system/core/init:libinit clang++ block_dev_initializer.cpp (priority: 13)
 [ 70% 21813/31086] //system/core/init:libinit clang++ util.cpp (priority: 13)
 [ 70% 21814/31086] //system/core/init:libinit clang++ apex_init_util.cpp (priority: 13)
+[ 70% 21815/31086] //system/core/init:libinit clang++ bootchart.cpp (priority: 13)
+[ 70% 21816/31086] //system/core/init:libinit clang++ first_stage_console.cpp (priority: 13)
+[ 70% 21817/31086] //system/core/init:libinit clang++ firmware_handler.cpp (priority: 13)
+[ 70% 21818/31086] //system/core/init:libinit clang++ devices.cpp (priority: 13)
+[ 70% 21819/31086] //system/core/init:libinit clang++ builtins.cpp (priority: 13)
+[ 70% 21820/31086] //system/core/init:libinit clang++ fscrypt_init_extensions.cpp (priority: 13)
+[ 70% 21821/31086] //system/core/init:libinit clang++ first_stage_init.cpp (priority: 13)
+[ 70% 21822/31086] //system/core/init:libinit clang++ first_stage_mount.cpp (priority: 13)
+[ 70% 21823/31086] //system/core/init:libinit clang++ lmkd_service.cpp (priority: 13)
+[ 70% 21824/31086] //system/core/init:libinit clang++ modalias_handler.cpp (priority: 13)
+[ 70% 21825/31086] //system/core/init:libinit clang++ mount_namespace.cpp (priority: 13)
+[ 70% 21826/31086] //system/core/init:libinit clang++ mount_handler.cpp (priority: 13)
+[ 70% 21827/31086] //system/core/init:libinit clang++ persistent_properties.cpp (priority: 13)
