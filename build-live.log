@@ -1,40 +1,40 @@
-[ 56% 17599/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/ocfs.c (priority: 14)
-[ 56% 17600/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/ntfs.c (priority: 14)
-[ 56% 17601/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/promise_raid.c (priority: 14)
-[ 56% 17602/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/refs.c (priority: 14)
-[ 56% 17603/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/reiserfs.c (priority: 14)
-[ 56% 17604/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/romfs.c (priority: 14)
-[ 56% 17605/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/silicon_raid.c (priority: 14)
-[ 56% 17606/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/squashfs.c (priority: 14)
-[ 56% 17607/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/swap.c (priority: 14)
-[ 56% 17608/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/sysv.c (priority: 14)
-[ 56% 17609/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/superblocks.c (priority: 14)
-[ 56% 17610/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/ubifs.c (priority: 14)
-[ 56% 17611/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/udf.c (priority: 14)
-[ 56% 17612/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/ufs.c (priority: 14)
-[ 56% 17613/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/vfat.c (priority: 14)
-[ 56% 17614/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/via_raid.c (priority: 14)
-[ 56% 17615/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/vmfs.c (priority: 14)
-[ 56% 17616/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/vxfs.c (priority: 14)
-[ 56% 17617/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/xfs.c (priority: 14)
-[ 56% 17618/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/superblocks/zfs.c (priority: 14)
-[ 56% 17619/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/topology/dm.c (priority: 14)
-[ 56% 17620/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/topology/evms.c (priority: 14)
-[ 56% 17621/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/topology/ioctl.c (priority: 14)
-[ 56% 17622/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/topology/md.c (priority: 14)
-[ 56% 17623/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/topology/lvm.c (priority: 14)
-[ 56% 17624/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/topology/sysfs.c (priority: 14)
-[ 56% 17625/31086] build /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj_arm/SHARED_LIBRARIES/libutil-linux_intermediates/libutil-linux.so.toc (priority: 14)
-[ 56% 17626/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/system/lib64/libexfat_twrp.so (priority: 14)
-[ 56% 17627/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/system/lib/libevent.so (priority: 14)
-[ 56% 17628/31086] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/topology/topology.c (priority: 14)
-[ 56% 17629/31086] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/log.c (priority: 14)
-[ 56% 17630/31086] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/io.c (priority: 14)
-[ 56% 17631/31086] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/cluster.c (priority: 14)
-[ 56% 17632/31086] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/lookup.c (priority: 14)
-[ 56% 17633/31086] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/mount.c (priority: 14)
-[ 56% 17634/31086] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/repair.c (priority: 14)
-[ 56% 17635/31086] //system/sepolicy:precompiled_sepolicy Compiling cil files for precompiled_sepolicy [common] (priority: 15)
-[ 56% 17636/31086] target thumb C: libexfat_twrp_32 <= bootable/recovery/exfat/libexfat/time.c (priority: 14)
-[ 56% 17637/31086] Copy: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/obj_arm/SHARED_LIBRARIES/liblog_intermediates/liblog.so.toc (priority: 14)
-[ 56% 17638/31086] Copy symbols with mapping: /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/target/product/tulip/symbols/system/lib/libext2_blkid.so (priority: 14)
+  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+bootable/recovery/mtp/ffs/MtpStringBuffer.cpp:29:6: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
+   29 | std::wstring_convert<std::codecvt_utf8_utf16<char16_t>,char16_t> gConvert;
+      |      ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
+ 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
+      |                            ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
+  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+In file included from bootable/recovery/mtp/ffs/MtpStringBuffer.cpp:20:
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3288:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
+ 3288 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
+      | ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3192:12: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
+ 3192 |     return to_bytes(__wstr.data(), __wstr.data() + __wstr.size());
+      |            ^
+bootable/recovery/mtp/ffs/MtpStringBuffer.cpp:32:18: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
+   32 |         return gConvert.to_bytes(input_str);
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
+ 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
+      |                            ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
+  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+3 warnings generated.
+[ 57% 17739/31086] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpStorage.cpp (priority: 14)
+[ 57% 17740/31086] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/MtpUtils.cpp (priority: 14)
+[ 57% 17741/31086] target thumb C++: libtwrpmtp-ffs_32 <= bootable/recovery/mtp/ffs/mtp_MtpServer.cpp (priority: 14)
