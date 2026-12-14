@@ -1,28 +1,37 @@
-### 18:04:08 snap=2
- 18:04:08 up 19 min,  0 users,  load average: 2.46, 2.56, 2.13
-PSI memory: some avg10=0.20 avg60=3.53 avg300=4.03 total=45982111
-PSI io: some avg10=41.31 avg60=31.11 avg300=18.48 total=168190328
-PSI cpu: some avg10=0.53 avg60=1.31 avg300=4.23 total=133148505
+### 18:06:28 snap=14
+ 18:06:28 up 21 min,  0 users,  load average: 6.34, 4.13, 2.78
+PSI memory: some avg10=0.65 avg60=0.51 avg300=2.51 total=46238593
+PSI io: some avg10=0.65 avg60=9.54 avg300=15.79 total=186176329
+PSI cpu: some avg10=19.44 avg60=29.74 avg300=13.96 total=173933409
                total        used        free      shared  buff/cache   available
-Mem:           15988         803        4769          33       10415       14803
-Swap:           1023         127         896
+Mem:           15988        3116         267          35       12604       12436
+Swap:          50175         119       50056
 /dev/root                    146G  143G  2.7G  99% /
-/dev/mapper/buildvg-buildlv  100G   59G   42G  59% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
-procs=183
-NAME      TYPE       SIZE USED PRIO
-/dev/dm-0 partition 1024M 128M   -2
+/dev/mapper/buildvg-buildlv  100G   60G   41G  60% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
+procs=180
+NAME       TYPE       SIZE   USED PRIO
+/dev/dm-0  partition 1024M 119.2M   -2
+/dev/zram0 partition   48G     0B  100
+NAME       ALGORITHM DISKSIZE DATA COMPR TOTAL STREAMS MOUNTPOINT
+/dev/zram0 zstd           48G   4K   59B   20K       4 [SWAP]
+soong_build[26789]: VmHWM: 1792 kB VmRSS: 1792 kB VmSwap: 0 kB 
+soong_build[26792]: VmHWM: 2284024 kB VmRSS: 2284024 kB VmSwap: 0 kB 
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  12456 112536 14.2 S         00:23 apt-get install -y -qq linux-modules-extra-6.8.0-1073-azure
-   1815 87188  1.9 Sl         19:07 /tmp/provjobd1159843081
-   1985 71532  0.7 Sl         16:58 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
-   1966 44536  0.2 Sl         17:00 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
-    201 44272  0.0 SLsl       19:17 /sbin/multipathd -d -s
-   1155 19096  0.1 Sl         19:09 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -run-exthandlers
+  26792 2291208 334 RNl       00:11 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/so
+   1815 92116  2.1 Sl         21:28 /tmp/provjobd1159843081
+   1985 80480  0.6 Sl         19:19 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+   1966 59004  0.2 Sl         19:21 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+    201 44272  0.0 SLsl       21:38 /sbin/multipathd -d -s
+  24848 39320  8.5 Sl         01:23 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong_ui --make-mode 
 -- earlyoom --
+mem avail: 14566 of 15988 MiB (91.11%), swap free: 50051 of 50175 MiB (99.75%)
+mem avail: 14226 of 15988 MiB (88.98%), swap free: 50055 of 50175 MiB (99.76%)
+mem avail: 14314 of 15988 MiB (89.53%), swap free: 50056 of 50175 MiB (99.76%)
+mem avail: 12841 of 15988 MiB (80.31%), swap free: 50056 of 50175 MiB (99.76%)
 -- dmesg --
-[  253.409545] systemd-fstab-generator[4137]: Checking was requested for "ephemeral0", but it is not a device.
-[  253.409558] systemd-fstab-generator[4137]: x-systemd.device-timeout ignored for ephemeral0
-[  253.787582] systemd-fstab-generator[4182]: Checking was requested for "ephemeral0", but it is not a device.
 [  253.787596] systemd-fstab-generator[4182]: x-systemd.device-timeout ignored for ephemeral0
 [  254.028359] systemd-fstab-generator[4221]: Checking was requested for "ephemeral0", but it is not a device.
 [  254.028372] systemd-fstab-generator[4221]: x-systemd.device-timeout ignored for ephemeral0
+[ 1178.565529] zram: Added device: zram0
+[ 1178.601633] zram0: detected capacity change from 0 to 100663296
+[ 1178.638818] Adding 50331644k swap on /dev/zram0.  Priority:100 extents:1 across:50331644k SS
