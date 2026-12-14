@@ -1,40 +1,40 @@
-      |         ==
-external/bash/subst.c:9621:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 9621 |       if (c = string[sindex])
-      |           ~~^~~~~~~~~~~~~~~~
-external/bash/subst.c:9621:13: note: place parentheses around the assignment to silence this warning
- 9621 |       if (c = string[sindex])
-      |             ^               
-      |           (                 )
-external/bash/subst.c:9621:13: note: use '==' to turn this assignment into an equality comparison
- 9621 |       if (c = string[sindex])
-      |             ^
-      |             ==
-external/bash/subst.c:11887:31: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 11887 |   for (dquote = sindex = 0; c = string[sindex];)
-       |                             ~~^~~~~~~~~~~~~~~~
-external/bash/subst.c:11887:31: note: place parentheses around the assignment to silence this warning
- 11887 |   for (dquote = sindex = 0; c = string[sindex];)
-       |                               ^               
-       |                             (                 )
-external/bash/subst.c:11887:31: note: use '==' to turn this assignment into an equality comparison
- 11887 |   for (dquote = sindex = 0; c = string[sindex];)
-       |                               ^
-       |                               ==
-external/bash/subst.c:12431:33: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 12431 |           for (eindex = 0; temp_string = expansions[eindex]; eindex++)
-       |                            ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~
-external/bash/subst.c:12431:33: note: place parentheses around the assignment to silence this warning
- 12431 |           for (eindex = 0; temp_string = expansions[eindex]; eindex++)
-       |                                        ^                   
-       |                            (                               )
-external/bash/subst.c:12431:33: note: use '==' to turn this assignment into an equality comparison
- 12431 |           for (eindex = 0; temp_string = expansions[eindex]; eindex++)
-       |                                        ^
-       |                                        ==
-external/bash/subst.c:12692:12: warning: array subscript is of type 'char' [-Wchar-subscripts]
- 12692 |               omap[l->word->word[oind]] = 1;
-       |                   ^~~~~~~~~~~~~~~~~~~~
-19 warnings generated.
-[ 58% 18184/31086] //external/bc:bc clang gen/lib.c (priority: 14)
-[ 58% 18185/31086] //external/bc:bc clang src/vm.c (priority: 14)
+[ 58% 18194/31086] //bionic/libc:crtend_android clang arch-common/bionic/crtend.S (priority: 14)
+[ 58% 18195/31086] //external/e2fsprogs/e2fsck:e2fsck clang e2fsck.c (priority: 14)
+[ 58% 18196/31086] //external/e2fsprogs/e2fsck:e2fsck clang super.c (priority: 14)
+[ 58% 18197/31086] //system/core/healthd:charger clang++ charger.cpp (priority: 14)
+[ 58% 18198/31086] //external/e2fsprogs/e2fsck:e2fsck clang pass1b.c (priority: 14)
+[ 58% 18199/31086] //external/e2fsprogs/e2fsck:e2fsck clang pass1.c (priority: 14)
+[ 58% 18200/31086] //external/e2fsprogs/e2fsck:e2fsck clang pass3.c (priority: 14)
+[ 58% 18201/31086] //external/e2fsprogs/e2fsck:e2fsck clang pass2.c (priority: 14)
+[ 58% 18202/31086] //external/e2fsprogs/e2fsck:e2fsck clang pass4.c (priority: 14)
+[ 58% 18203/31086] //external/e2fsprogs/e2fsck:e2fsck clang pass5.c (priority: 14)
+[ 58% 18204/31086] //external/e2fsprogs/e2fsck:e2fsck clang logfile.c (priority: 14)
+[ 58% 18205/31086] //external/e2fsprogs/e2fsck:e2fsck clang recovery.c (priority: 14)
+[ 58% 18206/31086] //external/e2fsprogs/e2fsck:e2fsck clang journal.c (priority: 14)
+[ 58% 18207/31086] //external/e2fsprogs/e2fsck:e2fsck clang revoke.c (priority: 14)
+[ 58% 18208/31086] //external/e2fsprogs/e2fsck:e2fsck clang badblocks.c (priority: 14)
+[ 58% 18209/31086] //system/core/debuggerd:debuggerd clang++ debuggerd.cpp (priority: 14)
+[ 58% 18210/31086] //external/e2fsprogs/e2fsck:e2fsck clang util.c (priority: 14)
+[ 58% 18211/31086] //external/e2fsprogs/e2fsck:e2fsck clang dirinfo.c (priority: 14)
+[ 58% 18212/31086] //external/e2fsprogs/e2fsck:e2fsck clang dx_dirinfo.c (priority: 14)
+[ 58% 18213/31086] //external/e2fsprogs/e2fsck:e2fsck clang ehandler.c (priority: 14)
+[ 58% 18214/31086] //external/e2fsprogs/e2fsck:e2fsck clang unix.c (priority: 14)
+[ 58% 18215/31086] //external/e2fsprogs/e2fsck:e2fsck clang problem.c (priority: 14)
+[ 58% 18216/31086] //external/e2fsprogs/e2fsck:e2fsck clang message.c (priority: 14)
+[ 58% 18217/31086] //external/e2fsprogs/e2fsck:e2fsck clang ea_refcount.c (priority: 14)
+[ 58% 18218/31086] //external/e2fsprogs/e2fsck:e2fsck clang quota.c (priority: 14)
+[ 58% 18219/31086] //external/e2fsprogs/e2fsck:e2fsck clang region.c (priority: 14)
+[ 58% 18220/31086] //external/e2fsprogs/e2fsck:e2fsck clang sigcatcher.c (priority: 14)
+[ 58% 18221/31086] //external/e2fsprogs/e2fsck:e2fsck clang readahead.c (priority: 14)
+[ 58% 18222/31086] //external/e2fsprogs/e2fsck:e2fsck clang rehash.c (priority: 14)
+[ 58% 18223/31086] //external/e2fsprogs/e2fsck:e2fsck clang extents.c (priority: 14)
+[ 58% 18224/31086] //external/e2fsprogs/e2fsck:e2fsck clang encrypted_files.c (priority: 14)
+[ 58% 18225/31086] //system/core/fastboot:fastbootd clang++ device/aera_telemetry.cpp (priority: 14)
+[ 58% 18226/31086] //system/core/fastboot:fastbootd clang++ device/dual_client.cpp (priority: 14)
+[ 58% 18227/31086] //system/core/fastboot:fastbootd clang++ device/commands.cpp (priority: 14)
+[ 58% 18228/31086] //system/core/fastboot:fastbootd clang++ device/fastboot_device.cpp (priority: 14)
+[ 58% 18229/31086] //system/core/fastboot:fastbootd clang++ device/flashing.cpp (priority: 14)
+[ 58% 18230/31086] //system/core/fastboot:fastbootd clang++ device/usb.cpp (priority: 14)
+[ 58% 18231/31086] //system/core/fastboot:fastbootd clang++ device/usb_iouring.cpp (priority: 14)
+[ 58% 18232/31086] //system/core/fastboot:fastbootd clang++ device/main.cpp (priority: 14)
+[ 58% 18233/31086] //external/boringssl:bcm_object clang++ src/crypto/fipsmodule/bcm.cc [apex31] (priority: 14)
