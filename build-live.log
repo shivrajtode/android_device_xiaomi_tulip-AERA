@@ -1,31 +1,3 @@
-[ 52% 16197/31086] //external/avb:libavb_user clang libavb/avb_sysdeps_posix.c (priority: 15)
-[ 52% 16198/31086] //external/avb:libavb_user clang libavb_ab/avb_ab_flow.c (priority: 15)
-[ 52% 16199/31086] //external/avb:libavb_user clang libavb_user/avb_user_verity.c (priority: 15)
-[ 52% 16200/31086] //bootable/recovery:libaosprecovery clang++ install/set_metadata.cpp (priority: 15)
-bootable/recovery/install/set_metadata.cpp:40:8: warning: 'security_context_t' is deprecated [-Wdeprecated-declarations]
-   40 | static security_context_t selinux_context;
-      |        ^
-external/selinux/libselinux/include/selinux/selinux.h:19:17: note: 'security_context_t' has been explicitly marked deprecated here
-   19 | __attribute__ ((deprecated))
-      |                 ^
-1 warning generated.
-[ 52% 16201/31086] //external/avb:libavb_user clang libavb_user/avb_user_verification.c (priority: 15)
-[ 52% 16202/31086] //system/libbase:libbase strip libbase.so [arm] (priority: 15)
-[ 52% 16203/31086] //bootable/recovery:libaosprecovery clang++ install/ZipUtil.cpp (priority: 15)
-[ 52% 16204/31086] //frameworks/native/libs/binder:libbinder generate toc libbinder.so (priority: 15)
-[ 52% 16205/31086] //hardware/interfaces/boot/aidl/client:libboot_control_client generate toc libboot_control_client.so [arm] (priority: 15)
-[ 52% 16206/31086] //hardware/interfaces/boot/aidl/client:libboot_control_client strip libboot_control_client.so (priority: 15)
-[ 52% 16207/31086] //bootable/recovery/bootloader_message:libbootloader_message generate toc libbootloader_message.so [arm] (priority: 15)
-[ 52% 16208/31086] //bootable/recovery/bootloader_message:libbootloader_message strip libbootloader_message.so (priority: 15)
-[ 52% 16209/31086] //bootable/recovery/bootloader_message:libbootloader_message static link libbootloader_message.a (priority: 15)
-[ 52% 16210/31086] //external/avb:libavb_user clang++ libavb_user/avb_ops_user.cpp (priority: 15)
-[ 52% 16211/31086] //external/libbrillo:libbrillo clang++ brillo/backoff_entry.cc (priority: 15)
-[ 52% 16212/31086] //external/libbrillo:libbrillo clang++ brillo/data_encoding.cc (priority: 15)
-[ 52% 16213/31086] //system/core/healthd:libbatterymonitor clang++ BatteryMonitor.cpp (priority: 15)
-system/core/healthd/BatteryMonitor.cpp:132:30: warning: ISO C++ requires field designators to be specified in declaration order; field 'batteryChargeTimeToFullNowSeconds' will be initialized after field 'batteryStatus' [-Wreorder-init-list]
-  132 |             .batteryStatus = BatteryStatus::UNKNOWN,
-      |             ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
-system/core/healthd/BatteryMonitor.cpp:131:21: note: previous initialization for field 'batteryChargeTimeToFullNowSeconds' is here
   131 |                     (int64_t)HealthInfo::BATTERY_CHARGE_TIME_TO_FULL_NOW_SECONDS_UNSUPPORTED,
       |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 1 warning generated.
@@ -38,3 +10,31 @@ system/core/healthd/BatteryMonitor.cpp:131:21: note: previous initialization for
       |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 1 warning generated.
 [ 52% 16215/31086] //external/libbrillo:libbrillo clang++ brillo/errors/error.cc (priority: 15)
+[ 52% 16216/31086] //external/libbrillo:libbrillo clang++ brillo/errors/error_codes.cc (priority: 15)
+[ 52% 16217/31086] //external/libbrillo:libbrillo clang++ brillo/flag_helper.cc (priority: 15)
+[ 52% 16218/31086] //external/libbrillo:libbrillo clang++ brillo/key_value_store.cc (priority: 15)
+[ 52% 16219/31086] //external/libbrillo:libbrillo clang++ brillo/message_loops/base_message_loop.cc (priority: 15)
+[ 52% 16220/31086] //external/libbrillo:libbrillo clang++ brillo/message_loops/message_loop.cc (priority: 15)
+[ 52% 16221/31086] //external/libbrillo:libbrillo clang++ brillo/message_loops/message_loop_utils.cc (priority: 15)
+[ 52% 16222/31086] //external/libbrillo:libbrillo clang++ brillo/mime_utils.cc (priority: 15)
+[ 52% 16223/31086] //external/libbrillo:libbrillo clang++ brillo/osrelease_reader.cc (priority: 15)
+[ 52% 16224/31086] //external/libbrillo:libbrillo clang++ brillo/process_information.cc (priority: 15)
+[ 52% 16225/31086] //external/libbrillo:libbrillo clang++ brillo/process.cc (priority: 15)
+[ 52% 16226/31086] //external/libbrillo:libbrillo clang++ brillo/secure_blob.cc (priority: 15)
+[ 52% 16227/31086] //external/libbrillo:libbrillo clang++ brillo/strings/string_utils.cc (priority: 15)
+[ 52% 16228/31086] //external/libbrillo:libbrillo clang++ brillo/syslog_logging.cc (priority: 15)
+[ 52% 16229/31086] //external/libbrillo:libbrillo clang++ brillo/type_name_undecorate.cc (priority: 15)
+[ 52% 16230/31086] //external/libbrillo:libbrillo clang++ brillo/url_utils.cc (priority: 15)
+[ 52% 16231/31086] //external/libbrillo:libbrillo clang++ brillo/userdb_utils.cc (priority: 15)
+[ 52% 16232/31086] //external/libbrillo:libbrillo clang++ brillo/value_conversion.cc (priority: 15)
+[ 52% 16233/31086] //external/libbrillo:libbrillo clang++ brillo/asynchronous_signal_handler.cc (priority: 15)
+[ 52% 16234/31086] //external/libbrillo:libbrillo clang++ brillo/daemons/daemon.cc (priority: 15)
+[ 52% 16235/31086] //external/libbrillo:libbrillo clang++ brillo/file_utils.cc (priority: 15)
+[ 52% 16236/31086] //external/libbrillo:libbrillo clang++ brillo/process_reaper.cc (priority: 15)
+[ 52% 16237/31086] //external/libbrillo:libbrillo-stream clang++ brillo/streams/file_stream.cc (priority: 15)
+[ 52% 16238/31086] //external/libbrillo:libbrillo-stream clang++ brillo/streams/input_stream_set.cc (priority: 15)
+[ 52% 16239/31086] //external/libbrillo:libbrillo-stream clang++ brillo/streams/memory_containers.cc (priority: 15)
+[ 52% 16240/31086] //external/libbrillo:libbrillo-stream clang++ brillo/streams/stream_errors.cc (priority: 15)
+[ 52% 16241/31086] //external/libbrillo:libbrillo-stream clang++ brillo/streams/memory_stream.cc (priority: 15)
+[ 52% 16242/31086] //external/libbrillo:libbrillo-stream clang++ brillo/streams/openssl_stream_bio.cc (priority: 15)
+[ 52% 16243/31086] //external/libbrillo:libbrillo-stream clang++ brillo/streams/stream.cc (priority: 15)
