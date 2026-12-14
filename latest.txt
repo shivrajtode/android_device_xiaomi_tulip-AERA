@@ -1,26 +1,26 @@
-### 18:22:31 snap=96
- 18:22:31 up 37 min,  0 users,  load average: 2.84, 5.09, 5.07
-PSI memory: some avg10=0.01 avg60=11.59 avg300=30.85 total=385827893
-PSI io: some avg10=1.17 avg60=4.47 avg300=4.83 total=222487933
-PSI cpu: some avg10=0.00 avg60=5.44 avg300=15.77 total=358027968
+### 18:22:42 snap=97
+ 18:22:42 up 37 min,  0 users,  load average: 2.63, 4.97, 5.03
+PSI memory: some avg10=0.00 avg60=9.49 avg300=29.60 total=385827893
+PSI io: some avg10=2.42 avg60=4.45 avg300=4.82 total=222992949
+PSI cpu: some avg10=0.06 avg60=4.48 avg300=15.14 total=358072164
                total        used        free      shared  buff/cache   available
-Mem:           15988       10808        1561          13        3618        4817
-Swap:          50175         250       49925
+Mem:           15988       12077         181          13        3729        3548
+Swap:          50175         249       49926
 /dev/root                    146G  143G  2.7G  99% /
 /dev/mapper/buildvg-buildlv  100G   65G   35G  65% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
-procs=175
+procs=174
 NAME       TYPE       SIZE   USED PRIO
-/dev/dm-0  partition 1024M 108.9M   -2
-/dev/zram0 partition   48G 141.7M  100
+/dev/dm-0  partition 1024M 108.8M   -2
+/dev/zram0 partition   48G 140.8M  100
 NAME       ALGORITHM DISKSIZE   DATA COMPR  TOTAL STREAMS MOUNTPOINT
-/dev/zram0 zstd           48G 140.8M 32.2M 248.1M       4 [SWAP]
+/dev/zram0 zstd           48G 139.9M   32M 246.6M       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  31658 9991300 93.0 RNs      01:11 prebuilts/build-tools/linux-x86/bin/ckati --ninja --ninja_dir=/home/runner/work/android_device_xiaomi_tulip-AERA/a
-   1815 96940 16.4 Sl         37:30 /tmp/provjobd1159843081
-    201 44272  0.0 SLsl       37:40 /sbin/multipathd -d -s
-   1966 32444  0.2 Sl         35:23 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
-   1985 26324  0.6 Sl         35:21 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
-   1155 22096  0.1 Sl         37:32 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -run-exthandlers
+  31658 11294580 91.9 RNs     01:23 prebuilts/build-tools/linux-x86/bin/ckati --ninja --ninja_dir=/home/runner/work/android_device_xiaomi_tulip-AERA/a
+   1815 98820 16.4 Sl         37:42 /tmp/provjobd1159843081
+    201 44272  0.0 SLsl       37:52 /sbin/multipathd -d -s
+   1966 32444  0.2 Sl         35:35 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+   1985 29752  0.6 Sl         35:33 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+   1155 22096  0.1 Sl         37:44 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -run-exthandlers
 -- earlyoom --
 mem avail:   401 of 15988 MiB ( 2.51%), swap free: 31496 of 50175 MiB (62.77%)
 mem avail: 12725 of 15988 MiB (79.59%), swap free: 49915 of 50175 MiB (99.48%)
