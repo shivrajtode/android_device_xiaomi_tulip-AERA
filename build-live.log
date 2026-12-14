@@ -1,40 +1,40 @@
-[ 66% 20638/31086] //system/core/libprocessgroup/util:libprocessgroup_util static link libprocessgroup_util.a [arm] (priority: 14)
-[ 66% 20639/31086] //system/core/libprocessgroup:libprocessgroup clang++ task_profiles.cpp [arm] (priority: 14)
-[ 66% 20640/31086] //system/libprocinfo:libprocinfo clang++ process.cpp (priority: 14)
-[ 66% 20641/31086] //external/protobuf:libprotobuf-cpp-lite static link libprotobuf-cpp-lite.a [arm] (priority: 14)
-[ 66% 20642/31086] //system/core/libprocessgroup/setup:libprocessgroup_setup clang++ cgroup_map_write.cpp [arm] (priority: 14)
-[ 66% 20643/31086] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser clang++ property_info_parser.cpp (priority: 14)
-[ 66% 20644/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arena.cc (priority: 14)
-[ 66% 20645/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/any_lite.cc (priority: 14)
-[ 66% 20646/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arenastring.cc (priority: 14)
-[ 66% 20647/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arenaz_sampler.cc (priority: 14)
-[ 66% 20648/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_enum_util.cc (priority: 14)
-[ 66% 20649/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_message_tctable_lite.cc (priority: 14)
-[ 66% 20650/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/extension_set.cc (priority: 14)
-[ 66% 20651/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_message_util.cc (priority: 14)
-[ 66% 20652/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/implicit_weak_message.cc (priority: 14)
-[ 66% 20653/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/io_win32.cc (priority: 14)
-[ 66% 20654/31086] //external/perfetto:libperfetto_c clang++ src/tracing/service/tracing_service_impl.cc [arm] (priority: 14)
-[ 66% 20655/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/inlined_string_field.cc (priority: 14)
-[ 66% 20656/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/coded_stream.cc (priority: 14)
-[ 66% 20657/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/strtod.cc (priority: 14)
-[ 66% 20658/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream.cc (priority: 14)
-[ 66% 20659/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream_impl.cc (priority: 14)
-[ 66% 20660/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream_impl_lite.cc (priority: 14)
-[ 66% 20661/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/map.cc (priority: 14)
-[ 66% 20662/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/message_lite.cc (priority: 14)
-[ 66% 20663/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/parse_context.cc (priority: 14)
-[ 66% 20664/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/repeated_ptr_field.cc (priority: 14)
-[ 66% 20665/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/repeated_field.cc (priority: 14)
-[ 66% 20666/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/bytestream.cc (priority: 14)
-[ 66% 20667/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/common.cc (priority: 14)
-[ 66% 20668/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/int128.cc (priority: 14)
-[ 66% 20669/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/statusor.cc (priority: 14)
-[ 66% 20670/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/status.cc (priority: 14)
-[ 66% 20671/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/stringpiece.cc (priority: 14)
-[ 66% 20672/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/structurally_valid.cc (priority: 14)
-[ 66% 20673/31086] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/stringprintf.cc (priority: 14)
-[ 66% 20674/31086] //external/puffin:libpuffpatch static link libpuffpatch.a (priority: 14)
-[ 66% 20675/31086] //bootable/recovery:librecovery_fastboot static link librecovery_fastboot.a [arm] (priority: 14)
-[ 66% 20676/31086] //bootable/recovery/recovery_utils:librecovery_utils static link librecovery_utils.a [arm] (priority: 14)
-[ 66% 20677/31086] //bootable/recovery/recovery_utils:librecovery_utils static link librecovery_utils.a (priority: 14)
+[ 66% 20764/31086] //frameworks/base/libs/services:libservices clang++ android/os/logcat/ILogcatManagerService.cpp (priority: 14)
+[ 66% 20765/31086] //frameworks/base/libs/services:libservices clang++ src/os/DropBoxManager.cpp (priority: 14)
+frameworks/base/libs/services/src/os/DropBoxManager.cpp:191:34: warning: 'getService' is deprecated: this polls for 5s, prefer waitForService or checkService [-Wdeprecated-declarations]
+  191 |         defaultServiceManager()->getService(android::String16("dropbox")));
+      |                                  ^
+frameworks/native/libs/binder/include/binder/IServiceManager.h:73:7: note: 'getService' has been explicitly marked deprecated here
+   73 |     [[deprecated("this polls for 5s, prefer waitForService or checkService")]]
+      |       ^
+frameworks/base/libs/services/src/os/DropBoxManager.cpp:225:34: warning: 'getService' is deprecated: this polls for 5s, prefer waitForService or checkService [-Wdeprecated-declarations]
+  225 |         defaultServiceManager()->getService(android::String16("dropbox")));
+      |                                  ^
+frameworks/native/libs/binder/include/binder/IServiceManager.h:73:7: note: 'getService' has been explicitly marked deprecated here
+   73 |     [[deprecated("this polls for 5s, prefer waitForService or checkService")]]
+      |       ^
+2 warnings generated.
+[ 66% 20766/31086] //frameworks/base/libs/services:libservices clang++ src/content/ComponentName.cpp [arm] (priority: 14)
+[ 66% 20767/31086] //frameworks/base/libs/services:libservices clang++ src/os/DropBoxManager.cpp [arm] (priority: 14)
+frameworks/base/libs/services/src/os/DropBoxManager.cpp:191:34: warning: 'getService' is deprecated: this polls for 5s, prefer waitForService or checkService [-Wdeprecated-declarations]
+  191 |         defaultServiceManager()->getService(android::String16("dropbox")));
+      |                                  ^
+frameworks/native/libs/binder/include/binder/IServiceManager.h:73:7: note: 'getService' has been explicitly marked deprecated here
+   73 |     [[deprecated("this polls for 5s, prefer waitForService or checkService")]]
+      |       ^
+frameworks/base/libs/services/src/os/DropBoxManager.cpp:225:34: warning: 'getService' is deprecated: this polls for 5s, prefer waitForService or checkService [-Wdeprecated-declarations]
+  225 |         defaultServiceManager()->getService(android::String16("dropbox")));
+      |                                  ^
+frameworks/native/libs/binder/include/binder/IServiceManager.h:73:7: note: 'getService' has been explicitly marked deprecated here
+   73 |     [[deprecated("this polls for 5s, prefer waitForService or checkService")]]
+      |       ^
+2 warnings generated.
+[ 66% 20768/31086] //frameworks/base/libs/services:libservices clang++ android/os/logcat/ILogcatManagerService.cpp [arm] (priority: 14)
+[ 66% 20769/31086] //frameworks/base/libs/services:libservices clang++ com/android/internal/os/IDropBoxManagerService.cpp [arm] (priority: 14)
+[ 66% 20770/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_format.cpp (priority: 14)
+[ 66% 20771/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_decompress.cpp (priority: 14)
+[ 66% 20772/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_compress.cpp (priority: 14)
+[ 66% 20773/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_reader.cpp (priority: 14)
+[ 66% 20774/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/parser_v2.cpp (priority: 14)
+[ 66% 20775/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/snapshot_reader.cpp (priority: 14)
+[ 66% 20776/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/parser_v3.cpp (priority: 14)
+[ 66% 20777/31086] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_base.cpp (priority: 14)
