@@ -1,10 +1,10 @@
-### 19:21:08 snap=399
- 19:21:08 up  1:36,  0 users,  load average: 4.26, 4.33, 4.51
-PSI memory: some avg10=0.00 avg60=0.00 avg300=0.00 total=389287142
-PSI io: some avg10=0.00 avg60=0.00 avg300=0.00 total=240168144
-PSI cpu: some avg10=9.44 avg60=7.08 avg300=7.97 total=785448834
+### 19:21:20 snap=400
+ 19:21:20 up  1:36,  0 users,  load average: 4.49, 4.38, 4.52
+PSI memory: some avg10=0.00 avg60=0.00 avg300=0.00 total=389287319
+PSI io: some avg10=0.00 avg60=0.00 avg300=0.00 total=240187703
+PSI cpu: some avg10=10.00 avg60=7.62 avg300=8.05 total=786725232
                total        used        free      shared  buff/cache   available
-Mem:           15988        6947         526          36        8514        8655
+Mem:           15988        6847         542          36        8598        8755
 Swap:          50175         364       49811
 /dev/root                    146G  143G  2.7G  99% /
 /dev/mapper/buildvg-buildlv  100G   72G   28G  73% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
@@ -15,12 +15,12 @@ NAME       TYPE       SIZE   USED PRIO
 NAME       ALGORITHM DISKSIZE   DATA COMPR TOTAL STREAMS MOUNTPOINT
 /dev/zram0 zstd           48G 267.5M 43.3M 47.7M       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  32345 5899716 1.2 SNs       57:51 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
-  24848 141208 0.6 Sl      01:16:03 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong_ui --make-mode 
-   1985 110440 0.7 Sl      01:33:59 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
-   1815 93844 16.3 Sl      01:36:08 /tmp/provjobd1159843081
-   1966 79820  0.1 Sl      01:34:01 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
-    201 44272  0.0 SLsl    01:36:18 /sbin/multipathd -d -s
+  32345 5900332 1.2 SNs       58:03 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
+  24848 141728 0.6 Sl      01:16:15 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong_ui --make-mode 
+   1985 110512 0.7 Sl      01:34:11 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+   1815 94668 16.3 Sl      01:36:20 /tmp/provjobd1159843081
+   1966 79820  0.1 Sl      01:34:13 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+ 168722 54804 17.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang.real -I bootable/recovery/exfat/libexfat -I bootable/recove
 -- earlyoom --
 mem avail:  8392 of 15988 MiB (52.49%), swap free: 49811 of 50175 MiB (99.27%)
 mem avail:  8664 of 15988 MiB (54.19%), swap free: 49811 of 50175 MiB (99.27%)
