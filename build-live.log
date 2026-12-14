@@ -1,40 +1,40 @@
-[ 49% 15372/31086] //system/core/init:libinit clang++ epoll.cpp (priority: 16)
-[ 49% 15373/31086] //system/core/init:libinit clang++ import_parser.cpp (priority: 16)
-[ 49% 15374/31086] //system/core/init:libinit clang++ interprocess_fifo.cpp (priority: 16)
-[ 49% 15375/31086] //system/core/init:libinit clang++ property_type.cpp (priority: 16)
-[ 49% 15376/31086] //system/core/init:libinit clang++ keychords.cpp (priority: 16)
-[ 49% 15377/31086] //system/core/init:libinit clang++ parser.cpp (priority: 16)
-[ 49% 15378/31086] //system/core/init:libinit clang++ rlimit_parser.cpp (priority: 16)
-[ 49% 15379/31086] //system/core/init:libinit clang++ service_list.cpp (priority: 16)
-[ 49% 15380/31086] //system/core/init:libinit clang++ service.cpp (priority: 16)
-system/core/init/service.cpp:490:14: warning: 'setProcessGroupSwappiness' is deprecated: Unsupported in memcg v2 [-Wdeprecated-declarations]
-  490 |         if (!setProcessGroupSwappiness(uid(), pid_, swappiness_)) {
-      |              ^
-system/core/libprocessgroup/include/processgroup/processgroup.h:82:3: note: 'setProcessGroupSwappiness' has been explicitly marked deprecated here
-   82 | [[deprecated("Unsupported in memcg v2")]]
-      |   ^
-1 warning generated.
-[ 49% 15381/31086] //system/core/init:libinit clang++ service_utils.cpp (priority: 16)
-[ 49% 15382/31086] //system/core/init:libinit clang++ tokenizer.cpp (priority: 16)
-[ 49% 15383/31086] //system/core/init:libinit clang++ service_parser.cpp (priority: 16)
-[ 49% 15384/31086] //system/core/init:libinit clang++ proto/system/core/init/subcontext.pb.cc (priority: 16)
-[ 49% 15385/31086] //system/core/init:libinit clang++ subcontext.cpp (priority: 16)
-[ 49% 15386/31086] //system/core/init:libinit clang++ util.cpp (priority: 16)
-[ 49% 15387/31086] //system/core/init:libinit clang++ block_dev_initializer.cpp (priority: 16)
-[ 49% 15388/31086] //system/core/init:libinit clang++ apex_init_util.cpp (priority: 16)
-[ 49% 15389/31086] //system/core/init:libinit clang++ bootchart.cpp (priority: 16)
-[ 49% 15390/31086] //system/core/init:libinit clang++ first_stage_console.cpp (priority: 16)
-[ 49% 15391/31086] //system/core/init:libinit clang++ firmware_handler.cpp (priority: 16)
-[ 49% 15392/31086] //system/core/init:libinit clang++ devices.cpp (priority: 16)
-[ 49% 15393/31086] //system/core/init:libinit clang++ builtins.cpp (priority: 16)
-[ 49% 15394/31086] //system/core/init:libinit clang++ fscrypt_init_extensions.cpp (priority: 16)
-[ 49% 15395/31086] //system/core/init:libinit clang++ first_stage_init.cpp (priority: 16)
-[ 49% 15396/31086] //system/core/init:libinit clang++ modalias_handler.cpp (priority: 16)
-[ 49% 15397/31086] //system/core/init:libinit clang++ first_stage_mount.cpp (priority: 16)
-[ 49% 15398/31086] //system/core/init:libinit clang++ lmkd_service.cpp (priority: 16)
-[ 49% 15399/31086] //system/core/init:libinit clang++ mount_namespace.cpp (priority: 16)
-[ 49% 15400/31086] //system/core/init:libinit clang++ mount_handler.cpp (priority: 16)
-[ 49% 15401/31086] //system/core/init:libinit clang++ persistent_properties.cpp (priority: 16)
 [ 49% 15402/31086] //system/core/init:libinit clang++ init.cpp (priority: 16)
 [ 49% 15403/31086] //system/core/init:libinit clang++ proto/system/core/init/persistent_properties.pb.cc (priority: 16)
 [ 49% 15404/31086] //system/core/init:libinit clang++ proto/system/core/init/property_service.pb.cc (priority: 16)
+[ 49% 15405/31086] //system/core/init:libinit clang++ reboot_utils.cpp (priority: 16)
+[ 49% 15406/31086] //system/core/init:libinit clang++ property_service.cpp (priority: 16)
+[ 49% 15407/31086] //system/core/init:libinit clang++ reboot.cpp (priority: 16)
+[ 49% 15408/31086] //system/core/init:libinit clang++ security.cpp (priority: 16)
+[ 49% 15409/31086] //system/core/init:libinit clang++ selabel.cpp (priority: 16)
+[ 49% 15410/31086] //system/core/init:libinit clang++ switch_root.cpp (priority: 16)
+[ 49% 15411/31086] //system/core/init:libinit clang++ sigchld_handler.cpp (priority: 16)
+[ 49% 15412/31086] //system/core/init:libinit clang++ tradeinmode.cpp (priority: 16)
+[ 49% 15413/31086] //system/core/init:libinit clang++ snapuserd_transition.cpp (priority: 16)
+[ 49% 15414/31086] //system/core/init:libinit clang++ selinux.cpp (priority: 16)
+[ 49% 15415/31086] //system/core/init:libinit clang++ uevent_listener.cpp (priority: 16)
+system/core/init/uevent_listener.cpp:196:19: warning: ISO C++ requires field designators to be specified in declaration order; field 'events' will be initialized after field 'fd' [-Wreorder-init-list]
+  196 |             .fd = device_fd_.get(),
+      |             ~~~~~~^~~~~~~~~~~~~~~~
+system/core/init/uevent_listener.cpp:195:23: note: previous initialization for field 'events' is here
+  195 |             .events = POLLIN,
+      |                       ^~~~~~
+bionic/libc/kernel/uapi/asm-generic/poll.h:9:16: note: expanded from macro 'POLLIN'
+    9 | #define POLLIN 0x0001
+      |                ^~~~~~
+1 warning generated.
+[ 49% 15416/31086] //bootable/recovery/install:libinstall clang++ fuse_install.cpp (priority: 16)
+[ 49% 15417/31086] //bootable/recovery/install:libinstall clang++ adb_install.cpp (priority: 16)
+[ 49% 15418/31086] //system/core/init:libinit clang++ ueventd.cpp (priority: 16)
+[ 49% 15419/31086] //system/core/init:libinit clang++ ueventd_parser.cpp (priority: 16)
+[ 49% 15420/31086] //bootable/recovery/install:libinstall clang++ wipe_data.cpp (priority: 16)
+[ 49% 15421/31086] //bootable/recovery/install:libinstall clang++ snapshot_utils.cpp (priority: 16)
+[ 49% 15422/31086] //external/libjpeg-turbo:libjpeg strip libjpeg.so (priority: 16)
+[ 49% 15423/31086] //external/libjpeg-turbo:libjpeg link libjpeg.so [arm] (priority: 16)
+[ 49% 15424/31086] //bootable/recovery/install:libinstall clang++ wipe_device.cpp (priority: 16)
+[ 49% 15425/31086] //external/jsoncpp:libjsoncpp link libjsoncpp.so [arm] (priority: 16)
+[ 49% 15426/31086] //system/extras/libjsonpb/parse:libjsonpbparse static link libjsonpbparse.a (priority: 16)
+[ 49% 15427/31086] //system/security/keystore:libkeystore-attestation-application-id strip libkeystore-attestation-application-id.so [arm] (priority: 16)
+[ 49% 15428/31086] //system/vold:libkeystoreinfo generate toc libkeystoreinfo.so (priority: 16)
+[ 49% 15429/31086] //system/vold:libkeystoreinfo strip libkeystoreinfo.so [arm] (priority: 16)
+[ 49% 15430/31086] //system/core/libkeyutils:libkeyutils generate toc libkeyutils.so (priority: 16)
+[ 49% 15431/31086] //system/core/libkeyutils:libkeyutils strip libkeyutils.so [arm] (priority: 16)
