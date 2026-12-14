@@ -1,40 +1,40 @@
-[ 57% 17901/31086] //system/security/keystore2/aidl:android.security.maintenance-ndk static link android.security.maintenance-ndk.a (priority: 14)
-[ 57% 17902/31086] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp (priority: 14)
-[ 57% 17903/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp (priority: 14)
-[ 57% 17904/31086] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp [arm] (priority: 14)
-[ 57% 17905/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/Domain.cpp (priority: 14)
-[ 57% 17906/31086] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp [arm] (priority: 14)
-[ 57% 17907/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/Authorization.cpp (priority: 14)
-[ 57% 17908/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp (priority: 14)
-[ 57% 17909/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp (priority: 14)
-[ 57% 17910/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp (priority: 14)
-[ 57% 17911/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp (priority: 14)
-[ 57% 17912/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyDescriptor.cpp (priority: 14)
-[ 57% 17913/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreService.cpp (priority: 14)
-[ 57% 17914/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyPermission.cpp (priority: 14)
-[ 57% 17915/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp (priority: 14)
-[ 57% 17916/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/ResponseCode.cpp (priority: 14)
-[ 57% 17917/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyMetadata.cpp (priority: 14)
-[ 57% 17918/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyParameters.cpp (priority: 14)
-[ 57% 17919/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/OperationChallenge.cpp (priority: 14)
-[ 57% 17920/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/Domain.cpp [arm] (priority: 14)
-[ 57% 17921/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp [arm] (priority: 14)
-[ 57% 17922/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/Authorization.cpp [arm] (priority: 14)
-[ 57% 17923/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp [arm] (priority: 14)
-[ 57% 17924/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp [arm] (priority: 14)
-[ 57% 17925/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp [arm] (priority: 14)
-[ 57% 17926/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyDescriptor.cpp [arm] (priority: 14)
-[ 57% 17927/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp [arm] (priority: 14)
-[ 57% 17928/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreService.cpp [arm] (priority: 14)
-[ 57% 17929/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyPermission.cpp [arm] (priority: 14)
-[ 57% 17930/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp [arm] (priority: 14)
-[ 57% 17931/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/ResponseCode.cpp [arm] (priority: 14)
-[ 57% 17932/31086] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk generate toc android.system.suspend-V1-ndk.so [arm] (priority: 14)
-[ 57% 17933/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/OperationChallenge.cpp [arm] (priority: 14)
-[ 57% 17934/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyMetadata.cpp [arm] (priority: 14)
-[ 57% 17935/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyParameters.cpp [arm] (priority: 14)
-[ 57% 17936/31086] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/types.cpp (priority: 14)
-[ 57% 17937/31086] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/SystemSuspendAll.cpp (priority: 14)
-[ 57% 17938/31086] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/WakeLockAll.cpp (priority: 14)
-[ 57% 17939/31086] //system/hardware/interfaces/vold:android.system.vold-V1-cpp static link android.system.vold-V1-cpp.a (priority: 14)
-[ 57% 17940/31086] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 clang++ android/system/suspend/1.0/types.cpp [arm] (priority: 14)
+      |         ==
+external/bash/subst.c:9621:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 9621 |       if (c = string[sindex])
+      |           ~~^~~~~~~~~~~~~~~~
+external/bash/subst.c:9621:13: note: place parentheses around the assignment to silence this warning
+ 9621 |       if (c = string[sindex])
+      |             ^               
+      |           (                 )
+external/bash/subst.c:9621:13: note: use '==' to turn this assignment into an equality comparison
+ 9621 |       if (c = string[sindex])
+      |             ^
+      |             ==
+external/bash/subst.c:11887:31: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 11887 |   for (dquote = sindex = 0; c = string[sindex];)
+       |                             ~~^~~~~~~~~~~~~~~~
+external/bash/subst.c:11887:31: note: place parentheses around the assignment to silence this warning
+ 11887 |   for (dquote = sindex = 0; c = string[sindex];)
+       |                               ^               
+       |                             (                 )
+external/bash/subst.c:11887:31: note: use '==' to turn this assignment into an equality comparison
+ 11887 |   for (dquote = sindex = 0; c = string[sindex];)
+       |                               ^
+       |                               ==
+external/bash/subst.c:12431:33: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 12431 |           for (eindex = 0; temp_string = expansions[eindex]; eindex++)
+       |                            ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~
+external/bash/subst.c:12431:33: note: place parentheses around the assignment to silence this warning
+ 12431 |           for (eindex = 0; temp_string = expansions[eindex]; eindex++)
+       |                                        ^                   
+       |                            (                               )
+external/bash/subst.c:12431:33: note: use '==' to turn this assignment into an equality comparison
+ 12431 |           for (eindex = 0; temp_string = expansions[eindex]; eindex++)
+       |                                        ^
+       |                                        ==
+external/bash/subst.c:12692:12: warning: array subscript is of type 'char' [-Wchar-subscripts]
+ 12692 |               omap[l->word->word[oind]] = 1;
+       |                   ^~~~~~~~~~~~~~~~~~~~
+19 warnings generated.
+[ 58% 18184/31086] //external/bc:bc clang gen/lib.c (priority: 14)
+[ 58% 18185/31086] //external/bc:bc clang src/vm.c (priority: 14)
