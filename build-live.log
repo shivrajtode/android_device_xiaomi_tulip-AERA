@@ -1,10 +1,12 @@
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
   727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
       |                                         ^
 prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
   688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
       |                                                 ^
-In file included from frameworks/base/libs/androidfw/AttributeResolution.cpp:17:
-In file included from frameworks/base/libs/androidfw/include/androidfw/AttributeResolution.h:20:
+In file included from frameworks/base/libs/androidfw/ResourceUtils.cpp:17:
+In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
 In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
 In file included from frameworks/native/include/ftl/small_vector.h:20:
 frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
@@ -36,5 +38,3 @@ prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: not
   688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
       |                                                 ^
 2 warnings generated.
-[ 51% 16139/31086] //frameworks/base/libs/androidfw:libandroidfw clang++ BigBufferStream.cpp (priority: 15)
-[ 51% 16140/31086] //frameworks/base/libs/androidfw:libandroidfw clang++ ChunkIterator.cpp (priority: 15)
