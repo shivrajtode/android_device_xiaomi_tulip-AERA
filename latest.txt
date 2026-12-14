@@ -1,33 +1,33 @@
-### 18:08:25 snap=24
- 18:08:25 up 23 min,  0 users,  load average: 37.02, 11.28, 5.28
-PSI memory: some avg10=35.68 avg60=14.94 avg300=5.49 total=59004006
-PSI io: some avg10=19.30 avg60=5.52 avg300=11.50 total=189535695
-PSI cpu: some avg10=25.97 avg60=15.60 avg300=12.74 total=185912655
+### 18:08:36 snap=25
+ 18:08:36 up 23 min,  0 users,  load average: 32.33, 11.12, 5.29
+PSI memory: some avg10=25.53 avg60=15.99 avg300=6.11 total=61387918
+PSI io: some avg10=19.67 avg60=8.29 avg300=11.88 total=191742304
+PSI cpu: some avg10=25.65 avg60=17.47 avg300=13.27 total=188852296
                total        used        free      shared  buff/cache   available
-Mem:           15988       14406         204          11        1377        1126
-Swap:          50175        3294       46881
+Mem:           15988       14579         241          11        1167        1048
+Swap:          50175        3185       46990
 /dev/root                    146G  143G  2.7G  99% /
 /dev/mapper/buildvg-buildlv  100G   60G   41G  60% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
 procs=177
 NAME       TYPE       SIZE   USED PRIO
-/dev/dm-0  partition 1024M 116.8M   -2
-/dev/zram0 partition   48G   3.1G  100
-NAME       ALGORITHM DISKSIZE DATA  COMPR  TOTAL STREAMS MOUNTPOINT
-/dev/zram0 zstd           48G   3G 205.4M 247.5M       4 [SWAP]
+/dev/dm-0  partition 1024M 116.7M   -2
+/dev/zram0 partition   48G     3G  100
+NAME       ALGORITHM DISKSIZE  DATA  COMPR  TOTAL STREAMS MOUNTPOINT
+/dev/zram0 zstd           48G  2.9G 177.3M 239.1M       4 [SWAP]
 soong_build[26789]: VmHWM: 1664 kB VmRSS: 1588 kB VmSwap: 104 kB 
-soong_build[26792]: VmHWM: 14294152 kB VmRSS: 13602692 kB VmSwap: 3082020 kB 
+soong_build[26792]: VmHWM: 14294152 kB VmRSS: 13820432 kB VmSwap: 2958764 kB 
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  26792 13603124 305 SNl      02:07 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/so
-   1815 87636  3.6 Sl         23:24 /tmp/provjobd1159843081
-    201 44272  0.0 SLsl       23:34 /sbin/multipathd -d -s
-   1966 31580  0.2 Sl         21:17 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
-    943 17380  0.0 Sl         23:27 /usr/bin/mono /usr/lib/mono/4.5/xsp4.exe --port 8084 --address 0.0.0.0 --appconfigdir /etc/xsp4 --nonstop
-    760 17024  0.0 Ss         23:27 php-fpm: master process (/etc/php/8.1/fpm/php-fpm.conf)
+  26792 13824184 298 SNl      02:19 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/host/linux-x86/bin/so
+   1815 85412  3.8 Sl         23:36 /tmp/provjobd1159843081
+    201 44272  0.0 SLsl       23:46 /sbin/multipathd -d -s
+   1966 33180  0.2 Sl         21:29 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+    943 17380  0.0 Sl         23:39 /usr/bin/mono /usr/lib/mono/4.5/xsp4.exe --port 8084 --address 0.0.0.0 --appconfigdir /etc/xsp4 --nonstop
+    760 17024  0.0 Ss         23:39 php-fpm: master process (/etc/php/8.1/fpm/php-fpm.conf)
 -- earlyoom --
-mem avail: 12841 of 15988 MiB (80.31%), swap free: 50056 of 50175 MiB (99.76%)
 mem avail:  5367 of 15988 MiB (33.57%), swap free: 50051 of 50175 MiB (99.75%)
 mem avail:  2279 of 15988 MiB (14.26%), swap free: 50049 of 50175 MiB (99.75%)
 mem avail:   702 of 15988 MiB ( 4.39%), swap free: 49714 of 50175 MiB (99.08%)
+mem avail:  1111 of 15988 MiB ( 6.95%), swap free: 46967 of 50175 MiB (93.61%)
 -- dmesg --
 [  253.787596] systemd-fstab-generator[4182]: x-systemd.device-timeout ignored for ephemeral0
 [  254.028359] systemd-fstab-generator[4221]: Checking was requested for "ephemeral0", but it is not a device.
