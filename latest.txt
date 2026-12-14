@@ -1,10 +1,10 @@
-### 18:38:20 snap=178
- 18:38:20 up 53 min,  0 users,  load average: 4.64, 4.62, 4.73
-PSI memory: some avg10=0.00 avg60=0.00 avg300=1.18 total=387623820
-PSI io: some avg10=0.00 avg60=0.02 avg300=0.35 total=235035048
-PSI cpu: some avg10=7.14 avg60=9.09 avg300=9.86 total=448481112
+### 18:38:32 snap=179
+ 18:38:32 up 53 min,  0 users,  load average: 4.54, 4.60, 4.72
+PSI memory: some avg10=0.00 avg60=0.00 avg300=1.13 total=387623837
+PSI io: some avg10=0.00 avg60=0.02 avg300=0.33 total=235047471
+PSI cpu: some avg10=6.16 avg60=8.49 avg300=9.70 total=449181064
                total        used        free      shared  buff/cache   available
-Mem:           15988        7049         579          21        8360        8569
+Mem:           15988        7243         351          21        8393        8375
 Swap:          50175         298       49877
 /dev/root                    146G  143G  2.7G  99% /
 /dev/mapper/buildvg-buildlv  100G   69G   32G  69% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
@@ -15,17 +15,17 @@ NAME       TYPE       SIZE   USED PRIO
 NAME       ALGORITHM DISKSIZE   DATA COMPR TOTAL STREAMS MOUNTPOINT
 /dev/zram0 zstd           48G 195.9M 37.2M 42.4M       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  32345 5953984 3.6 SNs       15:03 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
-  57098 274260 87.0 SNl       00:05 prebuilts/rust/linux-x86/1.83.0/bin/rustc -C linker=/home/runner/work/android_device_xiaomi_tulip-AERA/android_dev
-   1815 93576 16.4 Sl         53:20 /tmp/provjobd1159843081
-   1985 74392  0.6 Sl         51:11 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
-  57215 70824  0.0 RN         00:00 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -mthumb -Os -fomit-frame-pointer -ml
-  57220 65260  0.0 RN         00:00 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -mthumb -Os -fomit-frame-pointer -ml
+  32345 5954072 3.5 SNs       15:14 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
+  57098 480476 95.5 SNl       00:16 prebuilts/rust/linux-x86/1.83.0/bin/rustc -C linker=/home/runner/work/android_device_xiaomi_tulip-AERA/android_dev
+  57405 109768 113 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
+   1815 93612 16.4 Sl         53:31 /tmp/provjobd1159843081
+  57410 77728  0.0 RN         00:00 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
+   1985 74392  0.6 Sl         51:22 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
 -- earlyoom --
-mem avail:  8704 of 15988 MiB (54.44%), swap free: 49866 of 50175 MiB (99.38%)
 mem avail:  8605 of 15988 MiB (53.82%), swap free: 49866 of 50175 MiB (99.38%)
 mem avail:  8659 of 15988 MiB (54.16%), swap free: 49877 of 50175 MiB (99.40%)
 mem avail:  8164 of 15988 MiB (51.07%), swap free: 49877 of 50175 MiB (99.41%)
+mem avail:  8376 of 15988 MiB (52.39%), swap free: 49877 of 50175 MiB (99.41%)
 -- dmesg --
 [  253.787596] systemd-fstab-generator[4182]: x-systemd.device-timeout ignored for ephemeral0
 [  254.028359] systemd-fstab-generator[4221]: Checking was requested for "ephemeral0", but it is not a device.
