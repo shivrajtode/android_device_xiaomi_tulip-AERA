@@ -1,40 +1,40 @@
-WARNING: system/security/keystore2/aidl/android/security/metrics/RkpError.aidl:24.5-14: The enumerator 'RKP_ERROR_UNSPECIFIED' has a redundant substring 'ERROR' being defined in 'RkpError' [-Wredundant-name]
-[ 32% 10062/31086] AIDL Rust system/security/keystore2/aidl/android/security/metrics/RkpErrorStats.aidl (priority: 21)
-WARNING: system/security/keystore2/aidl/android/security/metrics/RkpErrorStats.aidl:27.13-22: The enum field 'rkpError' has no explicit value. [-Wenum-explicit-default]
-WARNING: system/security/keystore2/aidl/android/security/metrics/RkpErrorStats.aidl:28.18-33: The enum field 'security_level' has no explicit value. [-Wenum-explicit-default]
-[ 32% 10063/31086] AIDL Rust system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl (priority: 21)
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_UNSPECIFIED' has a redundant substring 'SECURITY' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_UNSPECIFIED' has a redundant substring 'LEVEL' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_SOFTWARE' has a redundant substring 'SECURITY' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_SOFTWARE' has a redundant substring 'LEVEL' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_TRUSTED_ENVIRONMENT' has a redundant substring 'SECURITY' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_TRUSTED_ENVIRONMENT' has a redundant substring 'LEVEL' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_STRONGBOX' has a redundant substring 'SECURITY' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_STRONGBOX' has a redundant substring 'LEVEL' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_KEYSTORE' has a redundant substring 'SECURITY' being defined in 'SecurityLevel' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/SecurityLevel.aidl:24.5-19: The enumerator 'SECURITY_LEVEL_KEYSTORE' has a redundant substring 'LEVEL' being defined in 'SecurityLevel' [-Wredundant-name]
-[ 32% 10064/31086] AIDL Rust system/security/keystore2/aidl/android/security/metrics/Storage.aidl (priority: 21)
-WARNING: system/security/keystore2/aidl/android/security/metrics/Storage.aidl:24.5-13: The enumerator 'STORAGE_UNSPECIFIED' has a redundant substring 'STORAGE' being defined in 'Storage' [-Wredundant-name]
-WARNING: system/security/keystore2/aidl/android/security/metrics/Storage.aidl:24.5-13: The enumerator 'LEGACY_STORAGE' has a redundant substring 'STORAGE' being defined in 'Storage' [-Wredundant-name]
-[ 32% 10065/31086] AIDL Rust system/security/keystore2/aidl/android/security/metrics/StorageStats.aidl (priority: 21)
-WARNING: system/security/keystore2/aidl/android/security/metrics/StorageStats.aidl:27.12-25: The enum field 'storage_type' has no explicit value. [-Wenum-explicit-default]
-[ 32% 10066/31086] AIDL ndk system/security/keystore2/aidl/android/security/maintenance/IKeystoreMaintenance.aidl (priority: 21)
-[ 32% 10067/31086] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/4/android/system/keystore2/AuthenticatorSpec.aidl (priority: 21)
-[ 32% 10068/31086] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/4/android/system/keystore2/Authorization.aidl (priority: 21)
-[ 32% 10069/31086] //system/security/keystore2/aidl:android.security.compat-rust rustc android_security_compat.rs (priority: 21)
-[ 32% 10070/31086] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/4/android/system/keystore2/CreateOperationResponse.aidl (priority: 21)
-[ 32% 10071/31086] //system/security/keystore2/aidl:android.security.postprocessor-rust rustc android_security_postprocessor.rs (priority: 21)
-[ 32% 10072/31086] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/4/android/system/keystore2/Domain.aidl (priority: 21)
-[ 32% 10073/31086] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/4/android/system/keystore2/EphemeralStorageKeyResponse.aidl (priority: 21)
-[ 32% 10074/31086] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/4/android/system/keystore2/IKeystoreOperation.aidl (priority: 21)
-[ 32% 10075/31086] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/4/android/system/keystore2/IKeystoreSecurityLevel.aidl (priority: 21)
-[ 32% 10076/31086] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/4/android/system/keystore2/IKeystoreService.aidl (priority: 21)
-[ 32% 10077/31086] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/4/android/system/keystore2/KeyDescriptor.aidl (priority: 21)
-[ 32% 10078/31086] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/4/android/system/keystore2/KeyEntryResponse.aidl (priority: 21)
-[ 32% 10079/31086] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/4/android/system/keystore2/KeyMetadata.aidl (priority: 21)
-[ 32% 10080/31086] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/4/android/system/keystore2/KeyParameters.aidl (priority: 21)
-[ 32% 10081/31086] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/4/android/system/keystore2/KeyPermission.aidl (priority: 21)
-[ 32% 10082/31086] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/4/android/system/keystore2/OperationChallenge.aidl (priority: 21)
-[ 32% 10083/31086] AIDL ndk system/hardware/interfaces/keystore2/aidl/aidl_api/android.system.keystore2/4/android/system/keystore2/ResponseCode.aidl (priority: 21)
-[ 32% 10084/31086] //frameworks/base/core/java:android.security.rkp_aidl-rust rustc android_security_rkp_aidl.rs (priority: 21)
-[ 32% 10085/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/Domain.cpp [arm] (priority: 21)
+[ 32% 10090/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp [arm] (priority: 21)
+[ 32% 10091/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyDescriptor.cpp [arm] (priority: 21)
+[ 32% 10092/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp [arm] (priority: 21)
+[ 32% 10093/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/IKeystoreService.cpp [arm] (priority: 21)
+[ 32% 10094/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyPermission.cpp [arm] (priority: 21)
+[ 32% 10095/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp [arm] (priority: 21)
+[ 32% 10096/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/ResponseCode.cpp [arm] (priority: 21)
+[ 32% 10097/31086]  (priority: 21)
+[ 32% 10098/31086]  (priority: 21)
+[ 32% 10099/31086] //system/apex/apexd:apex-info-list-tinyxml xsdc cpp (priority: 21)
+[ 32% 10100/31086] AIDL Rust system/apex/apexd/aidl/android/apex/ApexInfo.aidl (priority: 21)
+WARNING: system/apex/apexd/aidl/android/apex/ApexInfo.aidl:54.14-24: The enum field 'partition' has no explicit value. [-Wenum-explicit-default]
+[ 32% 10101/31086] AIDL Rust system/apex/apexd/aidl/android/apex/ApexInfoList.aidl (priority: 21)
+[ 32% 10102/31086] AIDL Rust system/apex/apexd/aidl/android/apex/ApexSessionInfo.aidl (priority: 21)
+[ 32% 10103/31086] AIDL Rust system/apex/apexd/aidl/android/apex/ApexSessionParams.aidl (priority: 21)
+[ 32% 10104/31086] AIDL Rust system/apex/apexd/aidl/android/apex/CompressedApexInfo.aidl (priority: 21)
+[ 32% 10105/31086] AIDL Rust system/apex/apexd/aidl/android/apex/CompressedApexInfoList.aidl (priority: 21)
+[ 32% 10106/31086] AIDL Rust system/apex/apexd/aidl/android/apex/IApexService.aidl (priority: 21)
+[ 32% 10107/31086] //external/libcap:cap_names.h raw genrule.sbox.textproto (priority: 21)
+[ 32% 10108/31086] //external/error_prone:error_prone_annotations combine local prebuilt implementation jars [linux_glibc common] (priority: 21)
+[ 32% 10109/31086] //system/sepolicy/tests:fc_sort python library archive [linux_glibc] (priority: 21)
+[ 32% 10110/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyMetadata.cpp [arm] (priority: 21)
+[ 32% 10111/31086]  (priority: 21)
+[ 32% 10112/31086] //system/tools/hidl/metadata:hidl_metadata_in_cpp raw genrule.sbox.textproto [linux_glibc] (priority: 21)
+[ 32% 10113/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/OperationChallenge.cpp [arm] (priority: 21)
+[ 32% 10114/31086] //system/tools/hidl/metadata:hidl_metadata_parser link hidl_metadata_parser [linux_glibc] (priority: 21)
+[ 32% 10115/31086] //external/perfetto:ipc_plugin clang++ src/base/default_platform.cc [linux_glibc] (priority: 21)
+[ 32% 10116/31086] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyParameters.cpp [arm] (priority: 21)
+[ 32% 10117/31086] //external/perfetto:ipc_plugin clang++ src/base/android_utils.cc [linux_glibc] (priority: 21)
+[ 32% 10118/31086] //external/fmtlib:fmtlib header-abi-dumper src/format.cc (priority: 21)
+[ 32% 10119/31086] Joining JSON objects into array /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong/.intermediates/hidl_inheritance_hierarchy.json (priority: 21)
+[ 32% 10120/31086] //external/perfetto:ipc_plugin clang++ src/base/ctrl_c_handler.cc [linux_glibc] (priority: 21)
+[ 32% 10121/31086] //external/perfetto:ipc_plugin clang++ src/base/base64.cc [linux_glibc] (priority: 21)
+[ 32% 10122/31086] //external/perfetto:ipc_plugin clang++ src/base/crash_keys.cc [linux_glibc] (priority: 21)
+[ 32% 10123/31086] //external/perfetto:ipc_plugin clang++ src/base/event_fd.cc [linux_glibc] (priority: 21)
+[ 32% 10124/31086] //external/perfetto:ipc_plugin clang++ src/base/getopt_compat.cc [linux_glibc] (priority: 21)
+[ 32% 10125/31086] //external/perfetto:ipc_plugin clang++ src/base/file_utils.cc [linux_glibc] (priority: 21)
+[ 32% 10126/31086] //external/perfetto:ipc_plugin clang++ src/base/logging.cc [linux_glibc] (priority: 21)
+[ 32% 10127/31086] //external/perfetto:ipc_plugin clang++ src/base/paged_memory.cc [linux_glibc] (priority: 21)
+[ 32% 10128/31086] //external/perfetto:ipc_plugin clang++ src/base/metatrace.cc [linux_glibc] (priority: 21)
