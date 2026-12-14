@@ -1,0 +1,35 @@
+### 18:05:19 snap=8
+ 18:05:19 up 20 min,  0 users,  load average: 4.96, 3.25, 2.40
+PSI memory: some avg10=0.00 avg60=1.09 avg300=3.16 total=46009393
+PSI io: some avg10=22.66 avg60=28.40 avg300=19.82 total=185373580
+PSI cpu: some avg10=17.04 avg60=11.22 avg300=6.54 total=143901969
+               total        used        free      shared  buff/cache   available
+Mem:           15988        1542         994          34       13451       14062
+Swap:          50175         120       50055
+/dev/root                    146G  143G  2.7G  99% /
+/dev/mapper/buildvg-buildlv  100G   59G   42G  59% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
+procs=180
+NAME       TYPE       SIZE   USED PRIO
+/dev/dm-0  partition 1024M 120.2M   -2
+/dev/zram0 partition   48G     0B  100
+NAME       ALGORITHM DISKSIZE DATA COMPR TOTAL STREAMS MOUNTPOINT
+/dev/zram0 zstd           48G   4K   59B   20K       4 [SWAP]
+    PID   RSS %CPU STAT     ELAPSED COMMAND
+  25880 655800 294 SNl        00:04 prebuilts/go/linux-x86/pkg/tool/linux_amd64/compile -c 4 -o /home/runner/work/android_device_xiaomi_tulip-AERA/and
+   1815 89084  1.9 Sl         20:18 /tmp/provjobd1159843081
+   1985 78188  0.7 Sl         18:09 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+   1966 58416  0.2 Sl         18:11 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+    201 44272  0.0 SLsl       20:28 /sbin/multipathd -d -s
+  24848 37536 53.8 Sl         00:13 /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA/aera/out/soong_ui --make-mode 
+-- earlyoom --
+sending SIGTERM when mem <=  1.00% and swap <= 100.00%,
+        SIGKILL when mem <=  0.50% and swap <= 50.00%
+mem avail: 14538 of 15988 MiB (90.93%), swap free: 50050 of 50175 MiB (99.75%)
+mem avail: 14566 of 15988 MiB (91.11%), swap free: 50051 of 50175 MiB (99.75%)
+-- dmesg --
+[  253.787596] systemd-fstab-generator[4182]: x-systemd.device-timeout ignored for ephemeral0
+[  254.028359] systemd-fstab-generator[4221]: Checking was requested for "ephemeral0", but it is not a device.
+[  254.028372] systemd-fstab-generator[4221]: x-systemd.device-timeout ignored for ephemeral0
+[ 1178.565529] zram: Added device: zram0
+[ 1178.601633] zram0: detected capacity change from 0 to 100663296
+[ 1178.638818] Adding 50331644k swap on /dev/zram0.  Priority:100 extents:1 across:50331644k SS
