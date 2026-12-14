@@ -1,31 +1,31 @@
-### 18:42:13 snap=198
- 18:42:13 up 57 min,  0 users,  load average: 5.50, 5.53, 5.09
-PSI memory: some avg10=0.00 avg60=0.00 avg300=0.52 total=387834005
-PSI io: some avg10=0.00 avg60=0.02 avg300=0.17 total=235595058
-PSI cpu: some avg10=8.83 avg60=15.98 avg300=15.11 total=494613457
+### 18:44:32 snap=210
+ 18:44:32 up 59 min,  0 users,  load average: 4.42, 5.09, 4.98
+PSI memory: some avg10=0.00 avg60=0.00 avg300=0.31 total=387844386
+PSI io: some avg10=0.00 avg60=0.02 avg300=0.12 total=235938678
+PSI cpu: some avg10=5.63 avg60=11.18 avg300=14.09 total=513150003
                total        used        free      shared  buff/cache   available
-Mem:           15988        6978        1843          22        7165        8638
-Swap:          50175         295       49880
+Mem:           15988        7159         996          23        7833        8457
+Swap:          50175         294       49881
 /dev/root                    146G  143G  2.7G  99% /
-/dev/mapper/buildvg-buildlv  100G   69G   31G  70% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
-procs=183
+/dev/mapper/buildvg-buildlv  100G   70G   31G  70% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
+procs=181
 NAME       TYPE       SIZE   USED PRIO
 /dev/dm-0  partition 1024M   101M   -2
-/dev/zram0 partition   48G 194.6M  100
+/dev/zram0 partition   48G 193.1M  100
 NAME       ALGORITHM DISKSIZE   DATA COMPR TOTAL STREAMS MOUNTPOINT
-/dev/zram0 zstd           48G 194.1M 36.7M 42.4M       4 [SWAP]
+/dev/zram0 zstd           48G 192.7M 36.3M 42.3M       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  32345 5957024 2.9 SNs       18:56 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
-  69142 126616 66.0 RN        00:02 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -D__ANDROID_VNDK__ -D__ANDROID_VENDO
-   1815 94432 16.5 Sl         57:13 /tmp/provjobd1159843081
-   1985 78080  0.6 Sl         55:04 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
-  69290 70992 41.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
-  69302 68020 38.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -nostdlibinc -Werror=implicit-function-declaratio
+  32345 5959732 2.7 SNs       21:14 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
+  79541 142324 170 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+  79547 123152 136 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+  79553 103408 106 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+   1815 93528 16.4 Sl         59:31 /tmp/provjobd1159843081
+  79559 91984 85.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
 -- earlyoom --
-mem avail:  7191 of 15988 MiB (44.98%), swap free: 49878 of 50175 MiB (99.41%)
-mem avail:  6859 of 15988 MiB (42.90%), swap free: 49880 of 50175 MiB (99.41%)
-mem avail:  8583 of 15988 MiB (53.69%), swap free: 49880 of 50175 MiB (99.41%)
-mem avail:  8618 of 15988 MiB (53.90%), swap free: 49880 of 50175 MiB (99.41%)
+mem avail:  8554 of 15988 MiB (53.51%), swap free: 49881 of 50175 MiB (99.41%)
+mem avail:  8703 of 15988 MiB (54.43%), swap free: 49881 of 50175 MiB (99.41%)
+mem avail:  8789 of 15988 MiB (54.98%), swap free: 49881 of 50175 MiB (99.41%)
+mem avail:  8515 of 15988 MiB (53.26%), swap free: 49881 of 50175 MiB (99.41%)
 -- dmesg --
 [  253.787596] systemd-fstab-generator[4182]: x-systemd.device-timeout ignored for ephemeral0
 [  254.028359] systemd-fstab-generator[4221]: Checking was requested for "ephemeral0", but it is not a device.

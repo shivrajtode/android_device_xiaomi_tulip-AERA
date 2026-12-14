@@ -1,10 +1,10 @@
-### 18:44:20 snap=209
- 18:44:20 up 59 min,  0 users,  load average: 4.50, 5.12, 4.99
-PSI memory: some avg10=0.00 avg60=0.00 avg300=0.32 total=387844256
-PSI io: some avg10=0.00 avg60=0.02 avg300=0.12 total=235933631
-PSI cpu: some avg10=6.01 avg60=12.19 avg300=14.38 total=512438571
+### 18:44:32 snap=210
+ 18:44:32 up 59 min,  0 users,  load average: 4.42, 5.09, 4.98
+PSI memory: some avg10=0.00 avg60=0.00 avg300=0.31 total=387844386
+PSI io: some avg10=0.00 avg60=0.02 avg300=0.12 total=235938678
+PSI cpu: some avg10=5.63 avg60=11.18 avg300=14.09 total=513150003
                total        used        free      shared  buff/cache   available
-Mem:           15988        7292         880          23        7815        8324
+Mem:           15988        7159         996          23        7833        8457
 Swap:          50175         294       49881
 /dev/root                    146G  143G  2.7G  99% /
 /dev/mapper/buildvg-buildlv  100G   70G   31G  70% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
@@ -15,12 +15,12 @@ NAME       TYPE       SIZE   USED PRIO
 NAME       ALGORITHM DISKSIZE   DATA COMPR TOTAL STREAMS MOUNTPOINT
 /dev/zram0 zstd           48G 192.7M 36.3M 42.3M       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  32345 5959732 2.7 SNs       21:03 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
-  79295 303620 90.5 RN        00:13 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
-  79395 175184 82.6 RN        00:03 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
-  79400 139144 79.0 RN        00:02 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
-  79407 107596 119 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
-   1815 94252 16.4 Sl         59:20 /tmp/provjobd1159843081
+  32345 5959732 2.7 SNs       21:14 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
+  79541 142324 170 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+  79547 123152 136 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+  79553 103408 106 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+   1815 93528 16.4 Sl         59:31 /tmp/provjobd1159843081
+  79559 91984 85.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
 -- earlyoom --
 mem avail:  8554 of 15988 MiB (53.51%), swap free: 49881 of 50175 MiB (99.41%)
 mem avail:  8703 of 15988 MiB (54.43%), swap free: 49881 of 50175 MiB (99.41%)
