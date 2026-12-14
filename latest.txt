@@ -1,10 +1,10 @@
-### 18:32:24 snap=147
- 18:32:24 up 47 min,  0 users,  load average: 4.78, 4.85, 4.84
-PSI memory: some avg10=0.00 avg60=0.07 avg300=4.09 total=387513113
-PSI io: some avg10=0.00 avg60=0.02 avg300=1.20 total=234316664
-PSI cpu: some avg10=7.55 avg60=9.28 avg300=10.67 total=411880490
+### 18:32:35 snap=148
+ 18:32:35 up 47 min,  0 users,  load average: 4.68, 4.82, 4.83
+PSI memory: some avg10=0.00 avg60=0.06 avg300=3.95 total=387513287
+PSI io: some avg10=0.00 avg60=0.01 avg300=1.16 total=234325196
+PSI cpu: some avg10=6.13 avg60=8.71 avg300=10.50 total=412560910
                total        used        free      shared  buff/cache   available
-Mem:           15988        7217        1118          15        7652        8407
+Mem:           15988        7200        1111          15        7677        8424
 Swap:          50175         311       49864
 /dev/root                    146G  143G  2.7G  99% /
 /dev/mapper/buildvg-buildlv  100G   68G   32G  69% /home/runner/work/android_device_xiaomi_tulip-AERA/android_device_xiaomi_tulip-AERA
@@ -15,17 +15,17 @@ NAME       TYPE       SIZE   USED PRIO
 NAME       ALGORITHM DISKSIZE   DATA COMPR TOTAL STREAMS MOUNTPOINT
 /dev/zram0 zstd           48G 204.4M 39.5M 42.5M       4 [SWAP]
     PID   RSS %CPU STAT     ELAPSED COMMAND
-  32345 5948744 5.7 SNs       09:06 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
-  45758 326020 95.8 RN        00:05 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
-  45782 193652 87.0 RN        00:03 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
-  45793 122808 153 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
-   1815 93644 16.3 Sl         47:23 /tmp/provjobd1159843081
-  45799 61120  0.0 RN         00:00 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+  32345 5948916 5.6 SNs       09:18 prebuilts/build-tools/linux-x86/bin/ninja -d keepdepfile -d keeprsp -d stats --frontend_file /home/runner/work/and
+  45933 232712 82.0 RN        00:04 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+  45921 223568 76.6 RN        00:05 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+  45945 105460 56.5 RN        00:02 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
+   1815 94536 16.3 Sl         47:35 /tmp/provjobd1159843081
+  45951 89552 80.0 RN         00:01 prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++.real -c -Wa,--noexecstack -fPIC -fno-omit-frame-pointer -
 -- earlyoom --
-mem avail:  8233 of 15988 MiB (51.50%), swap free: 49943 of 50175 MiB (99.54%)
 mem avail:  7275 of 15988 MiB (45.51%), swap free: 49863 of 50175 MiB (99.38%)
 mem avail:  8694 of 15988 MiB (54.38%), swap free: 49863 of 50175 MiB (99.38%)
 mem avail:  8772 of 15988 MiB (54.86%), swap free: 49863 of 50175 MiB (99.38%)
+mem avail:  8627 of 15988 MiB (53.96%), swap free: 49864 of 50175 MiB (99.38%)
 -- dmesg --
 [  253.787596] systemd-fstab-generator[4182]: x-systemd.device-timeout ignored for ephemeral0
 [  254.028359] systemd-fstab-generator[4221]: Checking was requested for "ephemeral0", but it is not a device.
